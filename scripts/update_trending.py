@@ -135,7 +135,7 @@ def is_utf8_text(value):
     return True
 
 
-def github_get(path, token, parameters=None, allowed_statuses=()):
+def github_get(path, token, parameters=None, allowed_statuses=(), skip_blocked=False):
     url = f"{API_ROOT}{path}"
     if parameters:
         url = f"{url}?{urlencode(parameters)}"
@@ -156,6 +156,14 @@ def github_get(path, token, parameters=None, allowed_statuses=()):
     except HTTPError as error:
         if error.code in allowed_statuses:
             return None
+        if error.code == 403 and skip_blocked:
+            try:
+                details = json.load(error)
+            except (json.JSONDecodeError, UnicodeDecodeError):
+                details = None
+            if isinstance(details, dict) and details.get("message") == "Repository access blocked":
+                print(f"warning: skipped blocked repository: {path}", file=sys.stderr)
+                return None
         raise GitHubAPIError(
             f"GitHub API request failed with HTTP {error.code}: {path}"
         ) from error
@@ -256,7 +264,8 @@ def fetch_missing_tracked_repositories(token, repositories, tracked_names, topic
         item = github_get(
             f"/repos/{quote(full_name, safe='/')}",
             token,
-            allowed_statuses=(404,),
+            allowed_statuses=(404, 451),
+            skip_blocked=True,
         )
         if item is None:
             continue
@@ -366,7 +375,8 @@ def get_repository_tree(token, repository):
         f"/repos/{quote(full_name, safe='/')}/git/trees/{tree_ref}",
         token,
         {"recursive": "1"},
-        allowed_statuses=(404, 409),
+        allowed_statuses=(404, 409, 451),
+        skip_blocked=True,
     )
     if result is None:
         print(f"warning: skipped unavailable tree for {full_name}", file=sys.stderr)
