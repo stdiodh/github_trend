@@ -381,6 +381,10 @@ def get_repository_tree(token, repository):
     if result is None:
         print(f"warning: skipped unavailable tree for {full_name}", file=sys.stderr)
         return None
+    return parse_repository_tree(result, full_name)
+
+
+def parse_repository_tree(result, full_name):
     if not isinstance(result, dict) or not isinstance(result.get("tree"), list):
         raise GitHubAPIError(f"GitHub returned an invalid tree for {full_name}")
     if not isinstance(result.get("truncated"), bool):

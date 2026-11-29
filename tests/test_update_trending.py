@@ -98,5 +98,59 @@ class GitHubRequestTests(unittest.TestCase):
                         )
 
 
+class RepositoryTreeTests(unittest.TestCase):
+    def fetch_tree(self, result):
+        with patch.object(trending, "github_get", return_value=result):
+            return trending.get_repository_tree(
+                "token", {"full_name": "owner/repo", "default_branch": "main"}
+            )
+
+    def test_tree_preserves_blobs_and_ignores_directories_and_unsafe_paths(self):
+        blob = {"type": "blob", "mode": "100644", "path": "SKILL.md", "sha": "a" * 40, "size": 12}
+        entries = self.fetch_tree({
+            "truncated": False,
+            "tree": [
+                {"type": "tree", "path": "skills"},
+                {**blob, "path": "../SKILL.md"},
+                {**blob, "path": "/SKILL.md"},
+                {**blob, "path": "a" * 513},
+                blob,
+            ],
+        })
+        self.assertEqual(entries, [{key: value for key, value in blob.items() if key != "type"}])
+
+    def test_truncated_tree_is_skipped(self):
+        warnings = io.StringIO()
+        with redirect_stderr(warnings):
+            self.assertIsNone(self.fetch_tree({"truncated": True, "tree": []}))
+        self.assertIn("truncated tree for owner/repo", warnings.getvalue())
+
+    def test_empty_tree_is_valid(self):
+        self.assertEqual(self.fetch_tree({"truncated": False, "tree": []}), [])
+
+    def test_invalid_tree_responses_fail(self):
+        responses = (
+            [],
+            {"truncated": False},
+            {"truncated": "false", "tree": []},
+            {"truncated": False, "tree": [None]},
+            {"truncated": False, "tree": [{"type": "blob", "path": "SKILL.md"}]},
+        )
+        for response in responses:
+            with self.subTest(response=response):
+                with self.assertRaises(trending.GitHubAPIError):
+                    self.fetch_tree(response)
+
+    def test_unavailable_trees_are_skipped(self):
+        for status in (404, 409, 451):
+            with self.subTest(status=status):
+                error = HTTPError("https://api.github.com", status, "unavailable", {}, io.BytesIO(b"{}"))
+                with patch.object(trending, "urlopen", side_effect=error):
+                    with redirect_stderr(io.StringIO()):
+                        self.assertIsNone(trending.get_repository_tree(
+                            "token", {"full_name": "owner/repo", "default_branch": "main"}
+                        ))
+
+
 if __name__ == "__main__":
     unittest.main()
