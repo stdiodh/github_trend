@@ -24,6 +24,9 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
 
+      - name: Run regression tests
+        run: python3 -m unittest discover -s tests -v
+
       - name: Collect GitHub trends
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
