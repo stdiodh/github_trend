@@ -40,7 +40,7 @@
     "pushed_at": "2026-12-02T04:56:17Z",
     "readme_path": "README.ja.md",
     "readme_sha": "9f7c4c5fee8b5ca1c75b71913bb4f5fa13bf9d6a",
-    "stars": 6343
+    "stars": 6367
   },
   "0xsline/OpenChatCut": {
     "classification": null,
@@ -83,7 +83,7 @@
     "pushed_at": "2026-12-02T13:36:25Z",
     "readme_path": "README.md",
     "readme_sha": "ec028c087ecbb11d702d32a4cb37c08f1aa298f9",
-    "stars": 3475
+    "stars": 3484
   },
   "Agents365-ai/drawio-skill": {
     "classification": null,
@@ -119,7 +119,7 @@
     "pushed_at": "2026-12-03T13:06:56Z",
     "readme_path": "README.md",
     "readme_sha": "df48fa5573f886224fd50fa966f242731debb28e",
-    "stars": 11109
+    "stars": 11120
   },
   "Alejandros17487/ai-jailbreaks": {
     "classification": null,
@@ -162,7 +162,7 @@
     "pushed_at": "2026-10-21T14:49:16Z",
     "readme_path": "README.md",
     "readme_sha": "357c11abb2adc463152c326f323760f2a825b025",
-    "stars": 428
+    "stars": 429
   },
   "Alisa0808/vox-director": {
     "classification": null,
@@ -185,7 +185,7 @@
     "pushed_at": "2026-10-05T16:15:11Z",
     "readme_path": "README.md",
     "readme_sha": "88e78f5096fd83e784c6bec7580cf3635328f9cd",
-    "stars": 3391
+    "stars": 3406
   },
   "AminBlg/SimpleEnglish": {
     "classification": null,
@@ -222,7 +222,7 @@
     "pushed_at": "2026-12-03T10:56:47Z",
     "readme_path": "README.md",
     "readme_sha": "550c26cf203f23c85985e96c1ff6dd797be938e4",
-    "stars": 4779
+    "stars": 4783
   },
   "Anbeeld/AGENTS.md": {
     "classification": {
@@ -277,7 +277,7 @@
     "pushed_at": "2026-12-02T19:27:24Z",
     "readme_path": "README.md",
     "readme_sha": "cf1c20d0e880c03c8ee079553378482e938e25a1",
-    "stars": 393
+    "stars": 394
   },
   "Appllama/appllama-skills": {
     "classification": null,
@@ -300,7 +300,7 @@
     "pushed_at": "2026-11-21T04:50:38Z",
     "readme_path": "README.md",
     "readme_sha": "36cc976d09c80d5d02cc8b18933386135ed9cdcc",
-    "stars": 5760
+    "stars": 5762
   },
   "Austin1serb/agents-md": {
     "classification": {
@@ -369,7 +369,7 @@
     "pushed_at": "2026-11-06T08:39:49Z",
     "readme_path": "README.md",
     "readme_sha": "747604282c143913bfb8f409f097b9c28533ff5a",
-    "stars": 3953
+    "stars": 3955
   },
   "BayramAnnakov/claude-reflect": {
     "classification": {
@@ -399,7 +399,7 @@
     "pushed_at": "2026-10-03T05:33:46Z",
     "readme_path": "README.md",
     "readme_sha": "d351fcbbc19f502a8ecedb50709433c7b9aba340",
-    "stars": 2011
+    "stars": 2013
   },
   "CallMeGuLab/dsh-purge-safe": {
     "classification": null,
@@ -442,7 +442,7 @@
     "pushed_at": "2026-12-01T09:02:27Z",
     "readme_path": "README.en.md",
     "readme_sha": "e67d09900f83b3d48c5a36ea9db1c1e850647869",
-    "stars": 1345
+    "stars": 1369
   },
   "DeadInternetStudios/100x-engineer-skill": {
     "classification": null,
@@ -482,10 +482,10 @@
       "skills/100x/references/principles.md",
       "skills/100x/references/profile.default.md"
     ],
-    "pushed_at": "2026-12-03T19:33:57Z",
+    "pushed_at": "2026-12-04T06:03:29Z",
     "readme_path": "README.md",
     "readme_sha": "6cb09e658f53feba663240a397715ecfe33e2c46",
-    "stars": 3988
+    "stars": 4158
   },
   "EL4CTEO/blender-skills": {
     "classification": null,
@@ -528,7 +528,7 @@
     "pushed_at": "2026-12-03T20:19:19Z",
     "readme_path": "README.md",
     "readme_sha": "be339a4a0a23508f00d002314d7c74f8506e0614",
-    "stars": 4659
+    "stars": 4764
   },
   "EverMind-AI/SkillCorpus": {
     "classification": null,
@@ -680,7 +680,7 @@
     "pushed_at": "2026-12-03T21:34:32Z",
     "readme_path": "README.md",
     "readme_sha": "3e60b8e6c8e3d8ec758a9894ecdf6383942fd04e",
-    "stars": 156684
+    "stars": 156900
   },
   "HU-UH/awesome-design-md": {
     "classification": {
@@ -774,7 +774,7 @@
     "pushed_at": "2026-12-03T13:11:02Z",
     "readme_path": "README.md",
     "readme_sha": "7faa17c3a9ddf53be98106d2e8863cc7dedb2c44",
-    "stars": 2305
+    "stars": 2314
   },
   "JDhruv14/line-art-animation": {
     "classification": null,
@@ -795,7 +795,7 @@
     "pushed_at": "2026-11-28T12:02:52Z",
     "readme_path": "README.md",
     "readme_sha": "2e13f82b46863daf4e4336b4c1d9d9667f08b740",
-    "stars": 1513
+    "stars": 1518
   },
   "Jakeschincariol/day-trader-skill": {
     "classification": {
@@ -827,7 +827,7 @@
     "pushed_at": "2026-10-20T14:18:00Z",
     "readme_path": "README.md",
     "readme_sha": "74984ac15f40c47040aaa8ef1921690508847836",
-    "stars": 10852
+    "stars": 10915
   },
   "Jianing1117/jianing-skills": {
     "classification": null,
@@ -913,7 +913,7 @@
     "pushed_at": "2026-12-01T21:56:58Z",
     "readme_path": "README.md",
     "readme_sha": "d4a620ab75fc1bb64e36695a7fc7c3b8109017b3",
-    "stars": 124712
+    "stars": 124823
   },
   "JuneYaooo/rea-video": {
     "classification": null,
@@ -951,13 +951,21 @@
       "i18n/README_zh.md",
       "rea_video/capabilities/MATRIX.md"
     ],
-    "pushed_at": "2026-12-02T17:07:29Z",
+    "pushed_at": "2026-12-04T11:05:24Z",
     "readme_path": "README.md",
     "readme_sha": "64a51599ab9d4ffbd65ecd174b281c55cc49a592",
-    "stars": 15969
+    "stars": 16118
   },
   "K-Dense-AI/mimeo": {
-    "classification": null,
+    "classification": {
+      "artifact_path": "prompts/cluster.md",
+      "classified_at": "2026-12-04",
+      "confidence": 0.99,
+      "content_checked": true,
+      "kind": "prompt",
+      "label": "cluster.md",
+      "reason": "Reusable prompts and an automated pipeline generate Markdown agent instructions and skills."
+    },
     "default_branch": "main",
     "description": "Mimeograph an expert into a SKILL.md or AGENTS.md for your agent.",
     "first_seen": "2026-09-02",
@@ -1040,7 +1048,7 @@
     "pushed_at": "2026-11-30T09:18:39Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 59461
+    "stars": 59530
   },
   "K-Dense-AI/scientific-agents": {
     "classification": {
@@ -1091,7 +1099,7 @@
     "pushed_at": "2026-10-02T16:05:56Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 269
+    "stars": 270
   },
   "KKKKhazix/khazix-skills": {
     "classification": null,
@@ -1124,7 +1132,7 @@
     "pushed_at": "2026-11-18T12:51:25Z",
     "readme_path": "README.en.md",
     "readme_sha": "09c72589441ed71845bff9dbac787b235752fe98",
-    "stars": 22784
+    "stars": 22793
   },
   "KbWen/agentic-os": {
     "classification": null,
@@ -1228,10 +1236,18 @@
     "pushed_at": "2026-09-14T17:06:52Z",
     "readme_path": "README.md",
     "readme_sha": "aa3037781b56aab17b547702f997207bc4f39174",
-    "stars": 924
+    "stars": 923
   },
   "Leonxlnx/taste-skill": {
-    "classification": null,
+    "classification": {
+      "artifact_path": "skills/taste-skill/SKILL.md",
+      "classified_at": "2026-12-04",
+      "confidence": 1.0,
+      "content_checked": true,
+      "kind": "skill",
+      "label": "SKILL.md",
+      "reason": "Reusable coding-agent skill with frontmatter, guidance, and browser validation workflow."
+    },
     "default_branch": "main",
     "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
     "first_seen": "2026-10-14",
@@ -1261,10 +1277,10 @@
       "skills/taste-skill/references/sections.md",
       "skills/taste-skill/references/system.md"
     ],
-    "pushed_at": "2026-11-26T23:58:12Z",
+    "pushed_at": "2026-12-04T12:04:56Z",
     "readme_path": "README.md",
     "readme_sha": "0e5fc527f760df0657f352f1a50d826f67b723a0",
-    "stars": 125175
+    "stars": 125439
   },
   "LukeRenton/explore-claude-code": {
     "classification": {
@@ -1366,7 +1382,7 @@
     "pushed_at": "2026-05-21T01:36:59Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 659
+    "stars": 660
   },
   "MengTo/Skills": {
     "classification": null,
@@ -1406,10 +1422,10 @@
       "agent-skills/3d/3d-sky-rays/REFERENCES.md",
       "agent-skills/3d/3d-sky-rays/SKILL.md"
     ],
-    "pushed_at": "2026-12-03T17:39:15Z",
+    "pushed_at": "2026-12-04T11:35:21Z",
     "readme_path": "README.md",
-    "readme_sha": "28128db77e5593c4c9fd146dbe0ad2420adc4e74",
-    "stars": 9050
+    "readme_sha": "57c4d41b93eb4372148d75333db2f619c8cba3c0",
+    "stars": 9093
   },
   "Moh4696/cinematic-skill": {
     "classification": null,
@@ -1430,17 +1446,17 @@
     "pushed_at": "2026-11-09T15:35:12Z",
     "readme_path": "README.md",
     "readme_sha": "dcac98623a25cb8e7c81aea9abeaa4ac940d7455",
-    "stars": 1318
+    "stars": 1373
   },
   "MrLesk/Backlog.md": {
     "classification": {
       "artifact_path": "AGENTS.md",
-      "classified_at": "2026-12-03",
-      "confidence": 1.0,
+      "classified_at": "2026-12-04",
+      "confidence": 0.99,
       "content_checked": true,
       "kind": "instruction",
       "label": "AGENTS.md",
-      "reason": "Reusable repository-wide AI coding instructions; reject the two maintenance or contributor-specific samples."
+      "reason": "AGENTS.md provides reusable coding-agent instructions, while the other samples and repository support ordinary project maintenance."
     },
     "default_branch": "main",
     "description": "Backlog.md - A tool for managing project collaboration between humans and AI Agents in a git ecosystem",
@@ -1478,10 +1494,10 @@
       "backlog/completed/back-410 - Init-CLI-add-Cursor-as-a-native-first-party-agent-option.md",
       "backlog/completed/back-431 - Avoid-Claude-rejected-shell-forms-in-agent-guidance.md"
     ],
-    "pushed_at": "2026-12-02T06:41:38Z",
+    "pushed_at": "2026-12-04T10:34:36Z",
     "readme_path": "README.md",
     "readme_sha": "2d4108615ff9442b9492799500be61f86e81fbd1",
-    "stars": 7576
+    "stars": 7581
   },
   "MrLesk/groma.md": {
     "classification": {
@@ -1532,7 +1548,7 @@
     "pushed_at": "2026-12-01T07:12:55Z",
     "readme_path": "README.md",
     "readme_sha": "705e24398339377deb36e3fa4bb65601b6c03248",
-    "stars": 534
+    "stars": 537
   },
   "NVIDIA/SkillEvaluator": {
     "classification": null,
@@ -1570,10 +1586,10 @@
       "THIRD_PARTY_NOTICES.md",
       ".github/PULL_REQUEST_TEMPLATE.md"
     ],
-    "pushed_at": "2026-12-03T08:32:42Z",
+    "pushed_at": "2026-12-04T10:05:59Z",
     "readme_path": "README.md",
     "readme_sha": "00e494593c3196c1bf9391b137e84019ac2d68c6",
-    "stars": 4797
+    "stars": 4805
   },
   "NVIDIA/SkillSpector": {
     "classification": null,
@@ -1586,10 +1602,10 @@
       "skills/skill-inspector/SKILL.md",
       "THIRD_PARTY_NOTICES.md"
     ],
-    "pushed_at": "2026-12-03T06:26:46Z",
+    "pushed_at": "2026-12-04T10:21:36Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 28701
+    "stars": 28756
   },
   "NVIDIA/skills": {
     "classification": null,
@@ -1632,7 +1648,7 @@
     "pushed_at": "2026-12-03T18:41:59Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 4323
+    "stars": 4334
   },
   "Nanako0129/sepia": {
     "classification": null,
@@ -1675,7 +1691,7 @@
     "pushed_at": "2026-11-29T14:08:21Z",
     "readme_path": "README.md",
     "readme_sha": "efb4bd544ada1e8cd297b58a183a63d09ebb686d",
-    "stars": 4020
+    "stars": 4027
   },
   "NarratorAI-Studio/narrator-ai-cli-skill": {
     "classification": {
@@ -1702,10 +1718,18 @@
     "pushed_at": "2026-07-05T14:10:21Z",
     "readme_path": "README.md",
     "readme_sha": "c3901545dcb1a8650713f01908bf99ed69c28493",
-    "stars": 3384
+    "stars": 3385
   },
   "Narwhal-Lab/MagicSkills": {
-    "classification": null,
+    "classification": {
+      "artifact_path": "doc/skills管理体系和价值.md",
+      "classified_at": "2026-12-04",
+      "confidence": 0.99,
+      "content_checked": true,
+      "kind": "skill",
+      "label": "skills管理体系和价值.md",
+      "reason": "Reusable Markdown discussing a reusable Agent skill data-asset and management system."
+    },
     "default_branch": "main",
     "description": "MagicSkills：Stop copying skills between agents. MagicSkills turns scattered SKILL.md folders into reusable, composable, tool-ready capabilities.",
     "first_seen": "2026-09-01",
@@ -1831,7 +1855,7 @@
     "pushed_at": "2026-12-02T10:45:00Z",
     "readme_path": "README.ja.md",
     "readme_sha": "a82b899c1d0b44f995058408192a68838a8268c3",
-    "stars": 8141
+    "stars": 8169
   },
   "OnlyTerp/UltraCode-Shim": {
     "classification": null,
@@ -1888,7 +1912,7 @@
     "pushed_at": "2026-12-01T18:05:51Z",
     "readme_path": "README.md",
     "readme_sha": "add26aa3313c01b3e9ff4cec52dbae0bfa0e58ff",
-    "stars": 85355
+    "stars": 85474
   },
   "Owl-Listener/designer-skills": {
     "classification": null,
@@ -1931,7 +1955,7 @@
     "pushed_at": "2026-11-30T23:30:15Z",
     "readme_path": "README.md",
     "readme_sha": "eb0f5816077ef8023a5f42ecf07dfb8a98b93b74",
-    "stars": 3587
+    "stars": 3596
   },
   "Paramchoudhary/ResumeSkills": {
     "classification": {
@@ -1981,7 +2005,7 @@
     "pushed_at": "2026-06-19T07:20:29Z",
     "readme_path": "README.md",
     "readme_sha": "36ff95adc98fac4ee62f85fa4813f8f15d0cea5b",
-    "stars": 3451
+    "stars": 3461
   },
   "Piebald-AI/tweakcc": {
     "classification": null,
@@ -1993,7 +2017,7 @@
       "AGENTS.md",
       ".claude/skills/patch-creation/SKILL.md"
     ],
-    "pushed_at": "2026-12-03T14:43:06Z",
+    "pushed_at": "2026-12-04T00:06:03Z",
     "readme_path": null,
     "readme_sha": null,
     "stars": 2625
@@ -2036,10 +2060,10 @@
       "changelog/0.5.7.md",
       "changelog/0.5.8.md"
     ],
-    "pushed_at": "2026-12-03T12:47:17Z",
+    "pushed_at": "2026-12-04T12:26:21Z",
     "readme_path": "README.ja.md",
     "readme_sha": "954ec8cdd043ec3cdbb9d5364aff76d1fd93f878",
-    "stars": 6806
+    "stars": 6822
   },
   "RKiding/Awesome-finance-skills": {
     "classification": {
@@ -2098,7 +2122,7 @@
     "pushed_at": "2026-11-17T07:54:29Z",
     "readme_path": "README.md",
     "readme_sha": "ec51dcb99a0a406c8dd07430248328a3c4bfea0f",
-    "stars": 637
+    "stars": 638
   },
   "ScrapeCreators/social-media-research-skills": {
     "classification": {
@@ -2134,7 +2158,7 @@
     "pushed_at": "2026-08-26T17:26:01Z",
     "readme_path": "README.md",
     "readme_sha": "e091165b832ec255f978aed55884ad2e34ac7f0c",
-    "stars": 8731
+    "stars": 8772
   },
   "Shubhamsaboo/awesome-llm-apps": {
     "classification": null,
@@ -2174,10 +2198,10 @@
       "generative_ui_agents/ai-mcp-app-builder/apps/mcp-use-server/.agent/skills/chatgpt-app-builder/SKILL.md",
       "generative_ui_agents/ai-mcp-app-builder/apps/mcp-use-server/.agent/skills/mcp-apps-builder/SKILL.md"
     ],
-    "pushed_at": "2026-12-02T06:49:22Z",
+    "pushed_at": "2026-12-04T07:23:31Z",
     "readme_path": "README.md",
     "readme_sha": "38345f3ff7cdbba40660d15056ba725d7a980db4",
-    "stars": 146772
+    "stars": 146842
   },
   "SlideSpeak/presentation-design-prompts": {
     "classification": {
@@ -2228,7 +2252,7 @@
     "pushed_at": "2026-09-30T15:06:23Z",
     "readme_path": "README.md",
     "readme_sha": "9c76c6e1c983f96f2527c2a6e4def542e9944851",
-    "stars": 248
+    "stars": 249
   },
   "SnailSploit/Claude-Red": {
     "classification": null,
@@ -2271,7 +2295,7 @@
     "pushed_at": "2026-11-17T14:13:12Z",
     "readme_path": "README.md",
     "readme_sha": "0858a54b75c0a29021e4ca7b7d69fbbee40c3bce",
-    "stars": 11885
+    "stars": 11907
   },
   "Tencent/SkillHone": {
     "classification": null,
@@ -2420,7 +2444,15 @@
     "stars": 2070
   },
   "VoltAgent/awesome-design-md": {
-    "classification": null,
+    "classification": {
+      "artifact_path": "design-md/1win/DESIGN.md",
+      "classified_at": "2026-12-04",
+      "confidence": 0.99,
+      "content_checked": true,
+      "kind": "format_spec",
+      "label": "DESIGN.md",
+      "reason": "Reusable Markdown design specification collection that coding agents use to generate visually consistent UI."
+    },
     "default_branch": "main",
     "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
     "first_seen": "2026-08-27",
@@ -2460,7 +2492,7 @@
     "pushed_at": "2026-12-02T21:06:00Z",
     "readme_path": "README.md",
     "readme_sha": "46205588e9a0d5d5099e963fb9002878b26d4cf3",
-    "stars": 132143
+    "stars": 132428
   },
   "WenyuChiou/ai-research-skills": {
     "classification": null,
@@ -2500,7 +2532,7 @@
     "pushed_at": "2026-12-03T07:33:20Z",
     "readme_path": "README.md",
     "readme_sha": "41d302a5914dc8f13a141bdaad7e04484b49e7b7",
-    "stars": 716
+    "stars": 718
   },
   "aakashg/pm-claude-code-setup": {
     "classification": {
@@ -2609,7 +2641,7 @@
     "pushed_at": "2026-12-03T05:46:19Z",
     "readme_path": "README.md",
     "readme_sha": "0cf437f9e6a40e764b01bd1a9716ffa2a1dc07ed",
-    "stars": 122435
+    "stars": 122550
   },
   "addyosmani/web-quality-skills": {
     "classification": {
@@ -2646,7 +2678,7 @@
     "pushed_at": "2026-08-24T21:07:36Z",
     "readme_path": "README.md",
     "readme_sha": "2d272c9d09a05e3c439576fdd16e196d3dc1c2d2",
-    "stars": 3170
+    "stars": 3172
   },
   "aeonfun/soul.md": {
     "classification": {
@@ -2724,7 +2756,7 @@
     "pushed_at": "2026-12-01T22:33:12Z",
     "readme_path": "README.zh-CN.md",
     "readme_sha": "567d2578ebf932e58b932273561bc79254f44beb",
-    "stars": 315897
+    "stars": 316252
   },
   "agent-sh/agnix": {
     "classification": null,
@@ -2764,10 +2796,10 @@
       "knowledge-base/PATTERNS-CATALOG.md",
       "knowledge-base/RESEARCH-TRACKING.md"
     ],
-    "pushed_at": "2026-12-02T18:51:08Z",
+    "pushed_at": "2026-12-04T12:18:03Z",
     "readme_path": "README.md",
     "readme_sha": "67ae8913d2add0c310c2a4feac4a17b00d1b66e0",
-    "stars": 508
+    "stars": 511
   },
   "agent0ai/dox": {
     "classification": null,
@@ -2781,7 +2813,7 @@
     "pushed_at": "2026-09-01T19:05:38Z",
     "readme_path": "README.md",
     "readme_sha": "b77fd88f0ed866143ad80d95a05f683ca5c70240",
-    "stars": 1534
+    "stars": 1535
   },
   "agentskills/agentskills": {
     "classification": null,
@@ -2796,7 +2828,7 @@
     "pushed_at": "2026-11-04T19:47:27Z",
     "readme_path": "README.md",
     "readme_sha": "247e4a18e908d3bf27092f886f25c2515d84ecbc",
-    "stars": 27855
+    "stars": 27870
   },
   "agentsmd/agents.md": {
     "classification": {
@@ -2818,7 +2850,7 @@
     "pushed_at": "2026-09-10T18:46:16Z",
     "readme_path": "README.md",
     "readme_sha": "8ce701e74909d5f08e2810380e0ff15f547aa0c8",
-    "stars": 25841
+    "stars": 25851
   },
   "alchaincyf/huashu-md-html": {
     "classification": null,
@@ -2915,10 +2947,10 @@
       "agent-launcher/references/examples-bank.md",
       "agent-launcher/references/interview-to-config.md"
     ],
-    "pushed_at": "2026-12-03T05:15:54Z",
+    "pushed_at": "2026-12-04T05:08:22Z",
     "readme_path": "README.md",
     "readme_sha": "5f8c7679357b31956c7c84a1023a8d58f9d1bf67",
-    "stars": 30878
+    "stars": 30899
   },
   "alpacahq/alpaca-skills": {
     "classification": null,
@@ -3001,10 +3033,10 @@
       "skills/diagram-design/THIRD_PARTY_LICENSES.md",
       "skills/email-concierge/SKILL.md"
     ],
-    "pushed_at": "2026-12-03T02:18:30Z",
+    "pushed_at": "2026-12-04T02:14:42Z",
     "readme_path": "README-FINAL.md",
     "readme_sha": "927c0791e5d29f8b5dc9fad368b544c5b5f7d2b3",
-    "stars": 10165
+    "stars": 10184
   },
   "andyhuo520/digital-human-koubo": {
     "classification": {
@@ -3050,7 +3082,7 @@
     "pushed_at": "2026-10-31T12:05:46Z",
     "readme_path": "README.md",
     "readme_sha": "9acd708dee8798ac8ade26e6eff8923e9d002841",
-    "stars": 2306
+    "stars": 2311
   },
   "anildash/better-documents": {
     "classification": null,
@@ -3092,6 +3124,7 @@
       "skills/antfu-create-pr/SKILL.md",
       "skills/antfu-issue-triage/SKILL.md",
       "skills/antfu-query/SKILL.md",
+      "skills/antfu-review/SKILL.md",
       "skills/antfu-simplify/SKILL.md",
       "skills/antfu-upgrade-deps/SKILL.md",
       "skills/antfu/SKILL.md",
@@ -3107,13 +3140,12 @@
       "skills/unocss/SKILL.md",
       "skills/vite/GENERATION.md",
       "skills/vite/SKILL.md",
-      "skills/vitepress/GENERATION.md",
-      "skills/vitepress/SKILL.md"
+      "skills/vitepress/GENERATION.md"
     ],
-    "pushed_at": "2026-11-27T00:36:06Z",
+    "pushed_at": "2026-12-04T10:29:00Z",
     "readme_path": "README.md",
-    "readme_sha": "e15848102cd7098576a65834a7c5f27ba328adff",
-    "stars": 6114
+    "readme_sha": "d5363782767a5eb3d5faf8db969950dc0bbaac69",
+    "stars": 6116
   },
   "anthropics/skills": {
     "classification": {
@@ -3164,7 +3196,7 @@
     "pushed_at": "2026-12-03T05:36:07Z",
     "readme_path": "README.md",
     "readme_sha": "4171c2c9eba15bf2bdefb496d941ba559368438b",
-    "stars": 204027
+    "stars": 204241
   },
   "antonio-clicktoclose/c2c-hormozi-claude-code-brain": {
     "classification": null,
@@ -3258,7 +3290,7 @@
     "pushed_at": "2026-11-19T06:02:10Z",
     "readme_path": "README.md",
     "readme_sha": "f0218fab0d26687a33a5ad7ef3a5842facf75e06",
-    "stars": 437
+    "stars": 439
   },
   "asnfdjknakjanfj/fase": {
     "classification": null,
@@ -3313,10 +3345,10 @@
       "template/📋 Templates/Note.md",
       "template/🔮 850-Companion/Core.md"
     ],
-    "pushed_at": "2026-12-03T18:22:06Z",
+    "pushed_at": "2026-12-04T03:57:44Z",
     "readme_path": "README.md",
-    "readme_sha": "93e662815198e1e9a68601868d733af376143c8d",
-    "stars": 971
+    "readme_sha": "a0350b3775a1cd2444b8dbe1c42354eb5cf5c900",
+    "stars": 995
   },
   "bangtutorial/bang-motion": {
     "classification": null,
@@ -3337,7 +3369,7 @@
     "pushed_at": "2026-09-15T04:45:32Z",
     "readme_path": "README.md",
     "readme_sha": "85143d82b377ad1ccc69222c475d3704c992aaca",
-    "stars": 3470
+    "stars": 3483
   },
   "bergside/awesome-design-skills": {
     "classification": {
@@ -3388,7 +3420,7 @@
     "pushed_at": "2026-06-28T10:05:22Z",
     "readme_path": "README.md",
     "readme_sha": "9466ecea1615b75488c346d03c298fbb86d8fe10",
-    "stars": 3889
+    "stars": 3897
   },
   "bergside/design-md-chrome": {
     "classification": {
@@ -3410,7 +3442,7 @@
     "pushed_at": "2026-05-25T18:28:25Z",
     "readme_path": "README.md",
     "readme_sha": "d1176dab8deda021cb5d97cac06e1a9e3b419d93",
-    "stars": 3245
+    "stars": 3246
   },
   "bholmesdev/hubble.md": {
     "classification": {
@@ -3527,7 +3559,7 @@
     "pushed_at": "2026-11-19T18:53:14Z",
     "readme_path": "README.md",
     "readme_sha": "86dc45f76a5755a85c57013088b38c6dd2e73e18",
-    "stars": 76706
+    "stars": 76909
   },
   "blakeandersonw/ai-app-playbook": {
     "classification": null,
@@ -3674,10 +3706,10 @@
       "skills/12-pedrohcgs-claude-code-my-workflow/CLAUDE.md",
       "skills/12-pedrohcgs-claude-code-my-workflow/README-original.md"
     ],
-    "pushed_at": "2026-12-02T08:01:40Z",
+    "pushed_at": "2026-12-04T05:33:34Z",
     "readme_path": "README-zh-CN.md",
     "readme_sha": "89b1d4baec8222f173494c4f648822908022258c",
-    "stars": 5429
+    "stars": 5440
   },
   "caru-ini/stack-diagram": {
     "classification": null,
@@ -3756,7 +3788,7 @@
     "pushed_at": "2026-11-06T08:26:30Z",
     "readme_path": "README.en.md",
     "readme_sha": "59a5e34df86eb83ded78d2aaf3c64f69753a930c",
-    "stars": 11490
+    "stars": 11514
   },
   "ciembor/agent-rules-books": {
     "classification": null,
@@ -3799,7 +3831,7 @@
     "pushed_at": "2026-09-10T11:21:47Z",
     "readme_path": "README.md",
     "readme_sha": "4138a1dceb0cfa88b6e197716f32e10196ade11a",
-    "stars": 3422
+    "stars": 3428
   },
   "cloudflare/security-audit-skill": {
     "classification": {
@@ -3835,7 +3867,7 @@
     "pushed_at": "2026-09-14T19:29:02Z",
     "readme_path": "README.md",
     "readme_sha": "c80305c88cd5087db37f76a0d230c1fc092c864c",
-    "stars": 82028
+    "stars": 82221
   },
   "cth9191/site-clone": {
     "classification": null,
@@ -3864,7 +3896,7 @@
     "pushed_at": "2026-08-21T19:39:40Z",
     "readme_path": "README.md",
     "readme_sha": "864ea57332f1af2d6db298ac2d35e250b1388577",
-    "stars": 285
+    "stars": 287
   },
   "danielwh2/sprite-stacking": {
     "classification": null,
@@ -3879,7 +3911,7 @@
     "pushed_at": "2026-11-28T19:43:57Z",
     "readme_path": "README.md",
     "readme_sha": "1ec8f6e4a7654b875737090fe4f8fe7c1fe01895",
-    "stars": 1426
+    "stars": 1443
   },
   "davidondrej/skills": {
     "classification": null,
@@ -3919,10 +3951,10 @@
       "skills/gpt-review/SKILL.md",
       "skills/handoff/SKILL.md"
     ],
-    "pushed_at": "2026-12-03T02:00:37Z",
+    "pushed_at": "2026-12-04T02:00:42Z",
     "readme_path": "README.md",
     "readme_sha": "a7cf9be1abe560c918a8fc070c201f16a6c21f65",
-    "stars": 4394
+    "stars": 4393
   },
   "dbwls99706/ros2-engineering-skills": {
     "classification": null,
@@ -3962,7 +3994,7 @@
       "references/communication.md",
       "references/debugging.md"
     ],
-    "pushed_at": "2026-11-24T12:43:36Z",
+    "pushed_at": "2026-12-04T06:50:04Z",
     "readme_path": "README.md",
     "readme_sha": "8c786a7f66e3244b8b663d3673ad0f8f32bd2f9d",
     "stars": 257
@@ -4068,7 +4100,7 @@
     "pushed_at": "2026-10-20T22:20:34Z",
     "readme_path": "README.md",
     "readme_sha": "4665b1ee65a906f925cd59262df6e42c59035a82",
-    "stars": 3233
+    "stars": 3239
   },
   "erkamyaman/unslop-anything": {
     "classification": null,
@@ -4095,10 +4127,10 @@
       "skills/unslop-anything/reference/styles/monochrome.md",
       "research/results/summary.md"
     ],
-    "pushed_at": "2026-12-03T19:24:15Z",
+    "pushed_at": "2026-12-04T10:45:33Z",
     "readme_path": "README.md",
     "readme_sha": "2d0e51a226a4de14ad23f39ee88850ecc4684fd5",
-    "stars": 2631
+    "stars": 2773
   },
   "eternityspring/shuohao-skills": {
     "classification": null,
@@ -4141,7 +4173,7 @@
     "pushed_at": "2026-11-09T14:58:55Z",
     "readme_path": "README.md",
     "readme_sha": "e62e69d53074df4466b1c170f8021d564b9c1e9d",
-    "stars": 7465
+    "stars": 7479
   },
   "expo/skills": {
     "classification": null,
@@ -4181,10 +4213,10 @@
       "plugins/expo-experiments/skills/expo-mascot/references/add-mascot-idle-motion.md",
       "plugins/expo-experiments/skills/expo-mascot/references/add-to-expo-screen.md"
     ],
-    "pushed_at": "2026-12-03T23:11:36Z",
+    "pushed_at": "2026-12-04T04:49:41Z",
     "readme_path": "README.md",
     "readme_sha": "d72cce0aba0d0b3f504832cd4c20270bc6d73926",
-    "stars": 4290
+    "stars": 4296
   },
   "feicaiclub/video-spec-builder": {
     "classification": {
@@ -4218,7 +4250,7 @@
     "pushed_at": "2026-05-18T06:21:03Z",
     "readme_path": "README.md",
     "readme_sha": "636dd4656402ce4dca02883fdf58e16ca484806c",
-    "stars": 1088
+    "stars": 1089
   },
   "feichanggege/ecommerce-visual-copywriting-skill": {
     "classification": {
@@ -4252,7 +4284,7 @@
     "pushed_at": "2026-10-30T03:59:53Z",
     "readme_path": "README.en.md",
     "readme_sha": "a9aa804d9ac8d13cc5c2e3ab0225014dc733e5b8",
-    "stars": 1624
+    "stars": 1628
   },
   "ffroliva/gflow-cli": {
     "classification": null,
@@ -4292,10 +4324,10 @@
       "plugins/gflow/skills/video-production/consistency.md",
       "plugins/gflow/skills/video-production/failure-modes.md"
     ],
-    "pushed_at": "2026-12-03T23:02:38Z",
+    "pushed_at": "2026-12-04T12:27:54Z",
     "readme_path": "README.md",
-    "readme_sha": "845dd85174bcfbd13405d810d7d083a00a771022",
-    "stars": 1454
+    "readme_sha": "c89bf855699be8beb5b2fad2528156c022a35214",
+    "stars": 1484
   },
   "futantan/agent-skills.md": {
     "classification": {
@@ -4362,7 +4394,7 @@
     "pushed_at": "2026-12-03T18:23:44Z",
     "readme_path": "README.md",
     "readme_sha": "33adf91e634900fccae0cc2a0f7e8786a7d2e92a",
-    "stars": 4078
+    "stars": 4079
   },
   "gamedev-skills/awesome-gamedev-agent-skills": {
     "classification": null,
@@ -4402,10 +4434,10 @@
       "skills/godot/godot-3d-essentials/SKILL.md",
       "skills/godot/godot-animation/SKILL.md"
     ],
-    "pushed_at": "2026-11-30T08:07:53Z",
+    "pushed_at": "2026-12-04T09:42:08Z",
     "readme_path": "README.md",
-    "readme_sha": "4d87ea314e4b4731d74cab53c91d7806a36cfb10",
-    "stars": 13082
+    "readme_sha": "d2ff97774602652f21707f3ec03e81d9199f9f02",
+    "stars": 13174
   },
   "gapmiss/obsidian-plugin-skill": {
     "classification": null,
@@ -4460,9 +4492,9 @@
       "internal/layoutcatalog/testdata/integration/mixed-with-unknown.md",
       "internal/layoutcatalog/testdata/integration/opinion-piece.md"
     ],
-    "pushed_at": "2026-11-27T03:07:05Z",
+    "pushed_at": "2026-12-04T03:39:49Z",
     "readme_path": "README.md",
-    "readme_sha": "41e02a1a44e69349242ce497e8d6da5faaa43ff5",
+    "readme_sha": "30fc967d86635f1c91b95d2668f3097433b32c6a",
     "stars": 3837
   },
   "genspark-ai/genoffice": {
@@ -4503,10 +4535,10 @@
       "skills/recommended/policy-compliance/SKILL.md",
       "skills/recommended/product-launch/SKILL.md"
     ],
-    "pushed_at": "2026-12-03T07:48:57Z",
+    "pushed_at": "2026-12-04T09:31:01Z",
     "readme_path": "README.md",
     "readme_sha": "d0ac3bd1b1d4897c97d9cdf99c0cb0447d61aebb",
-    "stars": 13312
+    "stars": 13339
   },
   "github/awesome-copilot": {
     "classification": null,
@@ -4546,10 +4578,10 @@
       "agents/azure-verified-modules-bicep.agent.md",
       "agents/azure-verified-modules-owner-triage.agent.md"
     ],
-    "pushed_at": "2026-12-03T22:55:26Z",
+    "pushed_at": "2026-12-04T03:42:53Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 41816
+    "stars": 41824
   },
   "google-labs-code/design.md": {
     "classification": {
@@ -4575,7 +4607,7 @@
     "pushed_at": "2026-11-18T02:55:33Z",
     "readme_path": "README.md",
     "readme_sha": "72dd934720319226fc9cbda56d3c9b8b30223609",
-    "stars": 29402
+    "stars": 29434
   },
   "google-labs-code/stitch-skills": {
     "classification": null,
@@ -4618,7 +4650,7 @@
     "pushed_at": "2026-12-03T16:46:19Z",
     "readme_path": "README.md",
     "readme_sha": "95ff2de416966107e224272a179deb689a60b51e",
-    "stars": 16101
+    "stars": 16371
   },
   "google/skills": {
     "classification": null,
@@ -4658,10 +4690,10 @@
       "skills/cloud/agent-platform-model-registry/SKILL.md",
       "skills/cloud/agent-platform-prompt-management/SKILL.md"
     ],
-    "pushed_at": "2026-12-03T19:09:57Z",
+    "pushed_at": "2026-12-04T12:27:09Z",
     "readme_path": "README.md",
-    "readme_sha": "d68e951124ac1aa2f3d078c850355a6c953cabae",
-    "stars": 25539
+    "readme_sha": "8348d08af487c41ee5383b527e0cba12ac6b38ce",
+    "stars": 25562
   },
   "gotalab/cc-sdd": {
     "classification": null,
@@ -4704,7 +4736,7 @@
     "pushed_at": "2026-10-22T03:43:11Z",
     "readme_path": "README.md",
     "readme_sha": "00fe56f7946284ce556b4dfb480dd9c29b3f7bd0",
-    "stars": 3791
+    "stars": 3792
   },
   "heilcheng/awesome-agent-skills": {
     "classification": {
@@ -4734,10 +4766,18 @@
     "pushed_at": "2026-11-30T01:17:59Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 6459
+    "stars": 6461
   },
   "heyixuan2/bambu-studio-ai": {
-    "classification": null,
+    "classification": {
+      "artifact_path": "SKILL.md",
+      "classified_at": "2026-12-04",
+      "confidence": 1.0,
+      "content_checked": true,
+      "kind": "skill",
+      "label": "SKILL.md",
+      "reason": "Reusable Agent Skill defining workflows, safeguards, and scripts for coding agents."
+    },
     "default_branch": "main",
     "description": "Bambu Lab AI (Bambu Studio AI): agent skill for 3D printing on Bambu Lab. Finds models on MakerWorld & Printables, generates or designs them in CAD, checks printability, hands them to Bambu Studio and reads printer/AMS status. For Claude Code, Codex, Cursor, Gemini CLI and any SKILL.md agent. Featured in 我的拓竹 Skill 大赏.",
     "first_seen": "2026-09-25",
@@ -4759,7 +4799,7 @@
     "pushed_at": "2026-11-30T19:12:56Z",
     "readme_path": "README.md",
     "readme_sha": "4103656d8333909410feeddf21dddfc607c4d09d",
-    "stars": 302
+    "stars": 303
   },
   "hkcanan/katmer-code": {
     "classification": {
@@ -4789,6 +4829,30 @@
     "readme_path": "README.md",
     "readme_sha": "ddc3a91eb2bf8e8dc5600e455374909a8fe9f025",
     "stars": 480
+  },
+  "hooosberg/WitNote": {
+    "classification": null,
+    "default_branch": "main",
+    "description": "Local-first offline AI Markdown editor & 1942 mechanical typewriter for iPhone, iPad, and Mac. ~23 MB native Swift, Apple MLX offline AI, local Ollama, BYOK API, plain .md files, one-time purchase.",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "markdown_paths": [
+      "PRIVACY.md",
+      "RECENT_CHANGES_SUMMARY.md",
+      "i18n/README_de.md",
+      "i18n/README_es.md",
+      "i18n/README_fr.md",
+      "i18n/README_ja.md",
+      "i18n/README_ko.md",
+      "i18n/README_zh-TW.md",
+      "i18n/README_zh.md",
+      "public/dev-diaries/dev-diary_en.md",
+      "public/dev-diaries/dev-diary_zh.md"
+    ],
+    "pushed_at": "2026-12-04T10:01:58Z",
+    "readme_path": "README.md",
+    "readme_sha": "7e8532c7fea163b7f3947f42f4bf7752d24f46e0",
+    "stars": 572
   },
   "htrftygbyun/ftgu": {
     "classification": null,
@@ -4886,10 +4950,10 @@
       "builtin-skills/skills/ledger-tasks-yylo/SKILL.md",
       "builtin-skills/skills/linkedin-post-formatter/NOTICE.md"
     ],
-    "pushed_at": "2026-12-03T17:47:46Z",
+    "pushed_at": "2026-12-04T11:34:36Z",
     "readme_path": "README.md",
     "readme_sha": "a19e8f42a6c7b44e8f064e14e2520987259821d8",
-    "stars": 5525
+    "stars": 5529
   },
   "ilindaniel/ponytail-lite": {
     "classification": {
@@ -4911,7 +4975,7 @@
     "pushed_at": "2026-07-26T18:04:03Z",
     "readme_path": "README.md",
     "readme_sha": "ad844aa59366a58da75b6e165d99a2afa7a18168",
-    "stars": 264
+    "stars": 265
   },
   "initializ/forge": {
     "classification": null,
@@ -5021,7 +5085,7 @@
     "pushed_at": "2026-11-24T13:40:11Z",
     "readme_path": "README.md",
     "readme_sha": "d438be800f998b6790e816910a23e509dc0f8886",
-    "stars": 7239
+    "stars": 7241
   },
   "isjiamu/gzh-design-skill": {
     "classification": {
@@ -5072,10 +5136,18 @@
     "pushed_at": "2026-10-21T03:53:41Z",
     "readme_path": "README.en.md",
     "readme_sha": "613639f309c5513f58838cd077c48a811d0ebda4",
-    "stars": 4524
+    "stars": 4533
   },
   "itsthecsguy/ratchet": {
-    "classification": null,
+    "classification": {
+      "artifact_path": "ARCHITECTURE.md",
+      "classified_at": "2026-12-04",
+      "confidence": 0.99,
+      "content_checked": true,
+      "kind": "format_spec",
+      "label": "ARCHITECTURE.md",
+      "reason": "Architecture documentation for Ratchet's reusable Markdown block grammar and coding-agent skill format; not repository-only contribution guidance."
+    },
     "default_branch": "main",
     "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
     "first_seen": "2026-12-01",
@@ -5086,7 +5158,7 @@
     "pushed_at": "2026-12-02T23:56:32Z",
     "readme_path": "README.md",
     "readme_sha": "d66aa8fdc40df80d48a9c472acaae0cfce64e897",
-    "stars": 381
+    "stars": 390
   },
   "jacob-bd/gemini-notebook-mcp-cli": {
     "classification": null,
@@ -5110,7 +5182,7 @@
     "pushed_at": "2026-11-30T23:45:54Z",
     "readme_path": "README.md",
     "readme_sha": "1961ae780951fc925c619953ac47a34bd2b72f33",
-    "stars": 6665
+    "stars": 6667
   },
   "jakubkrehel/make-interfaces-feel-better": {
     "classification": {
@@ -5139,7 +5211,7 @@
     "pushed_at": "2026-12-02T00:35:13Z",
     "readme_path": "README.md",
     "readme_sha": "c03d2db517088fd0ac4f38a4d147ba1341195e67",
-    "stars": 4452
+    "stars": 4457
   },
   "jakubkrehel/skills": {
     "classification": {
@@ -5190,7 +5262,7 @@
     "pushed_at": "2026-11-19T04:11:32Z",
     "readme_path": "README.md",
     "readme_sha": "3943cdc43b24510d15f6d10e68b08c8be2418cfd",
-    "stars": 13425
+    "stars": 13503
   },
   "janestreet/agent_skills": {
     "classification": null,
@@ -5204,7 +5276,7 @@
     "pushed_at": "2026-11-30T15:10:47Z",
     "readme_path": "README.md",
     "readme_sha": "df114d185c796220f3c21f99307fdb450fa3245b",
-    "stars": 15255
+    "stars": 15513
   },
   "jangviktor-web/nihaixia": {
     "classification": null,
@@ -5247,7 +5319,7 @@
     "pushed_at": "2026-12-03T18:38:38Z",
     "readme_path": "README.md",
     "readme_sha": "2c93dd81d3488c96d1844d5faa423e6966a21d4f",
-    "stars": 4408
+    "stars": 4417
   },
   "jbarbier/CLAUDE.md": {
     "classification": {
@@ -5314,7 +5386,7 @@
     "pushed_at": "2026-11-26T09:23:27Z",
     "readme_path": "README.md",
     "readme_sha": "6318f8e48157de791f8bdaff0dd0afd3a5b27b87",
-    "stars": 6476
+    "stars": 6480
   },
   "johnlindquist/mdflow": {
     "classification": null,
@@ -5558,7 +5630,7 @@
     "pushed_at": "2026-10-02T03:17:52Z",
     "readme_path": "README.ja.md",
     "readme_sha": "4e5b601612a5b6789f9c5b97980692843feb4edc",
-    "stars": 13531
+    "stars": 13552
   },
   "kaomei/stickman-video-director": {
     "classification": null,
@@ -5598,10 +5670,10 @@
       "skills/directing-stickman-videos/references/b1-b2-b3-native-portrait.md",
       "skills/directing-stickman-videos/references/b1-b2-b3-reference-acceptance.md"
     ],
-    "pushed_at": "2026-12-03T03:05:48Z",
+    "pushed_at": "2026-12-04T06:14:53Z",
     "readme_path": "README.en.md",
-    "readme_sha": "45e4304535556d205da1a16bdd7f172e86eec1c6",
-    "stars": 9761
+    "readme_sha": "f9fc8234f0cf70c2f5abee5a0a87e91876ea2533",
+    "stars": 9859
   },
   "kubai087/kubai-icons": {
     "classification": null,
@@ -5646,7 +5718,7 @@
     "pushed_at": "2026-11-28T14:46:50Z",
     "readme_path": "README.md",
     "readme_sha": "5ace84807a82ac9b976bc2ad6a20b01943eed546",
-    "stars": 1543
+    "stars": 1544
   },
   "kwakseongjae/oh-my-design": {
     "classification": null,
@@ -5729,7 +5801,7 @@
       "design-md/ana/DESIGN.md",
       "design-md/and-premium/DESIGN.md"
     ],
-    "pushed_at": "2026-12-03T00:28:24Z",
+    "pushed_at": "2026-12-04T00:34:51Z",
     "readme_path": null,
     "readme_sha": null,
     "stars": 1038
@@ -5759,7 +5831,7 @@
     "pushed_at": "2026-11-11T10:56:24Z",
     "readme_path": "README.en.md",
     "readme_sha": "e509b6d6e873edd01f0230c7008079bf883eb2fc",
-    "stars": 3405
+    "stars": 3409
   },
   "larksuite/cli": {
     "classification": null,
@@ -5799,10 +5871,10 @@
       "skills/lark-markdown/SKILL.md",
       "skills/lark-meeting/SKILL.md"
     ],
-    "pushed_at": "2026-12-03T15:47:36Z",
+    "pushed_at": "2026-12-04T03:43:32Z",
     "readme_path": "README.md",
     "readme_sha": "cd7c85f58772581e0f5e8bab993f59aa55a2aa1d",
-    "stars": 18290
+    "stars": 18303
   },
   "leopiney/linus-torvalds-skills": {
     "classification": {
@@ -5829,7 +5901,7 @@
     "pushed_at": "2026-04-23T14:21:02Z",
     "readme_path": "README.md",
     "readme_sha": "c43a8b66bf7eb2cf8b47f16e6bd57bc73451bf1f",
-    "stars": 303
+    "stars": 304
   },
   "level09/enferno": {
     "classification": null,
@@ -5889,12 +5961,12 @@
     "pushed_at": "2026-11-25T05:54:55Z",
     "readme_path": "README.md",
     "readme_sha": "7fa4a30f85660c9922d7ceebbb4d6ef7839619bb",
-    "stars": 22640
+    "stars": 22656
   },
   "liyupi/awesome-vibe-coding-websites": {
     "classification": null,
     "default_branch": "main",
-    "description": "Vibe coding website templates: 340+ original websites and 720+ live demos built by 13 AI models (GLM, GPT, Gemini, Kimi, Claude, Grok, DeepSeek). Each has the exact prompt and DESIGN.md — paste into Claude Code, Cursor or Codex to build landing pages, SaaS sites, portfolios, stores, dashboards and 3D games. Updated with every new model.",
+    "description": "Vibe coding website templates: 370+ original websites and 750+ live demos built by 14 AI models (GLM, GPT, Gemini, Claude, Kimi, Grok, DeepSeek). Each has the exact prompt and DESIGN.md — paste into Claude Code, Cursor or Codex to build landing pages, SaaS sites, portfolios, stores, dashboards and 3D games. Updated with every new model.",
     "first_seen": "2026-11-30",
     "last_seen": "2026-12-04",
     "markdown_paths": [
@@ -5921,18 +5993,18 @@
       "templates/3d-photo-gallery/DESIGN.md",
       "templates/3d-photo-gallery/prompt.md",
       "templates/3d-photo-gallery/prompt.zh-CN.md",
+      "templates/3d-portal-worlds-journey/DESIGN.md",
+      "templates/3d-portal-worlds-journey/prompt.md",
+      "templates/3d-portal-worlds-journey/prompt.zh-CN.md",
       "templates/3d-product-configurator-page/DESIGN.md",
       "templates/3d-product-configurator-page/prompt.md",
       "templates/3d-product-configurator-page/prompt.zh-CN.md",
-      "templates/3d-product-launch-page/DESIGN.md",
-      "templates/3d-product-launch-page/prompt.md",
-      "templates/3d-product-launch-page/prompt.zh-CN.md",
-      "templates/3d-wooden-fish-tapping-toy/DESIGN.md"
+      "templates/3d-product-launch-page/DESIGN.md"
     ],
-    "pushed_at": "2026-12-03T01:17:48Z",
+    "pushed_at": "2026-12-04T01:25:41Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 437
+    "stars": 439
   },
   "ljagiello/ctf-skills": {
     "classification": null,
@@ -5975,7 +6047,7 @@
     "pushed_at": "2026-12-03T02:56:31Z",
     "readme_path": "README.md",
     "readme_sha": "6da079ed252f12a5625963e06029231880403976",
-    "stars": 3836
+    "stars": 3838
   },
   "machina-sports/sports-skills": {
     "classification": null,
@@ -6094,18 +6166,10 @@
     "pushed_at": "2026-11-27T16:40:14Z",
     "readme_path": "README.md",
     "readme_sha": "e1c52b2fbb50b0df78dd553d9601aed6ac1801af",
-    "stars": 3362
+    "stars": 3379
   },
   "mattpocock/skills": {
-    "classification": {
-      "artifact_path": "CLAUDE.md",
-      "classified_at": "2026-12-04",
-      "confidence": 0.99,
-      "content_checked": true,
-      "kind": "instruction",
-      "label": "CLAUDE.md",
-      "reason": "Reusable repository-wide coding-agent instructions for Claude Code."
-    },
+    "classification": null,
     "default_branch": "main",
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "first_seen": "2026-08-27",
@@ -6142,10 +6206,10 @@
       "skills/engineering/improve-codebase-architecture/SKILL.md",
       "skills/engineering/pr/CREDITS.md"
     ],
-    "pushed_at": "2026-12-03T17:58:20Z",
+    "pushed_at": "2026-12-04T09:07:10Z",
     "readme_path": "README.md",
     "readme_sha": "f7038f139299985eea6c3e18398dbafb379a0010",
-    "stars": 338586
+    "stars": 338956
   },
   "mergisi/awesome-openclaw-agents": {
     "classification": null,
@@ -6188,7 +6252,7 @@
     "pushed_at": "2026-11-04T11:24:53Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 4097
+    "stars": 4099
   },
   "michaelpersonal/goal-forge": {
     "classification": null,
@@ -6233,7 +6297,29 @@
     "pushed_at": "2026-11-24T17:24:11Z",
     "readme_path": "README.md",
     "readme_sha": "5c09f8284bf313378b7181a683f3161ee88dc557",
-    "stars": 1597
+    "stars": 1598
+  },
+  "microsoft/FreeHand": {
+    "classification": null,
+    "default_branch": "main",
+    "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "markdown_paths": [
+      "AGENTS.md",
+      "README.es.md",
+      "README.fr.md",
+      "README.ja.md",
+      "README.ko.md",
+      "README.zh-CN.md",
+      "src/freehand/prompt.md",
+      "THIRD_PARTY_NOTICES.md",
+      ".github/PULL_REQUEST_TEMPLATE.md"
+    ],
+    "pushed_at": "2026-12-04T11:51:48Z",
+    "readme_path": "README.es.md",
+    "readme_sha": "0dcf0f151d3bbf4c64dbf78329afec8e0a2002cb",
+    "stars": 1466
   },
   "microsoft/SkillOpt": {
     "classification": null,
@@ -6276,7 +6362,7 @@
     "pushed_at": "2026-12-02T18:58:58Z",
     "readme_path": "README.md",
     "readme_sha": "66ea3f5b9a6e2b3ab6c0104eb67bd6c333d1d259",
-    "stars": 19549
+    "stars": 19565
   },
   "microsoft/skills": {
     "classification": null,
@@ -6316,10 +6402,10 @@
       ".github/plugins/deep-wiki/agents/wiki-writer.md",
       ".github/plugins/deep-wiki/commands/agents.md"
     ],
-    "pushed_at": "2026-12-03T11:04:53Z",
+    "pushed_at": "2026-12-04T11:03:47Z",
     "readme_path": "README.md",
     "readme_sha": "c6705f4eec812b27d9075fe6a411cea409509bd8",
-    "stars": 3308
+    "stars": 3310
   },
   "mindmuxai/brain.md": {
     "classification": {
@@ -6397,7 +6483,7 @@
     "pushed_at": "2026-11-08T17:21:11Z",
     "readme_path": "README.md",
     "readme_sha": "e289a0ca508f00f7fe82bdd7945c88b2fe4475f9",
-    "stars": 2203
+    "stars": 2213
   },
   "mrhlaingbwardev/agentic-hacking-skills": {
     "classification": null,
@@ -6529,7 +6615,7 @@
     "pushed_at": "2026-12-03T17:06:38Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 172970
+    "stars": 173065
   },
   "multica-ai/andrej-karpathy-skills": {
     "classification": {
@@ -6556,7 +6642,7 @@
     "pushed_at": "2026-04-20T10:05:04Z",
     "readme_path": "README.md",
     "readme_sha": "7cf07a786532bebe01c65179c8e2c3a98cc0a09b",
-    "stars": 238297
+    "stars": 238435
   },
   "muratcankoylan/Agent-Skills-for-Context-Engineering": {
     "classification": {
@@ -6607,7 +6693,7 @@
     "pushed_at": "2026-11-27T00:05:25Z",
     "readme_path": "README.md",
     "readme_sha": "72b930f4c327ce44aba217f0b28f70a8f50ce691",
-    "stars": 18482
+    "stars": 18483
   },
   "muxuuu/serenity-skill": {
     "classification": {
@@ -6641,7 +6727,7 @@
     "pushed_at": "2026-10-11T06:10:53Z",
     "readme_path": "README.en.md",
     "readme_sha": "e4c56573554581357b282f44d5b1b19d64aecd0d",
-    "stars": 4202
+    "stars": 4205
   },
   "mvanhorn/last30days-skill": {
     "classification": null,
@@ -6681,10 +6767,10 @@
       "skills/last30days/references/reddit-session.md",
       "skills/last30days/references/research-runbook.md"
     ],
-    "pushed_at": "2026-12-03T06:41:32Z",
+    "pushed_at": "2026-12-04T06:29:53Z",
     "readme_path": "README.ar.md",
     "readme_sha": "0383eeee98ea389e41d3aed14afc50c75e5d0def",
-    "stars": 80202
+    "stars": 80518
   },
   "mxyhi/ok-skills": {
     "classification": null,
@@ -6754,7 +6840,7 @@
     "pushed_at": "2026-11-24T17:38:55Z",
     "readme_path": "README.md",
     "readme_sha": "182e3e2532faa173a0cb8eb27ac3fcc4857d939e",
-    "stars": 677
+    "stars": 678
   },
   "nanaism/yomiyasu": {
     "classification": null,
@@ -6797,7 +6883,7 @@
     "pushed_at": "2026-11-25T08:20:26Z",
     "readme_path": "README.en.md",
     "readme_sha": "709842204f2d169e059669e35caa5324eadf665e",
-    "stars": 3646
+    "stars": 3651
   },
   "nateherkai/scroll-craft": {
     "classification": {
@@ -6831,7 +6917,7 @@
     "pushed_at": "2026-09-30T13:31:42Z",
     "readme_path": "README.md",
     "readme_sha": "19bf0aba561de2448799651157c742e3f4dfa994",
-    "stars": 5704
+    "stars": 5721
   },
   "nekocode/filetree-skill": {
     "classification": {
@@ -6863,13 +6949,13 @@
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "classification": {
-      "artifact_path": "AGENTS.md",
+      "artifact_path": "CLAUDE.md",
       "classified_at": "2026-12-04",
       "confidence": 1.0,
       "content_checked": true,
       "kind": "skill",
-      "label": "AGENTS.md",
-      "reason": "Reusable AI coding skill instructions for UI/UX design and implementation."
+      "label": "CLAUDE.md",
+      "reason": "Reusable UI/UX coding-agent skill with workspace guidance and searchable design intelligence."
     },
     "default_branch": "main",
     "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
@@ -6887,6 +6973,7 @@
       "README.tr.md",
       "README.uk.md",
       "README.vi.md",
+      "README.zh-Hant.md",
       "README.zh.md",
       ".github/copilot-instructions.md",
       ".claude/skills/banner-design/SKILL.md",
@@ -6904,13 +6991,12 @@
       ".claude/skills/brand/references/asset-organization.md",
       ".claude/skills/brand/references/brand-guideline-template.md",
       ".claude/skills/brand/references/color-palette-management.md",
-      ".claude/skills/brand/references/consistency-checklist.md",
-      ".claude/skills/brand/references/logo-usage-rules.md"
+      ".claude/skills/brand/references/consistency-checklist.md"
     ],
-    "pushed_at": "2026-12-03T10:09:42Z",
+    "pushed_at": "2026-12-04T10:04:35Z",
     "readme_path": "README.az.md",
-    "readme_sha": "84dc31f2a3555096f3855d794dbf1024f0761678",
-    "stars": 158180
+    "readme_sha": "5aee990a1844661ad01267fef4c848847b55acde",
+    "stars": 158547
   },
   "nexu-io/openmotion": {
     "classification": null,
@@ -6950,10 +7036,10 @@
       "library/design/craft/anti-ai-slop.md",
       "library/design/craft/color.md"
     ],
-    "pushed_at": "2026-12-03T15:33:34Z",
+    "pushed_at": "2026-12-04T08:32:20Z",
     "readme_path": "README.md",
     "readme_sha": "8d2d3b7ee1028a6f4bb364ea6247a835fc0f19fc",
-    "stars": 18568
+    "stars": 18681
   },
   "nickrunning/wechat-selkies": {
     "classification": null,
@@ -6969,7 +7055,7 @@
     "pushed_at": "2026-12-01T02:17:14Z",
     "readme_path": "README.md",
     "readme_sha": "04bc1290456c9a30b2b4d0001bd5876357340652",
-    "stars": 4707
+    "stars": 4725
   },
   "nicobailon/visual-explainer": {
     "classification": null,
@@ -7012,7 +7098,7 @@
     "pushed_at": "2026-11-25T23:24:41Z",
     "readme_path": "README.md",
     "readme_sha": "6a8c1fea369775f990d5592d92ab696881435168",
-    "stars": 11437
+    "stars": 11471
   },
   "obra/superpowers": {
     "classification": {
@@ -7063,7 +7149,7 @@
     "pushed_at": "2026-11-28T05:13:56Z",
     "readme_path": "README.md",
     "readme_sha": "c5bb59fdaf17ba154e803c549cd71a73ef36c24b",
-    "stars": 332232
+    "stars": 332596
   },
   "ohad6k/emulo": {
     "classification": null,
@@ -7118,7 +7204,7 @@
     "pushed_at": "2026-10-30T12:45:28Z",
     "readme_path": "README.en.md",
     "readme_sha": "8502a309f32bc7b25ac14b9cdb22f8b379c13d59",
-    "stars": 30831
+    "stars": 30871
   },
   "originalankur/GenerateAgents.md": {
     "classification": {
@@ -7189,7 +7275,7 @@
     "pushed_at": "2026-11-08T23:10:04Z",
     "readme_path": "README.md",
     "readme_sha": "f0d0d5156d6f85d28290a9a57951a98686e84f80",
-    "stars": 28507
+    "stars": 28520
   },
   "plannotator/effective-html": {
     "classification": null,
@@ -7225,7 +7311,7 @@
     "pushed_at": "2026-11-24T04:30:08Z",
     "readme_path": "README.md",
     "readme_sha": "a4a66db66edae94c8bcc1a28911a30b3793ff4d5",
-    "stars": 4376
+    "stars": 4377
   },
   "prompt-security/clawsec": {
     "classification": null,
@@ -7265,7 +7351,7 @@
       "skills/picoclaw-traffic-guardian/SKILL.md",
       "skills/picoclaw-traffic-guardian/SPEC.md"
     ],
-    "pushed_at": "2026-12-03T06:45:29Z",
+    "pushed_at": "2026-12-04T06:05:28Z",
     "readme_path": "README.de.md",
     "readme_sha": "429d0b2db1429488032b9b475fff112d1581a099",
     "stars": 1139
@@ -7391,7 +7477,7 @@
     "pushed_at": "2026-11-02T09:51:50Z",
     "readme_path": "README.md",
     "readme_sha": "017939cde2f5f110e7190aa25e08206c416a7416",
-    "stars": 7572
+    "stars": 7573
   },
   "remotion-dev/skills": {
     "classification": null,
@@ -7434,10 +7520,18 @@
     "pushed_at": "2026-12-02T13:16:39Z",
     "readme_path": "README.md",
     "readme_sha": "b3196a294e07e19f4355a1f1ba8e2d192df00a25",
-    "stars": 8702
+    "stars": 8737
   },
   "reposwarm/reposwarm": {
-    "classification": null,
+    "classification": {
+      "artifact_path": "CLAUDE.md",
+      "classified_at": "2026-12-04",
+      "confidence": 0.99,
+      "content_checked": true,
+      "kind": "instruction",
+      "label": "CLAUDE.md",
+      "reason": "CLAUDE.md provides repository-specific guidance for Claude Code, explicitly instructing how to work with this codebase."
+    },
     "default_branch": "main",
     "description": "Open-source multi-repo architecture discovery for AI coding agents. Analyze repositories, generate standardized .arch.md files, and keep them in a central results hub for agent context, onboarding and architecture reviews. GitHub, GitLab, CodeCommit, Azure DevOps and Bitbucket. Apache-2.0.",
     "first_seen": "2026-11-08",
@@ -7560,10 +7654,10 @@
       "assets/skills-zh/comet-archive/SKILL.md",
       "assets/skills-zh/comet-build/SKILL.md"
     ],
-    "pushed_at": "2026-12-03T15:08:04Z",
+    "pushed_at": "2026-12-04T09:51:52Z",
     "readme_path": "README-zh.md",
     "readme_sha": "5b1add7b0c13d34beae4581209c7b248d520ff15",
-    "stars": 3333
+    "stars": 3335
   },
   "s1dashu/ip-as-logo-skill": {
     "classification": {
@@ -7585,7 +7679,7 @@
     "pushed_at": "2026-11-06T17:50:39Z",
     "readme_path": "README.md",
     "readme_sha": "3548f673452e6e857d23e6c5f1c33ed0b3c9aec3",
-    "stars": 6798
+    "stars": 6807
   },
   "samber/cc-skills-golang": {
     "classification": null,
@@ -7628,7 +7722,7 @@
     "pushed_at": "2026-12-01T12:56:35Z",
     "readme_path": "README.md",
     "readme_sha": "668b4abfd67fc3f5fa9c89d598c15c6464793d8d",
-    "stars": 4050
+    "stars": 4063
   },
   "sanjeed5/awesome-cursor-rules-mdc": {
     "classification": null,
@@ -7711,10 +7805,25 @@
       "skills/scenario-gpt-image/SKILL.md",
       "skills/scenario-grok-imagine-image/SKILL.md"
     ],
-    "pushed_at": "2026-12-02T20:58:32Z",
+    "pushed_at": "2026-12-04T09:59:25Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 4696
+    "stars": 4779
+  },
+  "sdtgrthndndnndnfjfetjst/dfhy": {
+    "classification": null,
+    "default_branch": "main",
+    "description": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "markdown_paths": [
+      "README.en.md",
+      "CONTRIBUTING.en.md"
+    ],
+    "pushed_at": "2026-12-04T10:01:41Z",
+    "readme_path": "README.en.md",
+    "readme_sha": "2c1a5a7fa345daa3530e20c35e380535b2a28633",
+    "stars": 4772
   },
   "seb1n/awesome-ai-agent-skills": {
     "classification": null,
@@ -7757,7 +7866,7 @@
     "pushed_at": "2026-08-09T22:29:16Z",
     "readme_path": "README.md",
     "readme_sha": "db00d4ffd16a028aa0145e44031d239955984912",
-    "stars": 267
+    "stars": 268
   },
   "sickn33/agentic-awesome-skills": {
     "classification": null,
@@ -7797,10 +7906,10 @@
       "skills/20-andruia-niche-intelligence/SKILL.md",
       "skills/2slides-ppt-generator/SKILL.md"
     ],
-    "pushed_at": "2026-12-03T23:06:05Z",
+    "pushed_at": "2026-12-04T08:44:38Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 50795
+    "stars": 50820
   },
   "signerlabs/ShipSwift": {
     "classification": null,
@@ -7939,7 +8048,7 @@
     "pushed_at": "2026-11-28T14:44:33Z",
     "readme_path": "README.md",
     "readme_sha": "6bee1ade28f1cecb98458019fb4c8b790938d77b",
-    "stars": 3196
+    "stars": 3213
   },
   "t3dotgg/tstack": {
     "classification": null,
@@ -7959,10 +8068,10 @@
       "skills/sol-loop/SKILL.md",
       "skills/takeover/SKILL.md"
     ],
-    "pushed_at": "2026-12-03T22:56:37Z",
+    "pushed_at": "2026-12-04T04:35:57Z",
     "readme_path": "README.md",
     "readme_sha": "4333b32b7375a096a3cb2c7116c5b2469f7585b2",
-    "stars": 4504
+    "stars": 4512
   },
   "tech-leads-club/agent-skills": {
     "classification": null,
@@ -8021,10 +8130,10 @@
       ".github/ISSUE_TEMPLATE/bug_report.md",
       ".github/ISSUE_TEMPLATE/feature_request.md"
     ],
-    "pushed_at": "2026-12-03T22:21:44Z",
+    "pushed_at": "2026-12-03T23:24:50Z",
     "readme_path": "README.md",
     "readme_sha": "9517d87a7467a95613b598c187392ea1bf34f827",
-    "stars": 20468
+    "stars": 20476
   },
   "tigerless-labs/design-harness": {
     "classification": null,
@@ -8151,7 +8260,7 @@
     "pushed_at": "2026-12-01T15:08:30Z",
     "readme_path": "README.md",
     "readme_sha": "8238841a7c498846ddca86b22b694f93ae00aaa6",
-    "stars": 102939
+    "stars": 103212
   },
   "twostraws/SwiftAgents": {
     "classification": {
@@ -8173,7 +8282,7 @@
     "pushed_at": "2026-03-05T16:13:56Z",
     "readme_path": "README.md",
     "readme_sha": "5e07cd60a4d123828ea444f005439d5d8f67c6e3",
-    "stars": 1487
+    "stars": 1488
   },
   "twostraws/SwiftUI-Agent-Skill": {
     "classification": null,
@@ -8199,7 +8308,7 @@
     "pushed_at": "2026-10-26T16:53:18Z",
     "readme_path": "README.md",
     "readme_sha": "12e282c9336a10d31c23d53a586d2049e2b77525",
-    "stars": 6654
+    "stars": 6657
   },
   "unicodef1wn/grokbot-field-notes": {
     "classification": null,
@@ -8242,7 +8351,7 @@
     "pushed_at": "2026-09-20T12:10:08Z",
     "readme_path": "README.md",
     "readme_sha": "21873e4423a7b2aa2f2bf67159db19c4c889fcf5",
-    "stars": 735
+    "stars": 736
   },
   "uxKero/anydesign": {
     "classification": null,
@@ -8259,7 +8368,7 @@
     "pushed_at": "2026-09-15T00:38:13Z",
     "readme_path": "README.md",
     "readme_sha": "d674e127c72b56b1fc9bf1a48ac8dfe44451d947",
-    "stars": 260
+    "stars": 261
   },
   "vercel-labs/agent-skills": {
     "classification": null,
@@ -8302,7 +8411,7 @@
     "pushed_at": "2026-11-20T19:20:13Z",
     "readme_path": "README.md",
     "readme_sha": "396ef38284797174c737942a9cc84fc09680b705",
-    "stars": 35417
+    "stars": 35442
   },
   "vercel-labs/lat.md": {
     "classification": {
@@ -8368,6 +8477,7 @@
       ".vc/automations/workflows/triage/skills/triage/SKILL.md",
       ".automations/factory-board.md",
       ".changeset/board-automation-layout.md",
+      ".changeset/clone-symlinks.md",
       ".changeset/find-partial-matches.md",
       ".changeset/global-lock-migration.md",
       ".changeset/unify-security-audits.md",
@@ -8379,10 +8489,10 @@
       ".vc/automations/workflows/pr-labeling/workflow.md",
       ".vc/automations/workflows/triage/workflow.md"
     ],
-    "pushed_at": "2026-12-03T15:42:09Z",
+    "pushed_at": "2026-12-04T04:58:31Z",
     "readme_path": "README.md",
-    "readme_sha": "28aaaafefaf0b00dcb0b0a3465b6b74665094d3f",
-    "stars": 42202
+    "readme_sha": "db9c6c7828f763628230842ca38a08db1ed809d4",
+    "stars": 42300
   },
   "vibeforge1111/vibeship-spawner-skills": {
     "classification": null,
@@ -8430,12 +8540,12 @@
   "video-db/call.md": {
     "classification": {
       "artifact_path": "tasks/todo.md",
-      "classified_at": "2026-11-18",
+      "classified_at": "2026-12-04",
       "confidence": 1.0,
       "content_checked": true,
       "kind": "unrelated",
       "label": "todo.md",
-      "reason": "Internal implementation plan for maintaining the Call.md application, not a reusable agent instruction or Markdown format."
+      "reason": "The Markdown is an internal implementation and issue-tracking todo for an ordinary meeting-recording application."
     },
     "default_branch": "main",
     "description": "Turn meetings into live agent loops. Record, transcribe, and analyze meetings with real-time AI intelligence — before, during, and after calls.",
@@ -8444,10 +8554,42 @@
     "markdown_paths": [
       "tasks/todo.md"
     ],
-    "pushed_at": "2026-11-18T01:04:40Z",
+    "pushed_at": "2026-12-04T07:55:55Z",
     "readme_path": "README.md",
     "readme_sha": "95c03e07f84af2927ff1fd4e1f6df4d72bffe661",
     "stars": 2707
+  },
+  "virgiliojr94/book-to-skill": {
+    "classification": null,
+    "default_branch": "master",
+    "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "markdown_paths": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md",
+      "README.ja.md",
+      "README.ru.md",
+      "README.zh-CN.md",
+      "BACKERS.md",
+      "GENERATION.md",
+      "SECURITY-NOTICE.md",
+      ".github/PULL_REQUEST_TEMPLATE.md",
+      "references/search-and-read.md",
+      ".github/ISSUE_TEMPLATE/bug_report.md",
+      ".github/ISSUE_TEMPLATE/feature_request.md",
+      "evals/datasets/eval001/corpus/syn-adr-01.md",
+      "evals/datasets/eval001/corpus/syn-git-01.md",
+      "evals/datasets/eval001/corpus/syn-py-01.md",
+      "evals/datasets/eval001/corpus/syn-runbook-01.md",
+      "evals/datasets/eval001/corpus/syn-sre-01.md",
+      "evals/datasets/eval001/corpus/syn-sre-02.md"
+    ],
+    "pushed_at": "2026-12-03T23:53:10Z",
+    "readme_path": "README.ja.md",
+    "readme_sha": "a490daa1767a5dc1905d361073ea60ae35b3a93a",
+    "stars": 39679
   },
   "vuejs-ai/skills": {
     "classification": null,
@@ -8490,7 +8632,7 @@
     "pushed_at": "2026-10-23T14:53:15Z",
     "readme_path": "README.md",
     "readme_sha": "7d4735237b8a9539b9b7907afd71ab1225e684f7",
-    "stars": 3406
+    "stars": 3411
   },
   "wasp-lang/open-saas": {
     "classification": null,
@@ -8505,10 +8647,10 @@
       "template/app/.agents/skills/guided-tour/SKILL.md",
       ".github/pull_request_template.md"
     ],
-    "pushed_at": "2026-12-03T12:15:23Z",
+    "pushed_at": "2026-12-04T10:15:13Z",
     "readme_path": "README.md",
     "readme_sha": "acc2a046717a495b2b616c0f72869a87a1326ae3",
-    "stars": 16535
+    "stars": 16537
   },
   "wataru-maeda/react-native-boilerplate": {
     "classification": null,
@@ -8585,18 +8727,10 @@
     "pushed_at": "2026-10-18T20:20:24Z",
     "readme_path": "README.md",
     "readme_sha": "fa98bff1a617aa8e5edf1b7b87c866815b6fa1bc",
-    "stars": 30317
+    "stars": 30386
   },
   "wiltodelta/remove-ai-watermarks": {
-    "classification": {
-      "artifact_path": "skills/remove-ai-watermarks/SKILL.md",
-      "classified_at": "2026-12-04",
-      "confidence": 0.99,
-      "content_checked": true,
-      "kind": "skill",
-      "label": "SKILL.md",
-      "reason": "The repository is primarily a CLI/library, while the reusable agent skill artifact is the remove-ai-watermarks SKILL.md."
-    },
+    "classification": null,
     "default_branch": "main",
     "description": "Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip AI provenance metadata. Python library, CLI, and agent skill for SynthID, C2PA, and other AI marks. By Victor Kuznetsov.",
     "first_seen": "2026-10-18",
@@ -8612,10 +8746,10 @@
       ".claude/rules/development.md",
       "data/synthid/research-manifest.md"
     ],
-    "pushed_at": "2026-12-03T21:19:52Z",
+    "pushed_at": "2026-12-04T06:51:43Z",
     "readme_path": "README.md",
     "readme_sha": "6567d7aa7aa3582810c3bd8ee7adb1a51d05267a",
-    "stars": 6637
+    "stars": 6646
   },
   "win4r/openclaw-workspace": {
     "classification": null,
@@ -8697,7 +8831,7 @@
     "pushed_at": "2026-12-02T15:11:02Z",
     "readme_path": "README.md",
     "readme_sha": "900acc3e1745573e7973738fbb54511073dc594a",
-    "stars": 43195
+    "stars": 43211
   },
   "wuyoscar/GPT-Image2-Skill": {
     "classification": null,
@@ -8740,7 +8874,7 @@
     "pushed_at": "2026-11-08T22:34:08Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 6266
+    "stars": 6276
   },
   "xikhar/papercraft": {
     "classification": null,
@@ -8770,7 +8904,7 @@
     "pushed_at": "2026-11-28T00:04:30Z",
     "readme_path": "README.md",
     "readme_sha": "a95b40692d25afbf6aafe5fb04d345fce72ec83a",
-    "stars": 2755
+    "stars": 2857
   },
   "xingkongliang/skills-manager": {
     "classification": null,
@@ -8789,7 +8923,7 @@
     "pushed_at": "2026-12-03T22:56:59Z",
     "readme_path": "README.md",
     "readme_sha": "9a36880710e495ab2e431f80f4ea3b916d02152d",
-    "stars": 7932
+    "stars": 7945
   },
   "xuanxuan321/xuanxuan-prompts": {
     "classification": {
@@ -8861,7 +8995,7 @@
       "skills/dev-guide-generator/SKILL.md",
       "skills/ethical-hacking-methodology/SKILL.md"
     ],
-    "pushed_at": "2026-12-03T00:50:19Z",
+    "pushed_at": "2026-12-04T01:02:08Z",
     "readme_path": null,
     "readme_sha": null,
     "stars": 4734
@@ -8929,7 +9063,7 @@
     "pushed_at": "2026-12-01T10:17:22Z",
     "readme_path": "README.md",
     "readme_sha": "70590cb5fd27cb32276d8f5df1770f6a9f102023",
-    "stars": 5363
+    "stars": 5388
   },
   "zenstory-ai/oh-story-claudecode": {
     "classification": null,
@@ -8969,9 +9103,9 @@
       "skills/story-import/references/outline-reverse.md",
       "skills/story-import/references/structure-mapping-long.md"
     ],
-    "pushed_at": "2026-11-29T03:25:37Z",
+    "pushed_at": "2026-12-04T11:47:44Z",
     "readme_path": "README.md",
-    "readme_sha": "12cdfe5ddf822360087390e14399bf6967a127ba",
-    "stars": 9126
+    "readme_sha": "128d561ddb51bf7e5baf0a0cbad21c00d938eed1",
+    "stars": 9137
   }
 }
