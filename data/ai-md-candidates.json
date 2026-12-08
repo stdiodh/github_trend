@@ -4,7 +4,7 @@
     "default_branch": "main",
     "description": "Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "README.ja.md",
       "README.ko.md",
@@ -40,14 +40,14 @@
     "pushed_at": "2026-12-05T05:00:59Z",
     "readme_path": "README.ja.md",
     "readme_sha": "84816885361cd3468bf7a40bce7271b8618e6b02",
-    "stars": 6574
+    "stars": 6632
   },
   "0xsline/OpenChatCut": {
     "classification": null,
     "default_branch": "main",
     "description": "Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "README_ZH.md",
       "skills/openchatcut/SKILL.md",
@@ -83,14 +83,14 @@
     "pushed_at": "2026-12-02T13:36:25Z",
     "readme_path": "README.md",
     "readme_sha": "ec028c087ecbb11d702d32a4cb37c08f1aa298f9",
-    "stars": 3516
+    "stars": 3538
   },
   "Agents365-ai/drawio-skill": {
     "classification": null,
     "default_branch": "main",
     "description": "Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift diff, CI architecture tests, whiteboard derasterize, interactive HTML/PPTX/Mermaid exports.",
     "first_seen": "2026-09-12",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "README_CN.md",
       "README_JA.md",
@@ -119,14 +119,14 @@
     "pushed_at": "2026-12-05T00:29:02Z",
     "readme_path": "README.md",
     "readme_sha": "df48fa5573f886224fd50fa966f242731debb28e",
-    "stars": 11164
+    "stars": 11182
   },
   "Alejandros17487/ai-jailbreaks": {
     "classification": null,
     "default_branch": "main",
     "description": "AI jailbreaks: 35 paste-ready AI jailbreak prompts for 25+ frontier and open-weight models - system prompts, AGENTS.md specs, and Ollama Modelfiles. Built for AI security research and red-team testing.",
     "first_seen": "2026-10-22",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "glm-zcode-5.3-agents.md",
       "kimi-k3-agents.md",
@@ -162,14 +162,14 @@
     "pushed_at": "2026-10-21T14:49:16Z",
     "readme_path": "README.md",
     "readme_sha": "357c11abb2adc463152c326f323760f2a825b025",
-    "stars": 437
+    "stars": 439
   },
   "Alisa0808/vox-director": {
     "classification": null,
     "default_branch": "main",
     "description": "Turn one topic into a finished Vox-style paper-collage explainer/ad video — automated end to end on Atlas Cloud + ffmpeg. An agent skill.",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "SKILL.md",
@@ -185,14 +185,14 @@
     "pushed_at": "2026-10-05T16:15:11Z",
     "readme_path": "README.md",
     "readme_sha": "88e78f5096fd83e784c6bec7580cf3635328f9cd",
-    "stars": 3459
+    "stars": 3479
   },
   "AminBlg/SimpleEnglish": {
     "classification": null,
     "default_branch": "main",
     "description": "Agent skill: make LLMs write docs in ASD-STE100 Simplified Technical",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "prompts/system-prompt.md",
       "skills/simple-english/SKILL.md",
@@ -219,10 +219,10 @@
       "evals/results/rerun-2026-10-05/in/2.0.1-file.md",
       "evals/results/rerun-2026-10-05/in/2.1.1-block.md"
     ],
-    "pushed_at": "2026-12-06T15:54:10Z",
+    "pushed_at": "2026-12-08T08:53:18Z",
     "readme_path": "README.md",
     "readme_sha": "550c26cf203f23c85985e96c1ff6dd797be938e4",
-    "stars": 4818
+    "stars": 4826
   },
   "Anbeeld/AGENTS.md": {
     "classification": {
@@ -237,7 +237,7 @@
     "default_branch": "main",
     "description": "Global instructions for coding agents: evidence, parallelization, validation, all in one AGENTS.md / CLAUDE.md",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md"
     ],
@@ -259,7 +259,7 @@
     "default_branch": "main",
     "description": "\"Humanizer\" rules that make AI text sharper, genre-aware, with concrete anchors and self-auditing workflow",
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/writing/SKILL.md",
       "skills/writing/references/editing-integrity.md",
@@ -284,7 +284,7 @@
     "default_branch": "main",
     "description": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.",
     "first_seen": "2026-10-03",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/appllama-app-design-skill/SKILL.md",
       "skills/appllama-usage/SKILL.md",
@@ -300,7 +300,7 @@
     "pushed_at": "2026-11-21T04:50:38Z",
     "readme_path": "README.md",
     "readme_sha": "36cc976d09c80d5d02cc8b18933386135ed9cdcc",
-    "stars": 5841
+    "stars": 5860
   },
   "Austin1serb/agents-md": {
     "classification": {
@@ -315,7 +315,7 @@
     "default_branch": "main",
     "description": "AGENTS.md patterns for context engineering in coding agents: safer command output, token efficiency, validation, and prompt-injection resistance.",
     "first_seen": "2026-09-05",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "change-codex-system-prompt.md",
@@ -326,14 +326,14 @@
     "pushed_at": "2026-07-15T00:01:39Z",
     "readme_path": "README.md",
     "readme_sha": "995d64d99dacae5681704c45e4d339976e4feaae",
-    "stars": 172
+    "stars": 173
   },
   "AvdLee/SwiftUI-Agent-Skill": {
     "classification": null,
     "default_branch": "main",
     "description": "Add expert SwiftUI Best Practices guidance to your AI coding tool (Agent Skills open format).",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       ".github/copilot-instructions.md",
@@ -369,7 +369,7 @@
     "pushed_at": "2026-11-06T08:39:49Z",
     "readme_path": "README.md",
     "readme_sha": "747604282c143913bfb8f409f097b9c28533ff5a",
-    "stars": 3956
+    "stars": 3957
   },
   "BayramAnnakov/claude-reflect": {
     "classification": {
@@ -384,7 +384,7 @@
     "default_branch": "main",
     "description": "A self-learning system for Claude Code that captures corrections, positive feedback, and preferences — then syncs them to CLAUDE.md and AGENTS.md.",
     "first_seen": "2026-08-29",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "SKILL.md",
@@ -399,7 +399,7 @@
     "pushed_at": "2026-10-03T05:33:46Z",
     "readme_path": "README.md",
     "readme_sha": "d351fcbbc19f502a8ecedb50709433c7b9aba340",
-    "stars": 2017
+    "stars": 2019
   },
   "CallMeGuLab/dsh-purge-safe": {
     "classification": null,
@@ -449,7 +449,7 @@
     "default_branch": "main",
     "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/100x-adhd/SKILL.md",
       "skills/100x-bakeoff/SKILL.md",
@@ -482,10 +482,10 @@
       "skills/100x/references/principles.md",
       "skills/100x/references/profile.default.md"
     ],
-    "pushed_at": "2026-12-06T18:49:31Z",
+    "pushed_at": "2026-12-07T21:24:38Z",
     "readme_path": "README.md",
-    "readme_sha": "ec55d61ca9e148d21fde58ffe513844cc6a80dd7",
-    "stars": 4919
+    "readme_sha": "11b6c41d4b6f68ecadfe4ccf01e821eeae16d504",
+    "stars": 5395
   },
   "Dodaios/ste80-humanizer": {
     "classification": null,
@@ -535,7 +535,7 @@
     "default_branch": "main",
     "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -568,17 +568,17 @@
       "skills/blender-weather-fx/SKILL.md",
       "skills/blender-workflow-recipes/SKILL.md"
     ],
-    "pushed_at": "2026-12-04T22:36:07Z",
+    "pushed_at": "2026-12-07T19:00:09Z",
     "readme_path": "README.md",
     "readme_sha": "5d16ca59f5ca145024f1eb5e56ab2b4121bc118b",
-    "stars": 5082
+    "stars": 5222
   },
   "EverMind-AI/SkillCorpus": {
     "classification": null,
     "default_branch": "main",
     "description": "Open-source infrastructure that turns scattered SKILL.md files into curated, retrieval-ready agent-skill corpora—with retrieval and evaluation tooling included.",
     "first_seen": "2026-08-31",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "README.zh-CN.md",
       "skillcorpus_plugin/INSTALL.agent.md",
@@ -599,7 +599,7 @@
     "default_branch": "main",
     "description": "A director agent that learns how your team works: it plans by walking your CLAUDE.md and memory as linked statements, delegates to Claude Code or local models, and keeps each lesson as a gated, versioned patch. Measured: 0.929 vs 0.589.",
     "first_seen": "2026-10-15",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "ai-os/ai-base/AGENTS.md",
@@ -642,7 +642,7 @@
     "default_branch": "main",
     "description": "Drop-in AGENTS.md that makes every coding agent behave like a senior engineer instead of an eager intern. Kills sycophancy, stops drive-by refactors, forces verification loops. Synthesizes Karpathy's four principles and Boris Cherny's Claude Code workflow. Works with Claude Code, Codex, Gemini CLI, Cursor, and the open standard.",
     "first_seen": "2026-08-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md"
     ],
@@ -664,7 +664,7 @@
     "default_branch": "main",
     "description": "中文论文常用排版格式Skills，适用于课程论文、数模竞赛、毕业论文等场景，让llm agent写word论文或者将.md转.docx时可调用",
     "first_seen": "2026-08-31",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "docx-editor-cn/SKILL.md",
       "example/markdown论文/测试论文.md"
@@ -676,18 +676,18 @@
   },
   "Graphify-Labs/graphify": {
     "classification": {
-      "artifact_path": "graphify/skill-aider.md",
-      "classified_at": "2026-12-07",
-      "confidence": 1.0,
+      "artifact_path": "graphify/skill-agents.md",
+      "classified_at": "2026-12-08",
+      "confidence": 0.99,
       "content_checked": true,
       "kind": "skill",
-      "label": "skill-aider.md",
-      "reason": "Reusable agent skill defining Graphify usage and slash commands."
+      "label": "skill-agents.md",
+      "reason": "Reusable /graphify skill instructions for AI coding agents."
     },
     "default_branch": "v8",
     "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "graphify/skill-agents.md",
@@ -720,10 +720,10 @@
       "tools/skillgen/expected/graphify__always_on__agents-md.md",
       "tools/skillgen/expected/graphify__always_on__antigravity-rules.md"
     ],
-    "pushed_at": "2026-12-06T12:16:56Z",
+    "pushed_at": "2026-12-07T23:15:23Z",
     "readme_path": "README.md",
-    "readme_sha": "3e60b8e6c8e3d8ec758a9894ecdf6383942fd04e",
-    "stars": 157907
+    "readme_sha": "c4ff173c91421d2f38a4cbf859de3cc9a2c4991d",
+    "stars": 158330
   },
   "HU-UH/awesome-design-md": {
     "classification": {
@@ -738,7 +738,7 @@
     "default_branch": "main",
     "description": "55个精选网站设计系统 DESIGN.md，可给AI Agent使用生成匹配UI",
     "first_seen": "2026-08-31",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "design-md/airbnb/DESIGN.md",
       "design-md/airtable/DESIGN.md",
@@ -774,14 +774,14 @@
     "pushed_at": "2026-04-05T15:10:09Z",
     "readme_path": "README.md",
     "readme_sha": "5dfe5573c59717b28f355824f9a1e92e360ee014",
-    "stars": 496
+    "stars": 498
   },
   "Illyism/seo-skills": {
     "classification": null,
     "default_branch": "main",
     "description": "30 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex & AI agents: technical SEO roasts, Ahrefs & DataForSEO SERP workflows, first-hand proof KBs, backlinks & GEO.",
     "first_seen": "2026-11-12",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "content/intro/SKILL.md",
       "content/scribiz/SKILL.md",
@@ -817,14 +817,14 @@
     "pushed_at": "2026-12-03T13:11:02Z",
     "readme_path": "README.md",
     "readme_sha": "7faa17c3a9ddf53be98106d2e8863cc7dedb2c44",
-    "stars": 2335
+    "stars": 2345
   },
   "JDhruv14/line-art-animation": {
     "classification": null,
     "default_branch": "main",
     "description": "A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.",
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "skills/line-art-animation/SKILL.md",
@@ -838,7 +838,7 @@
     "pushed_at": "2026-11-28T12:02:52Z",
     "readme_path": "README.md",
     "readme_sha": "2e13f82b46863daf4e4336b4c1d9d9667f08b740",
-    "stars": 1553
+    "stars": 1566
   },
   "Jakeschincariol/day-trader-skill": {
     "classification": {
@@ -853,7 +853,7 @@
     "default_branch": "main",
     "description": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "trader-alerts/SKILL.md",
       "trader-analyst/SKILL.md",
@@ -870,14 +870,14 @@
     "pushed_at": "2026-10-20T14:18:00Z",
     "readme_path": "README.md",
     "readme_sha": "74984ac15f40c47040aaa8ef1921690508847836",
-    "stars": 11221
+    "stars": 11369
   },
   "Jianing1117/jianing-skills": {
     "classification": null,
     "default_branch": "main",
     "description": "Agent skills for Claude Code and Codex: self-reflection, content, slides, WeChat formatting. Copy a folder, done. 加宁的 Skill 合集，能读 SKILL.md 的 Agent 都能装。",
     "first_seen": "2026-10-18",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "awesome-creator-cover/SKILL.md",
       "awesome-creator-positioning/SKILL.md",
@@ -920,7 +920,7 @@
     "default_branch": "main",
     "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -953,17 +953,17 @@
       "skills/caveman-setup/SKILL.md",
       "skills/caveman-stats/SKILL.md"
     ],
-    "pushed_at": "2026-12-07T01:26:02Z",
+    "pushed_at": "2026-12-08T05:22:29Z",
     "readme_path": "README.md",
     "readme_sha": "d4a620ab75fc1bb64e36695a7fc7c3b8109017b3",
-    "stars": 125296
+    "stars": 125508
   },
   "JuneYaooo/rea-video": {
     "classification": null,
     "default_branch": "main",
     "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "skills/rea-video/SKILL.md",
@@ -972,6 +972,7 @@
       "skills/rea-video/references/chatcut.md",
       "skills/rea-video/references/code-render.md",
       "skills/rea-video/references/diy.md",
+      "skills/rea-video/references/doubao.md",
       "skills/rea-video/references/materials.md",
       "skills/rea-video/references/memory.md",
       "skills/rea-video/references/output-template.md",
@@ -994,10 +995,10 @@
       "i18n/README_zh.md",
       "rea_video/capabilities/MATRIX.md"
     ],
-    "pushed_at": "2026-12-07T05:36:13Z",
+    "pushed_at": "2026-12-08T05:47:53Z",
     "readme_path": "README.md",
-    "readme_sha": "64a51599ab9d4ffbd65ecd174b281c55cc49a592",
-    "stars": 16803
+    "readme_sha": "af0fe6416a67558864d57b1e68b497c0acfbe2f7",
+    "stars": 17100
   },
   "K-Dense-AI/mimeo": {
     "classification": {
@@ -1012,7 +1013,7 @@
     "default_branch": "main",
     "description": "Mimeograph an expert into a SKILL.md or AGENTS.md for your agent.",
     "first_seen": "2026-09-02",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "prompts/cluster.md",
       "prompts/critique.md",
@@ -1055,7 +1056,7 @@
     "default_branch": "main",
     "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "skills/13c-metabolic-flux/SKILL.md",
@@ -1088,10 +1089,10 @@
       "skills/datalad/SKILL.md",
       "skills/datamol/SKILL.md"
     ],
-    "pushed_at": "2026-11-30T09:18:39Z",
+    "pushed_at": "2026-12-07T09:22:48Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 59778
+    "stars": 59929
   },
   "K-Dense-AI/scientific-agents": {
     "classification": {
@@ -1106,7 +1107,7 @@
     "default_branch": "main",
     "description": "Expert-thinking AGENTS.md profiles that teach AI agents to reason like senior scientists and engineers.",
     "first_seen": "2026-09-04",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "scientific-agents/accelerator-physicist/AGENTS.md",
       "scientific-agents/accelerator-physicist/CLAUDE.md",
@@ -1142,7 +1143,7 @@
     "pushed_at": "2026-10-02T16:05:56Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 272
+    "stars": 273
   },
   "KKKKhazix/khazix-skills": {
     "classification": {
@@ -1157,7 +1158,7 @@
     "default_branch": "main",
     "description": "数字生命卡兹克开源的 AI Skills 合集 | Agent Skills: leader（帮你定义目标）, neat-freak 洁癖, hv-analysis, khazix-writer & more — Claude Code, Codex & 40+ agents",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "README.en.md",
@@ -1183,7 +1184,7 @@
     "pushed_at": "2026-11-18T12:51:25Z",
     "readme_path": "README.en.md",
     "readme_sha": "09c72589441ed71845bff9dbac787b235752fe98",
-    "stars": 22834
+    "stars": 22857
   },
   "KbWen/agentic-os": {
     "classification": {
@@ -1198,7 +1199,7 @@
     "default_branch": "main",
     "description": "Governance framework for AI coding agents. It runs them through a five-step workflow (plan, build, review, test, ship) where no step counts as done without evidence. Drop-in rules and guardrails for Claude Code, Codex, Cursor, Copilot, and Antigravity, via AGENTS.md.",
     "first_seen": "2026-09-04",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -1234,7 +1235,7 @@
     "pushed_at": "2026-11-30T14:35:00Z",
     "readme_path": "README.md",
     "readme_sha": "6232fa62c30884c88f0b22e1e0db9e61ad2c2239",
-    "stars": 249
+    "stars": 250
   },
   "Khalidabdi1/design-ai": {
     "classification": {
@@ -1249,7 +1250,7 @@
     "default_branch": "main",
     "description": "DESIGN.md examples for AI coding agents, AI design tools, and website-inspired UI generation.",
     "first_seen": "2026-10-26",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "design-md/1password/DESIGN.md",
@@ -1292,7 +1293,7 @@
     "default_branch": "main",
     "description": "A self-improving skill for AI coding agents (Claude Code, Cursor, AGENTS.md): recognize a hard-won golden path in a session and harvest it into a reusable skill/rule for next time.",
     "first_seen": "2026-08-29",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "skills/self-learning/SKILL.md",
@@ -1303,7 +1304,7 @@
     "pushed_at": "2026-09-14T17:06:52Z",
     "readme_path": "README.md",
     "readme_sha": "aa3037781b56aab17b547702f997207bc4f39174",
-    "stars": 922
+    "stars": 924
   },
   "Leonxlnx/taste-skill": {
     "classification": {
@@ -1318,7 +1319,7 @@
     "default_branch": "main",
     "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
     "first_seen": "2026-10-14",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/taste-skill/SKILL.md",
       "skills/taste-skill/references/backgrounds.md",
@@ -1347,7 +1348,7 @@
     "pushed_at": "2026-12-04T13:41:16Z",
     "readme_path": "README.md",
     "readme_sha": "0e5fc527f760df0657f352f1a50d826f67b723a0",
-    "stars": 126495
+    "stars": 126959
   },
   "LukeRenton/explore-claude-code": {
     "classification": {
@@ -1362,7 +1363,7 @@
     "default_branch": "main",
     "description": "Learn Claude Code by exploring it as it was designed - interactive IDE-style docs for commands, MCP, skills, CLAUDE.md and more.",
     "first_seen": "2026-09-01",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       ".claude/agents/core-backend.md",
@@ -1398,7 +1399,7 @@
     "pushed_at": "2026-10-30T07:54:22Z",
     "readme_path": "README.md",
     "readme_sha": "7a19a9fbbf167e7601a58e1e4df28b308714acd8",
-    "stars": 338
+    "stars": 339
   },
   "Meliwat/awesome-ios-design-md": {
     "classification": {
@@ -1413,7 +1414,7 @@
     "default_branch": "main",
     "description": "200 production-grade DESIGN.md design systems for the world's best apps. Framework-neutral plus SwiftUI, Jetpack Compose, and Expo. Hand one to your AI agent, ship pixel-matched UI.",
     "first_seen": "2026-08-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "design-md/dating/bumble/DESIGN-android.md",
       "design-md/dating/bumble/DESIGN-expo.md",
@@ -1449,14 +1450,14 @@
     "pushed_at": "2026-05-21T01:36:59Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 663
+    "stars": 664
   },
   "MengTo/Skills": {
     "classification": null,
     "default_branch": "main",
     "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "agent-skills/web-design/WEB-DESIGN-SKILLS.md",
@@ -1489,17 +1490,17 @@
       "agent-skills/3d/3d-sky-rays/REFERENCES.md",
       "agent-skills/3d/3d-sky-rays/SKILL.md"
     ],
-    "pushed_at": "2026-12-06T17:19:39Z",
+    "pushed_at": "2026-12-08T06:02:30Z",
     "readme_path": "README.md",
-    "readme_sha": "ebc22925c18600bc5a6fdc066f2ac37e22409009",
-    "stars": 9470
+    "readme_sha": "6a4598dd7c9e3adeb3d153c0a70e9b9efc941e16",
+    "stars": 9710
   },
   "Moh4696/cinematic-skill": {
     "classification": null,
     "default_branch": "main",
     "description": "Agent skill for narrated cinematic films built entirely from code.",
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "PROMPT.md",
       "skills/cinematic-film/SKILL.md",
@@ -1513,7 +1514,7 @@
     "pushed_at": "2026-11-09T15:35:12Z",
     "readme_path": "README.md",
     "readme_sha": "dcac98623a25cb8e7c81aea9abeaa4ac940d7455",
-    "stars": 1482
+    "stars": 1522
   },
   "MrLesk/Backlog.md": {
     "classification": {
@@ -1528,7 +1529,7 @@
     "default_branch": "main",
     "description": "Backlog.md - A tool for managing project collaboration between humans and AI Agents in a git ecosystem",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLI-INSTRUCTIONS.md",
@@ -1564,14 +1565,14 @@
     "pushed_at": "2026-12-06T23:12:05Z",
     "readme_path": "README.md",
     "readme_sha": "1167d74538fbeffa004cd8e9ca4bd73b3a3c075d",
-    "stars": 7622
+    "stars": 7641
   },
   "MrLesk/groma.md": {
     "classification": null,
     "default_branch": "main",
     "description": "groma.md - Your architecture as OKF Markdown in Git, and one C4 map you can walk. Scanned from source, curated by you and your agents.",
     "first_seen": "2026-09-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "design-qa.md",
@@ -1607,14 +1608,14 @@
     "pushed_at": "2026-12-06T23:09:17Z",
     "readme_path": "README.md",
     "readme_sha": "d691a6f053e4938935b5a5acfe75dbc5488593b7",
-    "stars": 551
+    "stars": 560
   },
   "NVIDIA/SkillEvaluator": {
     "classification": null,
     "default_branch": "main",
     "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/skillevaluator/BENCHMARK.md",
       "skills/skillevaluator/skill-card.md",
@@ -1645,17 +1646,17 @@
       "THIRD_PARTY_NOTICES.md",
       ".github/PULL_REQUEST_TEMPLATE.md"
     ],
-    "pushed_at": "2026-12-06T19:10:46Z",
+    "pushed_at": "2026-12-08T09:24:23Z",
     "readme_path": "README.md",
     "readme_sha": "00e494593c3196c1bf9391b137e84019ac2d68c6",
-    "stars": 4847
+    "stars": 4880
   },
   "NVIDIA/SkillSpector": {
     "classification": null,
     "default_branch": "main",
     "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       ".opencode/commands/skillspector.md",
       "skills/skill-inspector/SKILL.md",
@@ -1664,14 +1665,14 @@
     "pushed_at": "2026-12-04T10:21:36Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 29023
+    "stars": 29148
   },
   "NVIDIA/skills": {
     "classification": null,
     "default_branch": "main",
     "description": "Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "plugins/nvidia-nvflare/SKILLS-LICENSE.md",
       "plugins/nvidia-skills/BENCHMARK.md",
@@ -1704,17 +1705,17 @@
       "skills/amc-setup-calibration-stack/BENCHMARK.md",
       "skills/amc-setup-calibration-stack/skill-card.md"
     ],
-    "pushed_at": "2026-12-05T10:09:23Z",
+    "pushed_at": "2026-12-07T21:54:18Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 4374
+    "stars": 4389
   },
   "Nanako0129/sepia": {
     "classification": null,
     "default_branch": "main",
     "description": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules for professional prose. Based on StoryScope (arXiv:2604.03136).",
     "first_seen": "2026-08-31",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "README.ja.md",
       "README.zh-CN.md",
@@ -1747,10 +1748,10 @@
       "skills/sepia/references/voices/registry.md",
       "skills/sepia/references/voices/tw-journalism.md"
     ],
-    "pushed_at": "2026-12-05T17:27:59Z",
+    "pushed_at": "2026-12-07T09:24:41Z",
     "readme_path": "README.ja.md",
     "readme_sha": "0ce0b3cabcf11bac6c7f57ba2acf516b791921a6",
-    "stars": 4048
+    "stars": 4062
   },
   "NarratorAI-Studio/narrator-ai-cli-skill": {
     "classification": {
@@ -1765,7 +1766,7 @@
     "default_branch": "main",
     "description": "AI 解说大师 — Agent skill；封装 narrator-ai-cli 供 Claude/Codex 等工具调用",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "README_CN.md",
@@ -1777,7 +1778,7 @@
     "pushed_at": "2026-07-05T14:10:21Z",
     "readme_path": "README.md",
     "readme_sha": "c3901545dcb1a8650713f01908bf99ed69c28493",
-    "stars": 3420
+    "stars": 3427
   },
   "Narwhal-Lab/MagicSkills": {
     "classification": {
@@ -1792,7 +1793,7 @@
     "default_branch": "main",
     "description": "MagicSkills：Stop copying skills between agents. MagicSkills turns scattered SKILL.md folders into reusable, composable, tool-ready capabilities.",
     "first_seen": "2026-09-01",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "README.zh-CN.md",
       "doc/skills管理体系和价值.md",
@@ -1835,7 +1836,7 @@
     "default_branch": "main",
     "description": "Academic literature discovery as a Skill — Claude Code · Codex · any agent that loads SKILL.md. Five sources · four tiers · single-file Shadcn report.",
     "first_seen": "2026-09-04",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "SKILL.md",
@@ -1871,7 +1872,7 @@
     "pushed_at": "2026-11-03T11:53:56Z",
     "readme_path": "README.md",
     "readme_sha": "bd75110057a095e416455fc9bca9c10b56a6b2cf",
-    "stars": 244
+    "stars": 248
   },
   "Oldcircle/geo-sleuth": {
     "classification": {
@@ -1886,7 +1887,7 @@
     "default_branch": "main",
     "description": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot.",
     "first_seen": "2026-10-08",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "README.ja.md",
       "README.zh-CN.md",
@@ -1922,28 +1923,28 @@
     "pushed_at": "2026-12-02T10:45:00Z",
     "readme_path": "README.ja.md",
     "readme_sha": "a82b899c1d0b44f995058408192a68838a8268c3",
-    "stars": 8268
+    "stars": 8322
   },
   "OnlyTerp/UltraCode-Shim": {
     "classification": null,
     "default_branch": "main",
     "description": "Give Claude Code's ultracode mode to ANY model you already pay for. A tiny local proxy + one config.json. Point your AI at AGENTS.md and it sets itself up.",
     "first_seen": "2026-08-31",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md"
     ],
     "pushed_at": "2026-08-22T21:51:45Z",
     "readme_path": "README.md",
     "readme_sha": "661596827868d4d64e350490b69d666020356c45",
-    "stars": 446
+    "stars": 447
   },
   "OpenMontageInc/OpenMontage": {
     "classification": null,
     "default_branch": "main",
     "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -1979,14 +1980,14 @@
     "pushed_at": "2026-12-01T18:05:51Z",
     "readme_path": "README.md",
     "readme_sha": "add26aa3313c01b3e9ff4cec52dbae0bfa0e58ff",
-    "stars": 85979
+    "stars": 86283
   },
   "Owl-Listener/designer-skills": {
     "classification": null,
     "default_branch": "main",
     "description": "Designer Skills Collection: agentic skills, commands, and plugins for design — from research to systems, UI, interaction, and delivery.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL_TEMPLATE.md",
       ".github/ISSUE_TEMPLATE/new-skill-or-command.md",
@@ -2022,7 +2023,7 @@
     "pushed_at": "2026-11-30T23:30:15Z",
     "readme_path": "README.md",
     "readme_sha": "eb0f5816077ef8023a5f42ecf07dfb8a98b93b74",
-    "stars": 3623
+    "stars": 3640
   },
   "Paramchoudhary/ResumeSkills": {
     "classification": {
@@ -2037,7 +2038,7 @@
     "default_branch": "main",
     "description": "A collection of AI agent skills focused on resume optimization, job applications, and career development. Built for job seekers, career changers, and professionals who want Claude Code to help with resume writing, ATS optimization, interview prep, and strategic job search.",
     "first_seen": "2026-08-28",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/academic-cv-builder/SKILL.md",
       "skills/application-form-filler/SKILL.md",
@@ -2072,14 +2073,14 @@
     "pushed_at": "2026-06-19T07:20:29Z",
     "readme_path": "README.md",
     "readme_sha": "36ff95adc98fac4ee62f85fa4813f8f15d0cea5b",
-    "stars": 3483
+    "stars": 3508
   },
   "Piebald-AI/tweakcc": {
     "classification": null,
     "default_branch": "main",
     "description": "Customize Claude Code's system prompts, create custom toolsets, input pattern highlighters, themes/thinking verbs/spinners, customize input box & user message styling, support AGENTS.md, unlock private/unreleased features, and much more.  Supports both native/npm installs on all platforms.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       ".claude/skills/patch-creation/SKILL.md"
@@ -2094,7 +2095,7 @@
     "default_branch": "main",
     "description": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。",
     "first_seen": "2026-10-05",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "README.ja.md",
       "README.zh-CN.md",
@@ -2130,7 +2131,7 @@
     "pushed_at": "2026-12-04T12:26:21Z",
     "readme_path": "README.ja.md",
     "readme_sha": "954ec8cdd043ec3cdbb9d5364aff76d1fd93f878",
-    "stars": 6865
+    "stars": 6880
   },
   "RKiding/Awesome-finance-skills": {
     "classification": {
@@ -2145,7 +2146,7 @@
     "default_branch": "main",
     "description": "A collection of Awesome Finance Agent Skills for free and easy to start | 一系列开源免费的金融分析Agent Skills",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/alphaear-deepear-lite/SKILL.md",
       "skills/alphaear-logic-visualizer/SKILL.md",
@@ -2167,14 +2168,14 @@
     "pushed_at": "2026-03-29T05:03:47Z",
     "readme_path": "README.md",
     "readme_sha": "b51262eecc6156f7de994e640ad017a170612b74",
-    "stars": 3154
+    "stars": 3157
   },
   "Railly/tinte": {
     "classification": null,
     "default_branch": "main",
     "description": "Compile your design system into an Agent Plugin. Extract an identity from any reference, emit SKILL.md + tokens.css, lint what bypasses your tokens.",
     "first_seen": "2026-08-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "skills/ray/SKILL.md",
@@ -2196,7 +2197,7 @@
     "default_branch": "main",
     "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "references/bundle-from-sources.md",
@@ -2220,7 +2221,7 @@
     "pushed_at": "2026-10-24T02:19:43Z",
     "readme_path": "README.md",
     "readme_sha": "4363d15909d7bfb8769f596f96621808fb176021",
-    "stars": 7573
+    "stars": 9437
   },
   "ScrapeCreators/social-media-research-skills": {
     "classification": {
@@ -2235,7 +2236,7 @@
     "default_branch": "main",
     "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor, Codex, Gemini CLI.",
     "first_seen": "2026-08-28",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -2256,7 +2257,7 @@
     "pushed_at": "2026-08-26T17:26:01Z",
     "readme_path": "README.md",
     "readme_sha": "e091165b832ec255f978aed55884ad2e34ac7f0c",
-    "stars": 8962
+    "stars": 9048
   },
   "Shubhamsaboo/awesome-llm-apps": {
     "classification": {
@@ -2271,7 +2272,7 @@
     "default_branch": "main",
     "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "advanced_llm_apps/take-back-your-tv/agent.md",
       "agent_skills/advisor-orchestrator-worker/SKILL.md",
@@ -2307,7 +2308,7 @@
     "pushed_at": "2026-12-05T06:13:02Z",
     "readme_path": "README.md",
     "readme_sha": "38345f3ff7cdbba40660d15056ba725d7a980db4",
-    "stars": 147101
+    "stars": 147191
   },
   "SlideSpeak/presentation-design-prompts": {
     "classification": {
@@ -2322,7 +2323,7 @@
     "default_branch": "main",
     "description": "Free presentation slide design.md you can paste into ChatGPT, Claude or any of your AI tools.",
     "first_seen": "2026-09-06",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "prompts/10-20-30-rule/PROMPT.md",
       "prompts/a16z-style/PROMPT.md",
@@ -2358,14 +2359,14 @@
     "pushed_at": "2026-09-30T15:06:23Z",
     "readme_path": "README.md",
     "readme_sha": "9c76c6e1c983f96f2527c2a6e4def542e9944851",
-    "stars": 250
+    "stars": 254
   },
   "SnailSploit/Claude-Red": {
     "classification": null,
     "default_branch": "main",
     "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "Skills/active-directory/offensive-active-directory/SKILL.md",
       "Skills/active-directory/offensive-netexec/SKILL.md",
@@ -2401,7 +2402,7 @@
     "pushed_at": "2026-11-17T14:13:12Z",
     "readme_path": "README.md",
     "readme_sha": "0858a54b75c0a29021e4ca7b7d69fbbee40c3bce",
-    "stars": 11957
+    "stars": 11993
   },
   "Tencent/SkillHone": {
     "classification": null,
@@ -2430,7 +2431,7 @@
     "default_branch": "main",
     "description": "Open-source library of AI agent skills — SKILL.md files for Claude Code, Codex, Gemini CLI, Cursor",
     "first_seen": "2026-09-05",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "use-cases/add-persistent-memory-to-ai-agent.md",
       "use-cases/automate-browser-workflows-with-ai-agents.md",
@@ -2466,7 +2467,7 @@
     "pushed_at": "2026-11-08T14:54:44Z",
     "readme_path": "README.md",
     "readme_sha": "ac3c9b4a6eb10b9334d4ba3af583cc07fd1e80ee",
-    "stars": 227
+    "stars": 229
   },
   "ThaddaeusSandidge/BorisChernyClaudeMarkdown": {
     "classification": {
@@ -2481,14 +2482,14 @@
     "default_branch": "main",
     "description": "A template CLAUDE.md file implementing Agentic Context Engineering (ACE)",
     "first_seen": "2026-09-02",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md"
     ],
     "pushed_at": "2026-02-24T03:15:22Z",
     "readme_path": "README.md",
     "readme_sha": "8d9c1730cc5e374854e9bd85f3d8fab9cc3bacfc",
-    "stars": 191
+    "stars": 192
   },
   "TheDecipherist/claude-code-mastery": {
     "classification": {
@@ -2503,7 +2504,7 @@
     "default_branch": "main",
     "description": "The complete guide to Claude Code: CLAUDE.md, hooks, skills, MCP servers, and commands",
     "first_seen": "2026-08-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "skills/commit-messages/SKILL.md",
@@ -2521,12 +2522,55 @@
     "readme_sha": "18ec771af5403b70c79ed6e7bc4537549f793e52",
     "stars": 561
   },
+  "ThreatDefence/agentic-attack-detections": {
+    "classification": null,
+    "default_branch": "main",
+    "description": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "markdown_paths": [
+      "frameworks/agent-zero/source-code-signals.md",
+      "frameworks/agentic-bug-hunter/coverage.md",
+      "frameworks/agentic-bug-hunter/hunting-order.md",
+      "frameworks/agentic-bug-hunter/source-code-signals.md",
+      "frameworks/burp-ai-agent/coverage.md",
+      "frameworks/burp-ai-agent/hunting-order.md",
+      "frameworks/burp-ai-agent/source-code-signals.md",
+      "frameworks/chying-agent/coverage.md",
+      "frameworks/chying-agent/hunting-order.md",
+      "frameworks/chying-agent/source-code-signals.md",
+      "frameworks/ctf-agent/coverage.md",
+      "frameworks/ctf-agent/hunting-order.md",
+      "frameworks/ctf-agent/source-code-signals.md",
+      "frameworks/cyber-autoagent/coverage.md",
+      "frameworks/cyber-autoagent/hunting-order.md",
+      "frameworks/cyber-autoagent/source-code-signals.md",
+      "frameworks/ghostcrew-pentestagent/coverage.md",
+      "frameworks/ghostcrew-pentestagent/hunting-order.md",
+      "frameworks/ghostcrew-pentestagent/source-code-signals.md",
+      "frameworks/luan1aoagent/source-code-signals.md",
+      "frameworks/pentest-agent-suite/coverage.md",
+      "frameworks/pentest-agent-suite/hunting-order.md",
+      "frameworks/pentest-agent-suite/source-code-signals.md",
+      "frameworks/pentestagent/coverage.md",
+      "frameworks/pentestagent/hunting-order.md",
+      "frameworks/pentestagent/source-code-signals.md",
+      "CONTRIBUTORS.md",
+      ".github/ISSUE_TEMPLATE.md",
+      ".github/PULL_REQUEST_TEMPLATE.md",
+      "generated/SUMMARY.md"
+    ],
+    "pushed_at": "2026-12-08T04:32:47Z",
+    "readme_path": "README.md",
+    "readme_sha": "dd979013cf6f6aee24f26f26cd30c9e02d662591",
+    "stars": 1450
+  },
   "Trystan-SA/product-engineer-skills": {
     "classification": null,
     "default_branch": "main",
     "description": "Agent skills for product engineers: count the clicks on your happy path, test flows against a UX budget, plan adoption, instrument analytics, and design and read A/B tests. For Claude Code, Codex and any SKILL.md agent.",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/ab-test-design/SKILL.md",
       "skills/accessibility-audit/SKILL.md",
@@ -2547,7 +2591,7 @@
     "pushed_at": "2026-11-23T14:58:40Z",
     "readme_path": "README.md",
     "readme_sha": "8205f75ad1f5e383e6bf0208d27d0e3bb02fa9b9",
-    "stars": 2072
+    "stars": 2075
   },
   "VoltAgent/awesome-design-md": {
     "classification": {
@@ -2562,7 +2606,7 @@
     "default_branch": "main",
     "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "design-md/1win/DESIGN.md",
       "design-md/airbnb/DESIGN.md",
@@ -2598,14 +2642,14 @@
     "pushed_at": "2026-12-06T17:23:54Z",
     "readme_path": "README.md",
     "readme_sha": "85fa9a0803c267e658660cf1c0ff2f326e0b177f",
-    "stars": 136041
+    "stars": 137098
   },
   "WenyuChiou/ai-research-skills": {
     "classification": null,
     "default_branch": "main",
     "description": "Universal SKILL.md catalog for research workflows: literature review, research design, project memory, manuscript writing, and cross-agent delegation for Claude Code, Codex, Gemini, Cursor, OpenClaw, and generic AI clients.",
     "first_seen": "2026-09-02",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "README.zh-TW.md",
@@ -2638,7 +2682,7 @@
     "pushed_at": "2026-12-06T14:30:43Z",
     "readme_path": "README.md",
     "readme_sha": "7f735dc85e05c329740d90db2b4d10f214b4f719",
-    "stars": 731
+    "stars": 733
   },
   "aakashg/pm-claude-code-setup": {
     "classification": {
@@ -2653,7 +2697,7 @@
     "default_branch": "main",
     "description": "Ready-to-use CLAUDE.md and starter skill for product managers using Claude Code.",
     "first_seen": "2026-09-05",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       ".claude/skills/competitive-analysis/SKILL.md",
@@ -2686,7 +2730,7 @@
     "default_branch": "main",
     "description": "CLAUDE.md best practices",
     "first_seen": "2026-09-01",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "rules/api-design.md",
       "workflows/prompting-patterns.md",
@@ -2704,14 +2748,14 @@
     "pushed_at": "2026-05-18T16:18:25Z",
     "readme_path": "README.md",
     "readme_sha": "54dd3642a2c270bbae5e4f100233f60dce089ce5",
-    "stars": 348
+    "stars": 349
   },
   "addyosmani/agent-skills": {
     "classification": null,
     "default_branch": "main",
     "description": "Production-grade engineering skills for AI coding agents.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -2747,7 +2791,7 @@
     "pushed_at": "2026-12-03T05:46:19Z",
     "readme_path": "README.md",
     "readme_sha": "0cf437f9e6a40e764b01bd1a9716ffa2a1dc07ed",
-    "stars": 123122
+    "stars": 123429
   },
   "addyosmani/web-quality-skills": {
     "classification": {
@@ -2762,7 +2806,7 @@
     "default_branch": "main",
     "description": "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -2784,7 +2828,7 @@
     "pushed_at": "2026-08-24T21:07:36Z",
     "readme_path": "README.md",
     "readme_sha": "2d272c9d09a05e3c439576fdd16e196d3dc1c2d2",
-    "stars": 3177
+    "stars": 3187
   },
   "aeonfun/soul.md": {
     "classification": {
@@ -2799,7 +2843,7 @@
     "default_branch": "main",
     "description": "The best way to build a personality for your agent. Let Claude Code / OpenClaw ingest your data & build your AI soul.",
     "first_seen": "2026-10-17",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "BUILD.md",
@@ -2816,17 +2860,17 @@
   "affaan-m/ECC": {
     "classification": {
       "artifact_path": "AGENTS.md",
-      "classified_at": "2026-12-07",
+      "classified_at": "2026-12-08",
       "confidence": 0.99,
       "content_checked": true,
       "kind": "instruction",
       "label": "AGENTS.md",
-      "reason": "AGENTS.md provides reusable coding-agent instructions and workflows, while CLAUDE.md and translated README are repository guidance or maintenance content."
+      "reason": "AGENTS.md contains reusable coding-agent principles and guidance, while CLAUDE.md and README.zh-CN.md are repository-maintenance or localization files."
     },
     "default_branch": "main",
     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -2859,17 +2903,17 @@
       "agents/fastapi-reviewer.md",
       "agents/flutter-reviewer.md"
     ],
-    "pushed_at": "2026-12-07T04:56:18Z",
+    "pushed_at": "2026-12-07T20:54:38Z",
     "readme_path": "README.zh-CN.md",
     "readme_sha": "567d2578ebf932e58b932273561bc79254f44beb",
-    "stars": 317822
+    "stars": 318857
   },
   "agent-sh/agnix": {
     "classification": null,
     "default_branch": "main",
     "description": "The missing linter and lsp for AI coding assistants. Validate CLAUDE.md, AGENTS.md, SKILL.md, hooks, MCP. Plugin for all major IDEs included, with autofixes.",
     "first_seen": "2026-08-31",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "knowledge-base/agent-config-optional-fields.md",
@@ -2905,21 +2949,21 @@
     "pushed_at": "2026-12-06T22:31:19Z",
     "readme_path": "README.md",
     "readme_sha": "e2859f6b3016ad8cacb9be88daa782736ed4459c",
-    "stars": 514
+    "stars": 513
   },
   "agent0ai/dox": {
     "classification": null,
     "default_branch": "main",
     "description": "Self-documenting AGENTS.md",
     "first_seen": "2026-08-28",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md"
     ],
     "pushed_at": "2026-09-01T19:05:38Z",
     "readme_path": "README.md",
     "readme_sha": "b77fd88f0ed866143ad80d95a05f683ca5c70240",
-    "stars": 1540
+    "stars": 1543
   },
   "agentskills/agentskills": {
     "classification": {
@@ -2934,7 +2978,7 @@
     "default_branch": "main",
     "description": "Specification and documentation for Agent Skills",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "MAINTAINERS.md"
@@ -2942,7 +2986,7 @@
     "pushed_at": "2026-11-04T19:47:27Z",
     "readme_path": "README.md",
     "readme_sha": "247e4a18e908d3bf27092f886f25c2515d84ecbc",
-    "stars": 27939
+    "stars": 27989
   },
   "agentsmd/agents.md": {
     "classification": {
@@ -2957,14 +3001,14 @@
     "default_branch": "main",
     "description": "AGENTS.md — a simple, open format for guiding coding agents",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md"
     ],
     "pushed_at": "2026-09-10T18:46:16Z",
     "readme_path": "README.md",
     "readme_sha": "8ce701e74909d5f08e2810380e0ff15f547aa0c8",
-    "stars": 25892
+    "stars": 25914
   },
   "ailushfoeaorn/fgra": {
     "classification": null,
@@ -2986,7 +3030,7 @@
     "default_branch": "main",
     "description": "md/html 双向流水线 · 三个能力一站式：万物→md / md→精美html / html→md。封装 markitdown + Pandoc + html-to-markdown + trafilatura。4 套反 AI slop 主题。Claude Code skill.",
     "first_seen": "2026-08-29",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "references/design-tokens.md",
@@ -2998,17 +3042,17 @@
       "references/md-to-docx-cookbook.md",
       "references/md-to-html-themes.md"
     ],
-    "pushed_at": "2026-12-05T08:59:37Z",
+    "pushed_at": "2026-12-08T03:58:44Z",
     "readme_path": "README.md",
-    "readme_sha": "9768263bff6abc23e8ff57cd7bbef9f7a09fca13",
-    "stars": 954
+    "readme_sha": "71880680c66c0c4d8d1304fd339729ea041f664b",
+    "stars": 955
   },
   "alirezarezvani/ClaudeForge": {
     "classification": null,
     "default_branch": "dev",
     "description": "A CLAUDE.md Generator and Maintenance tool for for Claude Code to create high-quality CLAUDE.md instruction files — aligned with Anthropic’s best practices for Claude Code.",
     "first_seen": "2026-08-31",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "agent/claude-md-guardian.md",
@@ -3043,7 +3087,7 @@
     "default_branch": "main",
     "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "SKILL-AUTHORING-STANDARD.md",
@@ -3079,7 +3123,7 @@
     "pushed_at": "2026-12-05T05:05:04Z",
     "readme_path": "README.md",
     "readme_sha": "5f8c7679357b31956c7c84a1023a8d58f9d1bf67",
-    "stars": 31000
+    "stars": 31043
   },
   "alpacahq/alpaca-skills": {
     "classification": null,
@@ -3129,7 +3173,7 @@
     "default_branch": "main",
     "description": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.",
     "first_seen": "2026-09-03",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "README-FINAL.md",
@@ -3162,10 +3206,10 @@
       "skills/diagram-design/THIRD_PARTY_LICENSES.md",
       "skills/email-concierge/SKILL.md"
     ],
-    "pushed_at": "2026-12-07T02:13:29Z",
+    "pushed_at": "2026-12-08T07:25:38Z",
     "readme_path": "README-FINAL.md",
     "readme_sha": "927c0791e5d29f8b5dc9fad368b544c5b5f7d2b3",
-    "stars": 10250
+    "stars": 10289
   },
   "andyhuo520/digital-human-koubo": {
     "classification": {
@@ -3180,7 +3224,7 @@
     "default_branch": "main",
     "description": "AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packaging components. Agent skill for Claude Code / Codex / OpenClaw / WorkBuddy …",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "README.zh-CN.md",
       "skills/digital-human-koubo/SKILL.md",
@@ -3211,7 +3255,7 @@
     "pushed_at": "2026-10-31T12:05:46Z",
     "readme_path": "README.md",
     "readme_sha": "9acd708dee8798ac8ade26e6eff8923e9d002841",
-    "stars": 2321
+    "stars": 2324
   },
   "anildash/better-documents": {
     "classification": null,
@@ -3238,7 +3282,7 @@
     "default_branch": "main",
     "description": "Anthony Fu's curated collection of agent skills.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "instructions/nuxt.md",
@@ -3274,7 +3318,7 @@
     "pushed_at": "2026-12-04T10:29:00Z",
     "readme_path": "README.md",
     "readme_sha": "d5363782767a5eb3d5faf8db969950dc0bbaac69",
-    "stars": 6120
+    "stars": 6128
   },
   "anthropics/skills": {
     "classification": {
@@ -3289,7 +3333,7 @@
     "default_branch": "main",
     "description": "Public repository for Agent Skills",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "spec/agent-skills-spec.md",
       "template/SKILL.md",
@@ -3325,7 +3369,7 @@
     "pushed_at": "2026-12-04T17:29:03Z",
     "readme_path": "README.md",
     "readme_sha": "4171c2c9eba15bf2bdefb496d941ba559368438b",
-    "stars": 205230
+    "stars": 205687
   },
   "antonio-clicktoclose/c2c-hormozi-claude-code-brain": {
     "classification": {
@@ -3340,7 +3384,7 @@
     "default_branch": "main",
     "description": "Drop Alex Hormozi's $100M frameworks into Claude Code and get a free AI business advisor. Playbooks, prompts, and a ready-to-use CLAUDE.md config.",
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -3391,13 +3435,12 @@
     "default_branch": "main",
     "description": "Agent skills that make AI coding assistants write production-grade robotics software: ROS 2/ROS 1, perception, testing, bringup, security, LeRobot, imitation and reinforcement learning, MuJoCo and Isaac Sim. Plus a harness that verifies robot code in simulation. For Claude Code, Cursor, Copilot and any SKILL.md agent.",
     "first_seen": "2026-08-31",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "evals/AGENT_PROMPT.md",
       "evals/PROMPT.md",
       ".github/ISSUE_TEMPLATE/new-skill.md",
-      "evals/agentic-robotics-stack-blocks/NOTES.md",
-      "skills/agentic-robotics/SKILL.md",
+      "skills/code-as-policy/SKILL.md",
       "skills/docker-ros2-development/SKILL.md",
       "skills/failure-repair/SKILL.md",
       "skills/imitation-learning/SKILL.md",
@@ -3405,6 +3448,9 @@
       "skills/lerobot/SKILL.md",
       "skills/mujoco/SKILL.md",
       "skills/physical-safety-protocol/SKILL.md",
+      "skills/policy-monitoring/SKILL.md",
+      "skills/policy-motion/SKILL.md",
+      "skills/policy-perception/SKILL.md",
       "skills/rig-onboarding/SKILL.md",
       "skills/robot-app-harness/SKILL.md",
       "skills/robot-bringup/SKILL.md",
@@ -3420,14 +3466,27 @@
       "skills/ros2/SKILL.md",
       "skills/step-structured-programs/SKILL.md",
       "skills/task-contracts/SKILL.md",
-      "skills/trial-evaluation/SKILL.md",
-      "evals/agentic-robotics-stack-blocks/app/LESSONS.md",
-      "skills/failure-repair/references/report-anatomy.md"
+      "skills/trial-evaluation/SKILL.md"
     ],
-    "pushed_at": "2026-12-07T05:00:47Z",
+    "pushed_at": "2026-12-08T05:11:16Z",
     "readme_path": "README.md",
-    "readme_sha": "51eb1aaa3bdb63e287b12955c2a9a65ab4247a05",
-    "stars": 450
+    "readme_sha": "1ccdb9c34baa990da48e7dac4af49c95cd7ed800",
+    "stars": 451
+  },
+  "asgfgtbdbyt/hstbty": {
+    "classification": null,
+    "default_branch": "main",
+    "description": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "markdown_paths": [
+      "README.en.md",
+      "CONTRIBUTING.en.md"
+    ],
+    "pushed_at": "2026-12-08T09:16:06Z",
+    "readme_path": "README.en.md",
+    "readme_sha": "2c1a5a7fa345daa3530e20c35e380535b2a28633",
+    "stars": 4774
   },
   "asnfdjknakjanfj/fase": {
     "classification": null,
@@ -3449,7 +3508,7 @@
     "default_branch": "main",
     "description": "Your AI second brain in one command — open-source Obsidian + Claude Code system with persistent cross-session memory. avenox.lol/beyin.md",
     "first_seen": "2026-09-22",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "scripts/skill.beyin-doktor.windows.md",
       "extras/gorsel-tasarim/SKILL.md",
@@ -3482,17 +3541,17 @@
       "template/📋 Templates/Note.md",
       "template/🔮 850-Companion/Core.md"
     ],
-    "pushed_at": "2026-12-07T03:28:17Z",
+    "pushed_at": "2026-12-08T00:13:49Z",
     "readme_path": "README.md",
     "readme_sha": "5e6bfae7a9b963b5870f7d230c7d2a6a6feab864",
-    "stars": 1100
+    "stars": 1131
   },
   "bangtutorial/bang-motion": {
     "classification": null,
     "default_branch": "main",
     "description": "Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Codex, Gemini CLI, Cursor.",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "references/ae-bridge-higgsfield.md",
@@ -3506,7 +3565,7 @@
     "pushed_at": "2026-09-15T04:45:32Z",
     "readme_path": "README.md",
     "readme_sha": "85143d82b377ad1ccc69222c475d3704c992aaca",
-    "stars": 3558
+    "stars": 3598
   },
   "bergside/awesome-design-skills": {
     "classification": {
@@ -3521,7 +3580,7 @@
     "default_branch": "main",
     "description": "List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex, Cursor, and other AI tools",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/agentic/DESIGN.md",
       "skills/agentic/SKILL.md",
@@ -3557,7 +3616,7 @@
     "pushed_at": "2026-06-28T10:05:22Z",
     "readme_path": "README.md",
     "readme_sha": "9466ecea1615b75488c346d03c298fbb86d8fe10",
-    "stars": 3930
+    "stars": 3947
   },
   "bergside/design-md-chrome": {
     "classification": {
@@ -3572,14 +3631,14 @@
     "default_branch": "main",
     "description": "Chrome extension to extract styles from any website and generate DESIGN.md files and design skills for AI based on TypeUI",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "DESIGN.md"
     ],
     "pushed_at": "2026-05-25T18:28:25Z",
     "readme_path": "README.md",
     "readme_sha": "d1176dab8deda021cb5d97cac06e1a9e3b419d93",
-    "stars": 3254
+    "stars": 3257
   },
   "bholmesdev/hubble.md": {
     "classification": {
@@ -3594,7 +3653,7 @@
     "default_branch": "main",
     "description": "The best notepad for you and your agents",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -3630,7 +3689,7 @@
     "pushed_at": "2026-12-07T02:30:57Z",
     "readme_path": "README.md",
     "readme_sha": "0f48ad9b55a4478d5630054a35a7657571e5e573",
-    "stars": 1542
+    "stars": 1544
   },
   "bkywksj/knowledge-base": {
     "classification": null,
@@ -3688,7 +3747,7 @@
     "default_branch": "main",
     "description": "Agent skill that removes signs of AI-generated writing from text",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "SKILL.md"
@@ -3696,14 +3755,14 @@
     "pushed_at": "2026-11-19T18:53:14Z",
     "readme_path": "README.md",
     "readme_sha": "86dc45f76a5755a85c57013088b38c6dd2e73e18",
-    "stars": 77780
+    "stars": 78188
   },
   "blakeandersonw/ai-app-playbook": {
     "classification": null,
     "default_branch": "main",
     "description": "How to build useful, profitable apps in 2026. Clone it and point your coding agent at AGENTS.md.",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -3726,7 +3785,7 @@
     "pushed_at": "2026-10-26T16:55:25Z",
     "readme_path": "README.md",
     "readme_sha": "c334f1c0e01c4f57e18d45ca17823da36f62e623",
-    "stars": 668
+    "stars": 669
   },
   "bowenliang123/markdown-exporter": {
     "classification": {
@@ -3741,7 +3800,7 @@
     "default_branch": "main",
     "description": "An Agent Skill and Dify plugin to transform Markdown to files of DOCX, PPTX, XLSX, PNG, PDF, HTML, MD, CSV, JSON, XML.",
     "first_seen": "2026-09-01",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "SKILL.md",
@@ -3760,14 +3819,14 @@
     "pushed_at": "2026-08-13T02:30:02Z",
     "readme_path": "README.md",
     "readme_sha": "6da82a28064038d5dd93227623b4e66fc0097140",
-    "stars": 276
+    "stars": 277
   },
   "browserbase/skills": {
     "classification": null,
     "default_branch": "main",
     "description": "Browserbase's official collection of agent skills to access the web.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/add-webmcp/SKILL.md",
       "skills/agent-experience/SKILL.md",
@@ -3803,14 +3862,14 @@
     "pushed_at": "2026-11-17T01:20:31Z",
     "readme_path": "README.md",
     "readme_sha": "f7bd0ffbb66ced46ed3cd916f57dfb246f26d940",
-    "stars": 3761
+    "stars": 3760
   },
   "brycewang-stanford/Auto-Empirical-Research-Skills": {
     "classification": null,
     "default_branch": "main",
     "description": "🔬 A curated collection of 23,000+ agent skills for reproducible empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖 8 大社会科学学科的可复现实证研究，支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP, the team behind StatsPAI.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "README-en.md",
@@ -3843,10 +3902,10 @@
       "skills/12-pedrohcgs-claude-code-my-workflow/CLAUDE.md",
       "skills/12-pedrohcgs-claude-code-my-workflow/README-original.md"
     ],
-    "pushed_at": "2026-12-04T17:33:58Z",
+    "pushed_at": "2026-12-07T17:45:19Z",
     "readme_path": "README-zh-CN.md",
     "readme_sha": "89b1d4baec8222f173494c4f648822908022258c",
-    "stars": 5492
+    "stars": 5509
   },
   "caru-ini/stack-diagram": {
     "classification": null,
@@ -3871,7 +3930,7 @@
     "default_branch": "master",
     "description": "Shared starter template configuration and CLAUDE.md memory bank system for Claude Code",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -3907,14 +3966,14 @@
     "pushed_at": "2026-11-23T09:30:12Z",
     "readme_path": "README-v2.md",
     "readme_sha": "42eb8c0bafc9276e0b5e59f30c107afa3ef214a9",
-    "stars": 2760
+    "stars": 2761
   },
   "chuspeeism/dashi-ppt-skill": {
     "classification": null,
     "default_branch": "main",
     "description": "An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "README.en.md",
       "skills/dashi-ppt/SKILL.md",
@@ -3925,14 +3984,14 @@
     "pushed_at": "2026-11-06T08:26:30Z",
     "readme_path": "README.en.md",
     "readme_sha": "59a5e34df86eb83ded78d2aaf3c64f69753a930c",
-    "stars": 11591
+    "stars": 11649
   },
   "ciembor/agent-rules-books": {
     "classification": null,
     "default_branch": "main",
     "description": "AGENTS.md rules / skills for AI coding agents: Codex, Cursor & Claude Code. Inspired by Clean Code, Refactoring, DDD, Clean Architecture and DDIA programming books.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "a-philosophy-of-software-design/a-philosophy-of-software-design.md",
       "a-philosophy-of-software-design/a-philosophy-of-software-design.mini.md",
@@ -3968,7 +4027,7 @@
     "pushed_at": "2026-09-10T11:21:47Z",
     "readme_path": "README.md",
     "readme_sha": "4138a1dceb0cfa88b6e197716f32e10196ade11a",
-    "stars": 3450
+    "stars": 3458
   },
   "cloudflare/security-audit-skill": {
     "classification": {
@@ -3983,7 +4042,7 @@
     "default_branch": "main",
     "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/security-audit/AI-AND-LLM.md",
       "skills/security-audit/ATTACK-CLASSES.md",
@@ -4004,14 +4063,14 @@
     "pushed_at": "2026-09-14T19:29:02Z",
     "readme_path": "README.md",
     "readme_sha": "c80305c88cd5087db37f76a0d230c1fc092c864c",
-    "stars": 82861
+    "stars": 83213
   },
   "cth9191/site-clone": {
     "classification": null,
     "default_branch": "main",
     "description": "Point Claude Code at a URL, get a teardown + a verified near pixel-identical rebuild. Runtime probes, evidence-tagged TEARDOWN.md, Playwright pixel-diff QA.",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/clone-site/SKILL.md",
       "skills/dom-clone/SKILL.md",
@@ -4033,14 +4092,14 @@
     "pushed_at": "2026-08-21T19:39:40Z",
     "readme_path": "README.md",
     "readme_sha": "864ea57332f1af2d6db298ac2d35e250b1388577",
-    "stars": 312
+    "stars": 326
   },
   "danielwh2/sprite-stacking": {
     "classification": null,
     "default_branch": "main",
     "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/sprite-stacking/SKILL.md",
       "skills/sprite-stacking/references/engines.md"
@@ -4048,14 +4107,14 @@
     "pushed_at": "2026-11-28T19:43:57Z",
     "readme_path": "README.md",
     "readme_sha": "1ec8f6e4a7654b875737090fe4f8fe7c1fe01895",
-    "stars": 1632
+    "stars": 1870
   },
   "davidondrej/skills": {
     "classification": null,
     "default_branch": "main",
     "description": "access to david ondrej's personal agent skills",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "skills/4x4/SKILL.md",
@@ -4091,14 +4150,14 @@
     "pushed_at": "2026-12-06T02:00:41Z",
     "readme_path": "README.md",
     "readme_sha": "a7cf9be1abe560c918a8fc070c201f16a6c21f65",
-    "stars": 4396
+    "stars": 4400
   },
   "dbwls99706/ros2-engineering-skills": {
     "classification": null,
     "default_branch": "main",
     "description": "Agent skill for production-grade ROS 2 development. Progressive-disclosure SKILL.md covering workspace, nodes, executors, QoS, ros2_control, Nav2, MoveIt 2, real-time, and deployment. Works with Claude Code, Codex, Cursor, Gemini CLI.",
     "first_seen": "2026-09-03",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "evals/expected/lifecycle-design.md",
@@ -4119,22 +4178,22 @@
       "evals/prompts/sros2-security.md",
       "evals/prompts/system-bringup.md",
       "evals/diagnostics/prompts/artifact-adoption.md",
+      "evals/diagnostics/prompts/blank-replay.md",
       "evals/diagnostics/prompts/diagnostic-controls.md",
       "evals/diagnostics/prompts/rejected-metric.md",
       "evals/diagnostics/prompts/subset-semantics.md",
+      "evals/diagnostics/prompts/zero-readings.md",
       "evals/progression/prompts/gate-policy-review.md",
       "evals/progression/prompts/latched-localization-recovery.md",
       "evals/progression/prompts/sensor-metric-separation.md",
       "evals/progression/prompts/supervised-test-authorization.md",
       ".github/pull_request_template.md",
-      "references/artifact-lineage.md",
-      "references/communication.md",
-      "references/debugging.md"
+      "references/artifact-lineage.md"
     ],
-    "pushed_at": "2026-12-04T06:50:04Z",
+    "pushed_at": "2026-12-08T03:30:56Z",
     "readme_path": "README.md",
-    "readme_sha": "8c786a7f66e3244b8b663d3673ad0f8f32bd2f9d",
-    "stars": 262
+    "readme_sha": "12df1be3baa901eba9b4e1d35b591c1f3b617fb6",
+    "stars": 264
   },
   "dfinke/awesome-copilot-chatmodes": {
     "classification": {
@@ -4149,7 +4208,7 @@
     "default_branch": "main",
     "description": "Custom chatMode.md personas for GitHub Copilot — specialize your VS Code with AI assistants for testing, security, clean‑code refactoring, dashboards, prompt design, and more. Just drop in and select your mode.",
     "first_seen": "2026-09-01",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "chatmodes/prompt-designer.chatmode.md",
       "chatmodes/bullet-points.chatmode.md",
@@ -4179,7 +4238,7 @@
     "default_branch": "main",
     "description": "One CLAUDE.md file. Keeps Claude responses terse. Reduces output verbosity on heavy workflows. Drop-in, no code changes.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "profiles/CLAUDE.agents.md",
@@ -4210,14 +4269,14 @@
     "pushed_at": "2026-06-16T03:10:06Z",
     "readme_path": "README.md",
     "readme_sha": "7159068619de8c92aa2dfeadd47c7f576e606d13",
-    "stars": 6245
+    "stars": 6259
   },
   "elementalsouls/Claude-OSINT": {
     "classification": null,
     "default_branch": "main",
     "description": "8 Claude skills · 100+ recon capabilities · 80 secret-regex patterns · 80+ dorks · 9 read-only credential validators · 27 attack-path templates · ~10,000 lines of structured tradecraft. Drop-in SKILL.md files that turn Claude into a god-mode external recon operator for authorized red-team and bug-bounty engagements.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/cloud-saas-exposure/SKILL.md",
       "skills/continuous-exposure-monitoring/SKILL.md",
@@ -4237,14 +4296,14 @@
     "pushed_at": "2026-10-20T22:20:34Z",
     "readme_path": "README.md",
     "readme_sha": "4665b1ee65a906f925cd59262df6e42c59035a82",
-    "stars": 3251
+    "stars": 3256
   },
   "erkamyaman/unslop-anything": {
     "classification": null,
     "default_branch": "main",
     "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/unslop-anything/SKILL.md",
       "skills/unslop-anything/reference/android.md",
@@ -4265,17 +4324,17 @@
       "skills/unslop-anything/reference/styles/monochrome.md",
       "research/results/summary.md"
     ],
-    "pushed_at": "2026-12-06T17:26:48Z",
+    "pushed_at": "2026-12-07T21:14:44Z",
     "readme_path": "README.md",
-    "readme_sha": "4fa4c4a3d81591cf65b3d66100e1e17210c6b8e0",
-    "stars": 3212
+    "readme_sha": "cdf4097e14cc49e2f3a586b83ec922f4fd2ff553",
+    "stars": 3368
   },
   "eternityspring/shuohao-skills": {
     "classification": null,
     "default_branch": "main",
     "description": "AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 | Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles, screenplays, storyboards. Runs in Claude Code & codex.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "README.zh.md",
@@ -4311,14 +4370,14 @@
     "pushed_at": "2026-11-09T14:58:55Z",
     "readme_path": "README.md",
     "readme_sha": "e62e69d53074df4466b1c170f8021d564b9c1e9d",
-    "stars": 7529
+    "stars": 7570
   },
   "expo/skills": {
     "classification": null,
     "default_branch": "main",
     "description": "A collection of AI agent skills for working with Expo projects and Expo Application Services",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "scripts/firegoat/authoring-prompt.md",
@@ -4351,10 +4410,10 @@
       "plugins/expo-experiments/skills/expo-mascot/references/add-mascot-idle-motion.md",
       "plugins/expo-experiments/skills/expo-mascot/references/add-to-expo-screen.md"
     ],
-    "pushed_at": "2026-12-04T23:50:20Z",
+    "pushed_at": "2026-12-07T18:07:31Z",
     "readme_path": "README.md",
     "readme_sha": "d72cce0aba0d0b3f504832cd4c20270bc6d73926",
-    "stars": 4328
+    "stars": 4348
   },
   "fasrgryjyik/goofnr": {
     "classification": null,
@@ -4384,7 +4443,7 @@
     "default_branch": "main",
     "description": "video-spec-builder —— 把我想做个视频逼成一份精确到秒的分镜脚本 video-spec.md,交给 HyperFrames 渲染。一条命令装到 Claude Code / Cursor / Codex:npx skills add feicaiclub/video-spec-builder",
     "first_seen": "2026-08-29",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "README.zh.md",
@@ -4418,7 +4477,7 @@
     "default_branch": "main",
     "description": "电商视觉文案设计SOP Skill - 让电商设计小白也能一键做出5年资深设计经验的商品图片.兼容 Claude / Codex / Cursor / Workbuddy 等 SKILL.md Agent. AI-powered e-commerce visual strategy skill for main images, PDP/A+, copywriting, localization, evidence-aware compliance and image prompts.",
     "first_seen": "2026-08-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "README.en.md",
@@ -4437,14 +4496,14 @@
     "pushed_at": "2026-10-30T03:59:53Z",
     "readme_path": "README.en.md",
     "readme_sha": "a9aa804d9ac8d13cc5c2e3ab0225014dc733e5b8",
-    "stars": 1659
+    "stars": 1688
   },
   "ffroliva/gflow-cli": {
     "classification": null,
     "default_branch": "develop",
     "description": "MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Free, MIT, on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -4477,10 +4536,10 @@
       "plugins/gflow/skills/video-production/composition.md",
       "plugins/gflow/skills/video-production/consistency.md"
     ],
-    "pushed_at": "2026-12-06T23:11:59Z",
+    "pushed_at": "2026-12-08T07:23:38Z",
     "readme_path": "README.md",
-    "readme_sha": "67771d5f251225a2ad69f8ecc6c6d6ac05f1056d",
-    "stars": 1603
+    "readme_sha": "eedc07a2aeafeedc80ac40aea458cc04ac633262",
+    "stars": 1733
   },
   "futantan/agent-skills.md": {
     "classification": {
@@ -4495,7 +4554,7 @@
     "default_branch": "main",
     "description": "Find awesome Agent Skills",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "TODO.md",
@@ -4504,14 +4563,14 @@
     "pushed_at": "2026-10-31T11:43:24Z",
     "readme_path": "README.md",
     "readme_sha": "6e1ce6f1f8fb27b097957f883293c1425964011f",
-    "stars": 382
+    "stars": 383
   },
   "gadievron/raptor": {
     "classification": null,
     "default_branch": "main",
     "description": "Raptor turns Claude Code into a general-purpose AI offensive/defensive security agent. By using Claude.md and creating rules, sub-agents, and skills, and orchestrating security tool usage, we configure the agent for adversarial thinking, and perform research or attack/defense operations.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       ".claude/agents/audit-reviewer.md",
@@ -4544,17 +4603,25 @@
       ".claude/skills/code-understanding/SKILL.md",
       ".claude/skills/code-understanding/study.md"
     ],
-    "pushed_at": "2026-12-07T00:53:02Z",
+    "pushed_at": "2026-12-07T17:45:13Z",
     "readme_path": "README.md",
     "readme_sha": "dea145da014929484f1ba1250f5538ec889c07c7",
-    "stars": 4098
+    "stars": 4104
   },
   "gamedev-skills/awesome-gamedev-agent-skills": {
-    "classification": null,
+    "classification": {
+      "artifact_path": "skills/disciplines/ai-behavior-trees-utility-ai/SKILL.md",
+      "classified_at": "2026-12-08",
+      "confidence": 1.0,
+      "content_checked": true,
+      "kind": "skill",
+      "label": "SKILL.md",
+      "reason": "The selected sample is a reusable Agent Skill describing a concrete coding-agent workflow for behavior trees and utility AI."
+    },
     "default_branch": "main",
     "description": "Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.",
     "first_seen": "2026-08-29",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "router/SKILL.md",
       "templates/SKILL.template.md",
@@ -4587,10 +4654,10 @@
       "skills/godot/godot-3d-essentials/SKILL.md",
       "skills/godot/godot-animation/SKILL.md"
     ],
-    "pushed_at": "2026-12-04T14:03:46Z",
+    "pushed_at": "2026-12-07T16:38:58Z",
     "readme_path": "README.md",
-    "readme_sha": "d2ff97774602652f21707f3ec03e81d9199f9f02",
-    "stars": 13694
+    "readme_sha": "3ce6c0feff6f8dc859b70c5a791b9240c04c9bdc",
+    "stars": 13873
   },
   "gapmiss/obsidian-plugin-skill": {
     "classification": null,
@@ -4623,7 +4690,7 @@
     "default_branch": "main",
     "description": "面向 AI Agent 的微信公众号创作与发布 CLI：Markdown 排版、AI 配图、预览与草稿创建；支持由浏览器 Agent 保存知乎、CSDN、头条未发布草稿。",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -4648,14 +4715,22 @@
     "pushed_at": "2026-12-04T03:39:49Z",
     "readme_path": "README.md",
     "readme_sha": "30fc967d86635f1c91b95d2668f3097433b32c6a",
-    "stars": 3838
+    "stars": 3844
   },
   "genspark-ai/genoffice": {
-    "classification": null,
+    "classification": {
+      "artifact_path": "skills/recommended/brand-copy/SKILL.md",
+      "classified_at": "2026-12-08",
+      "confidence": 0.99,
+      "content_checked": true,
+      "kind": "skill",
+      "label": "SKILL.md",
+      "reason": "A reusable agent skill that provides a complete workflow for brand-copy generation."
+    },
     "default_branch": "main",
     "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
     "first_seen": "2026-09-15",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "skills/genoffice/SKILL.md",
@@ -4688,17 +4763,17 @@
       "skills/recommended/policy-compliance/SKILL.md",
       "skills/recommended/product-launch/SKILL.md"
     ],
-    "pushed_at": "2026-12-07T03:48:42Z",
+    "pushed_at": "2026-12-08T06:43:18Z",
     "readme_path": "README.md",
     "readme_sha": "d0ac3bd1b1d4897c97d9cdf99c0cb0447d61aebb",
-    "stars": 13423
+    "stars": 13471
   },
   "github/awesome-copilot": {
     "classification": null,
     "default_branch": "main",
     "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       ".github/copilot-instructions.md",
@@ -4731,25 +4806,25 @@
       "agents/azure-verified-modules-bicep.agent.md",
       "agents/azure-verified-modules-owner-triage.agent.md"
     ],
-    "pushed_at": "2026-12-07T05:00:02Z",
+    "pushed_at": "2026-12-08T05:41:44Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 41896
+    "stars": 41930
   },
   "google-labs-code/design.md": {
     "classification": {
       "artifact_path": null,
-      "classified_at": "2026-11-18",
-      "confidence": 1.0,
+      "classified_at": "2026-12-08",
+      "confidence": 0.99,
       "content_checked": true,
       "kind": "format_spec",
       "label": "design.md",
-      "reason": "The repository defines the reusable DESIGN.md Markdown format for describing visual identities to coding agents."
+      "reason": "Repository and README define the reusable DESIGN.md Markdown format for coding agents."
     },
     "default_branch": "main",
     "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       ".agents/skills/agent-dx-cli-scale/SKILL.md",
       ".agents/skills/ink/SKILL.md",
@@ -4757,17 +4832,17 @@
       ".agents/skills/typed-service-contracts/SKILL.md",
       "PHILOSOPHY.md"
     ],
-    "pushed_at": "2026-11-18T02:55:33Z",
+    "pushed_at": "2026-12-07T19:48:16Z",
     "readme_path": "README.md",
     "readme_sha": "72dd934720319226fc9cbda56d3c9b8b30223609",
-    "stars": 29661
+    "stars": 29735
   },
   "google-labs-code/stitch-skills": {
     "classification": null,
     "default_branch": "main",
     "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "plugins/stitch-build/skills/react-components/SKILL.md",
       "plugins/stitch-build/skills/react-native/SKILL.md",
@@ -4800,17 +4875,17 @@
       "plugins/stitch-design/skills/extract-design-md/references/vue.md",
       "plugins/stitch-design/skills/generate-design/references/design-mappings.md"
     ],
-    "pushed_at": "2026-12-05T20:55:06Z",
+    "pushed_at": "2026-12-07T19:46:03Z",
     "readme_path": "README.md",
     "readme_sha": "95ff2de416966107e224272a179deb689a60b51e",
-    "stars": 17022
+    "stars": 17266
   },
   "google/skills": {
     "classification": null,
     "default_branch": "main",
     "description": "Agent Skills for Google products and technologies",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/ads/data-manager-api-audience-ingestion/SKILL.md",
       "skills/ads/data-manager-api-event-ingestion/SKILL.md",
@@ -4843,17 +4918,17 @@
       "skills/cloud/agent-platform-model-registry/SKILL.md",
       "skills/cloud/agent-platform-prompt-management/SKILL.md"
     ],
-    "pushed_at": "2026-12-06T12:56:30Z",
+    "pushed_at": "2026-12-08T07:28:03Z",
     "readme_path": "README.md",
-    "readme_sha": "be5cae1486474d063a119790d1ebdb51e9917b33",
-    "stars": 25707
+    "readme_sha": "b28ba8a2868bf0bf103c2b789e943d00a615a0a0",
+    "stars": 25789
   },
   "gotalab/cc-sdd": {
     "classification": null,
     "default_branch": "main",
     "description": "Turn approved specs into long-running autonomous implementation. A minimal, adaptable SDD harness with Agent Skills for Claude Code, Codex, Cursor, Copilot, Windsurf, OpenCode, Gemini CLI, and Antigravity.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -4889,22 +4964,14 @@
     "pushed_at": "2026-10-22T03:43:11Z",
     "readme_path": "README.md",
     "readme_sha": "00fe56f7946284ce556b4dfb480dd9c29b3f7bd0",
-    "stars": 3796
+    "stars": 3799
   },
   "heilcheng/awesome-agent-skills": {
-    "classification": {
-      "artifact_path": "AGENTS.md",
-      "classified_at": "2026-12-04",
-      "confidence": 0.99,
-      "content_checked": true,
-      "kind": "instruction",
-      "label": "AGENTS.md",
-      "reason": "Reusable repository instructions for submitting agent skills; CLAUDE.md and Copilot instructions only redirect to it."
-    },
+    "classification": null,
     "default_branch": "main",
     "description": "Tutorials, Guides and Agent Skills Directories",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -4916,10 +4983,10 @@
       ".github/copilot-instructions.md",
       ".github/PULL_REQUEST_TEMPLATE.md"
     ],
-    "pushed_at": "2026-11-30T01:17:59Z",
+    "pushed_at": "2026-12-07T06:33:48Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 6470
+    "stars": 6472
   },
   "heyixuan2/bambu-studio-ai": {
     "classification": {
@@ -4934,7 +5001,7 @@
     "default_branch": "main",
     "description": "Bambu Lab AI (Bambu Studio AI): agent skill for 3D printing on Bambu Lab. Finds models on MakerWorld & Printables, generates or designs them in CAD, checks printability, hands them to Bambu Studio and reads printer/AMS status. For Claude Code, Codex, Cursor, Gemini CLI and any SKILL.md agent. Featured in 我的拓竹 Skill 大赏.",
     "first_seen": "2026-09-25",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "README.zh-CN.md",
@@ -4952,7 +5019,7 @@
     "pushed_at": "2026-11-30T19:12:56Z",
     "readme_path": "README.md",
     "readme_sha": "4103656d8333909410feeddf21dddfc607c4d09d",
-    "stars": 309
+    "stars": 311
   },
   "hkcanan/katmer-code": {
     "classification": {
@@ -4967,7 +5034,7 @@
     "default_branch": "main",
     "description": "Multi-provider AI sidebar for Obsidian — Claude, Gemini, Codex, Antigravity. Per-tab routing, same-tab consult, inline diff, CLAUDE.md auto-mirror, academic research skills.",
     "first_seen": "2026-08-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "src/skills/abstract.md",
       "src/skills/citation-network.md",
@@ -4981,14 +5048,14 @@
     "pushed_at": "2026-09-15T05:23:35Z",
     "readme_path": "README.md",
     "readme_sha": "ddc3a91eb2bf8e8dc5600e455374909a8fe9f025",
-    "stars": 480
+    "stars": 479
   },
   "hooosberg/WitNote": {
     "classification": null,
     "default_branch": "main",
     "description": "Local-first offline AI Markdown editor & 1942 mechanical typewriter for iPhone, iPad, and Mac. ~23 MB native Swift, Apple MLX offline AI, local Ollama, BYOK API, plain .md files, one-time purchase.",
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "PRIVACY.md",
       "RECENT_CHANGES_SUMMARY.md",
@@ -5070,7 +5137,7 @@
     "default_branch": "main",
     "description": "Making things with agents.",
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/baseline-ui/SKILL.md",
       "skills/component-canvas/SKILL.md",
@@ -5091,14 +5158,14 @@
     "pushed_at": "2026-12-04T08:41:04Z",
     "readme_path": "README.md",
     "readme_sha": "64f85466824847c77c2f280871762e034aa74944",
-    "stars": 1964
+    "stars": 2647
   },
   "iflytek/skillhub": {
     "classification": null,
     "default_branch": "main",
     "description": "Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy   on-premise with Docker or Kubernetes.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "README_zh.md",
@@ -5131,10 +5198,10 @@
       "builtin-skills/skills/ledger-tasks-yylo/SKILL.md",
       "builtin-skills/skills/linkedin-post-formatter/NOTICE.md"
     ],
-    "pushed_at": "2026-12-07T04:52:54Z",
+    "pushed_at": "2026-12-08T09:01:58Z",
     "readme_path": "README.md",
     "readme_sha": "a19e8f42a6c7b44e8f064e14e2520987259821d8",
-    "stars": 5537
+    "stars": 5548
   },
   "ilindaniel/ponytail-lite": {
     "classification": {
@@ -5149,14 +5216,14 @@
     "default_branch": "main",
     "description": "Stop agents from over-engineering. Inspired by Ponytail, but without the plugin madness. Just one AGENTS.md file.",
     "first_seen": "2026-09-04",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md"
     ],
     "pushed_at": "2026-07-26T18:04:03Z",
     "readme_path": "README.md",
     "readme_sha": "ad844aa59366a58da75b6e165d99a2afa7a18168",
-    "stars": 266
+    "stars": 268
   },
   "initializ/forge": {
     "classification": null,
@@ -5214,7 +5281,7 @@
     "default_branch": "main",
     "description": "An agent skill that turns an architecture discussion into an explorable isometric atlas: one data file, an interactive map and a generated SYSTEM.md",
     "first_seen": "2026-08-31",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/system-atlas/SKILL.md",
       "skills/system-atlas/references/design-language.md",
@@ -5230,11 +5297,12 @@
     "default_branch": "main",
     "description": "The trust layer for agent-to-agent commerce — natural-language mandates, ERC-7710 delegated permissions, x402 payments, escrow, and dispute resolution as one open, catch-all Agent Skill / Claude Code plugin.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "integrations/genlayer-erc7710-connector/SKILL.md",
       "integrations/genlayer-intelligent-contracts/SKILL.md",
+      "integrations/uma-optimistic-oracle-sample/SKILL.md",
       "integrations/x402-erc7710/SKILL.md",
       "integrations/genlayer-intelligent-contracts/references/agent-supervisor-contract.md",
       "vendored/0g/0g-compute/SKILL.md",
@@ -5260,13 +5328,12 @@
       "vendored/arkhai/fulfill-git-escrow/SKILL.md",
       "vendored/arkhai/make-git-escrow/SKILL.md",
       "vendored/arkhai/nla-arbitrate/SKILL.md",
-      "vendored/arkhai/nla-create/SKILL.md",
-      "vendored/arkhai/nla-fulfill/SKILL.md"
+      "vendored/arkhai/nla-create/SKILL.md"
     ],
-    "pushed_at": "2026-11-24T13:40:11Z",
+    "pushed_at": "2026-12-07T19:30:17Z",
     "readme_path": "README.md",
-    "readme_sha": "d438be800f998b6790e816910a23e509dc0f8886",
-    "stars": 7250
+    "readme_sha": "56d9860cfa321f72868426f9ff6644e509bcc5bf",
+    "stars": 7258
   },
   "isjiamu/gzh-design-skill": {
     "classification": {
@@ -5281,7 +5348,7 @@
     "default_branch": "main",
     "description": "把 Markdown 一键排成可直接粘进公众号编辑器的精致 HTML —— 6 套精选主题 + 主题生成器 + 双关卡校验。An AI-agent skill that turns Markdown into paste-ready WeChat article HTML.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "README.en.md",
@@ -5317,36 +5384,29 @@
     "pushed_at": "2026-10-21T03:53:41Z",
     "readme_path": "README.en.md",
     "readme_sha": "613639f309c5513f58838cd077c48a811d0ebda4",
-    "stars": 4578
+    "stars": 4595
   },
   "itsthecsguy/ratchet": {
-    "classification": {
-      "artifact_path": "ARCHITECTURE.md",
-      "classified_at": "2026-12-04",
-      "confidence": 0.99,
-      "content_checked": true,
-      "kind": "format_spec",
-      "label": "ARCHITECTURE.md",
-      "reason": "Architecture documentation for Ratchet's reusable Markdown block grammar and coding-agent skill format; not repository-only contribution guidance."
-    },
+    "classification": null,
     "default_branch": "main",
     "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
+      "AGENTS.md",
       "ARCHITECTURE.md"
     ],
-    "pushed_at": "2026-12-02T23:56:32Z",
+    "pushed_at": "2026-12-08T06:15:56Z",
     "readme_path": "README.md",
-    "readme_sha": "d66aa8fdc40df80d48a9c472acaae0cfce64e897",
-    "stars": 465
+    "readme_sha": "c56e53cc0d8a0dc2d026b595561e4fdd49403170",
+    "stars": 475
   },
   "jacob-bd/gemini-notebook-mcp-cli": {
     "classification": null,
     "default_branch": "main",
     "description": "Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protocol (MCP) server, and AI agent skills.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -5363,7 +5423,7 @@
     "pushed_at": "2026-11-30T23:45:54Z",
     "readme_path": "README.md",
     "readme_sha": "1961ae780951fc925c619953ac47a34bd2b72f33",
-    "stars": 6686
+    "stars": 6687
   },
   "jakubkrehel/make-interfaces-feel-better": {
     "classification": {
@@ -5378,7 +5438,7 @@
     "default_branch": "main",
     "description": "An agent skill that helps make your interface feel better.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -5392,14 +5452,22 @@
     "pushed_at": "2026-12-02T00:35:13Z",
     "readme_path": "README.md",
     "readme_sha": "c03d2db517088fd0ac4f38a4d147ba1341195e67",
-    "stars": 4498
+    "stars": 4513
   },
   "jakubkrehel/skills": {
-    "classification": null,
+    "classification": {
+      "artifact_path": "skills/afk/SKILL.md",
+      "classified_at": "2026-12-08",
+      "confidence": 1.0,
+      "content_checked": true,
+      "kind": "skill",
+      "label": "SKILL.md",
+      "reason": "Reusable coding-agent skill with explicit procedure, invocation metadata, and standalone skill guidance."
+    },
     "default_branch": "main",
     "description": "A collection of agent skills that help you build great interfaces.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -5432,31 +5500,31 @@
       "skills/better-motion/layout-animation.md",
       "skills/better-motion/performance.md"
     ],
-    "pushed_at": "2026-12-06T23:28:02Z",
+    "pushed_at": "2026-12-07T20:11:40Z",
     "readme_path": "README.md",
     "readme_sha": "3943cdc43b24510d15f6d10e68b08c8be2418cfd",
-    "stars": 13706
+    "stars": 13792
   },
   "janestreet/agent_skills": {
     "classification": null,
     "default_branch": "master",
     "description": "Agent skills",
     "first_seen": "2026-11-10",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "socratic-tutor/SKILL.md"
     ],
     "pushed_at": "2026-11-30T15:10:47Z",
     "readme_path": "README.md",
     "readme_sha": "df114d185c796220f3c21f99307fdb450fa3245b",
-    "stars": 17351
+    "stars": 17690
   },
   "jangviktor-web/nihaixia": {
     "classification": null,
     "default_branch": "main",
     "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公式+快速诊断流程图+脉舌速查+七步走思维模式，蒸馏129条伤寒论 · 23篇金匮 · 72篇黄帝内经 · 神农本草经374种本草（上137/中110/下127） · 1257 例结构化案例 + 243 例叙事医案 · 2,452页讲义。",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "README_EN.MD",
@@ -5492,7 +5560,7 @@
     "pushed_at": "2026-12-03T18:38:38Z",
     "readme_path": "README.md",
     "readme_sha": "2c93dd81d3488c96d1844d5faa423e6966a21d4f",
-    "stars": 4430
+    "stars": 4453
   },
   "jbarbier/CLAUDE.md": {
     "classification": {
@@ -5507,7 +5575,7 @@
     "default_branch": "main",
     "description": "One CLAUDE.md to make your coding agent ship like a senior engineer. Drop-in for Claude Code, Codex, Cursor, Gemini.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "evals/branching_scenario.md"
@@ -5522,7 +5590,7 @@
     "default_branch": "main",
     "description": "🤖📐专为数学建模设计的 Agent & skills ,自动完成数学建模，生成一份完整的可以直接提交的论文。 An Agent Designed for Mathematical Modeling ,Automatically complete mathmodel and generate a complete paper ready for submission.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "README_EN.md",
@@ -5551,14 +5619,14 @@
     "pushed_at": "2026-12-06T13:44:39Z",
     "readme_path": "README.md",
     "readme_sha": "6318f8e48157de791f8bdaff0dd0afd3a5b27b87",
-    "stars": 6482
+    "stars": 6487
   },
   "johnlindquist/mdflow": {
     "classification": null,
     "default_branch": "main",
     "description": "Multi-backend CLI for executable markdown prompts. Run .md files against Claude, Codex, Gemini, or Copilot.",
     "first_seen": "2026-08-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "DESIGN.md",
@@ -5595,7 +5663,7 @@
     "default_branch": "main",
     "description": "Agent Skill that analyzes your repo and generates the AI-ready configuration coding agents need — AGENTS.md, copilot-instructions, CI, issue templates, and more. Works in Claude Code, GitHub Copilot, Codex, and Cursor.",
     "first_seen": "2026-09-06",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -5621,7 +5689,7 @@
     "default_branch": "main",
     "description": "Curated collection of exemplary claude.md files and onboarding patterns from public GitHub projects. Includes analyses, best practices, and templates to help developers create effective AI onboarding documentation for their codebases.",
     "first_seen": "2026-08-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -5657,21 +5725,21 @@
     "pushed_at": "2026-10-23T19:35:52Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 646
+    "stars": 647
   },
   "jsynowiec/node-typescript-boilerplate": {
     "classification": null,
     "default_branch": "main",
     "description": "Production-ready Node.js TypeScript boilerplate: ESM, Vitest, Oxlint, Oxfmt, GitHub Actions, pnpm, Mise, and AGENTS.md included.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md"
     ],
     "pushed_at": "2026-10-30T16:54:45Z",
     "readme_path": "README.md",
     "readme_sha": "3dd32e0c258267d1f2b8c35b6a54952d172a67cd",
-    "stars": 2962
+    "stars": 2963
   },
   "justxor/claude-code-pro-course": {
     "classification": {
@@ -5686,7 +5754,7 @@
     "default_branch": "main",
     "description": "Claude Code PRO — полный курс и гайд на русском: CLAUDE.md, settings, skills, subagents, hooks, MCP, плагины, CI. 8 лабораторных, библиотека промптов и готовый starter-kit. Здесь бесплатные курсы  по chatgpt - ",
     "first_seen": "2026-10-03",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "course/01-basics-prompting.md",
@@ -5722,7 +5790,7 @@
     "pushed_at": "2026-10-01T12:10:20Z",
     "readme_path": "README.md",
     "readme_sha": "a8c2c3133a8ae9937a377e30a47905fa3766d4e8",
-    "stars": 362
+    "stars": 361
   },
   "jzOcb/writing-style-skill": {
     "classification": {
@@ -5737,7 +5805,7 @@
     "default_branch": "main",
     "description": "Writing style skill template with built-in auto-learning. AI writes → you edit → rules auto-extracted → SKILL.md improves. Works with Claude Code + OpenClaw.",
     "first_seen": "2026-09-02",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md"
     ],
@@ -5759,7 +5827,7 @@
     "default_branch": "main",
     "description": "把书、长视频、播客等高价值内容蒸馏成可执行的 Agent Skills（Distill high-value content from books, long-form videos, podcasts, and more into executable Agent Skills）",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "README.ja.md",
@@ -5795,14 +5863,14 @@
     "pushed_at": "2026-10-02T03:17:52Z",
     "readme_path": "README.ja.md",
     "readme_sha": "4e5b601612a5b6789f9c5b97980692843feb4edc",
-    "stars": 13600
+    "stars": 13626
   },
   "kaomei/stickman-video-director": {
     "classification": null,
     "default_branch": "main",
     "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "README.en.md",
       "README.es.md",
@@ -5835,10 +5903,10 @@
       "skills/directing-stickman-videos/references/b-style-installed-workflow.md",
       "skills/directing-stickman-videos/references/b1-b2-b3-native-portrait.md"
     ],
-    "pushed_at": "2026-12-06T11:25:38Z",
+    "pushed_at": "2026-12-08T02:22:25Z",
     "readme_path": "README.en.md",
-    "readme_sha": "4b3330f12eb551015cb0e393cf7d8f356240cac7",
-    "stars": 10242
+    "readme_sha": "41fc4722f7b37c140fa6bfc765da4678a1aaa0e6",
+    "stars": 10484
   },
   "kubai087/kubai-icons": {
     "classification": null,
@@ -5868,7 +5936,7 @@
     "default_branch": "main",
     "description": "You don't write AGENTS.md. You train it with gradient descent.",
     "first_seen": "2026-08-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -5883,14 +5951,14 @@
     "pushed_at": "2026-12-06T05:34:38Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 1551
+    "stars": 1552
   },
   "kwakseongjae/oh-my-design": {
     "classification": null,
     "default_branch": "main",
     "description": "Give your AI coding agent a design system. One command installs 500+ quality-graded company DESIGN.md references + skills into Claude Code, Codex, Cursor, and OpenCode. Free, MIT, zero AI calls.",
     "first_seen": "2026-08-31",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -5923,17 +5991,17 @@
       "web/AGENTS.md",
       ".claude/agents/omd-a11y-auditor.md"
     ],
-    "pushed_at": "2026-11-30T13:55:06Z",
+    "pushed_at": "2026-12-07T13:43:34Z",
     "readme_path": "README.ja.md",
     "readme_sha": "5766d3e6c7f3afec28ab46ee6df3b0cb3201af4c",
-    "stars": 655
+    "stars": 656
   },
   "kzhrknt/awesome-design-md-jp": {
     "classification": null,
     "default_branch": "main",
     "description": "日本語UIをAIエージェントに正しくつくらせるためのDESIGN.md集。Japanese DESIGN.md collection for AI agents — extending Google Stitch format with CJK typography.",
     "first_seen": "2026-08-29",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "template/DESIGN.md",
       "design-md/10x/DESIGN.md",
@@ -5966,17 +6034,17 @@
       "design-md/amana/DESIGN.md",
       "design-md/ambientec/DESIGN.md"
     ],
-    "pushed_at": "2026-12-07T00:33:13Z",
+    "pushed_at": "2026-12-08T00:37:04Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 1044
+    "stars": 1046
   },
   "larashero3-dotcom/writing-dna-skill": {
     "classification": null,
     "default_branch": "main",
     "description": "写作蒸馏器.skill｜蒸馏复刻任意写作风格的 agent skill | Writing DNA Distiller - distill and recreate any writing style as an agent skill",
     "first_seen": "2026-10-13",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "README.en.md",
@@ -5996,14 +6064,14 @@
     "pushed_at": "2026-11-11T10:56:24Z",
     "readme_path": "README.en.md",
     "readme_sha": "e509b6d6e873edd01f0230c7008079bf883eb2fc",
-    "stars": 3440
+    "stars": 3456
   },
   "larksuite/cli": {
     "classification": null,
     "default_branch": "main",
     "description": "The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "README.zh.md",
@@ -6036,10 +6104,10 @@
       "skills/lark-markdown/SKILL.md",
       "skills/lark-meeting/SKILL.md"
     ],
-    "pushed_at": "2026-12-07T04:24:36Z",
+    "pushed_at": "2026-12-08T08:43:54Z",
     "readme_path": "README.md",
     "readme_sha": "cd7c85f58772581e0f5e8bab993f59aa55a2aa1d",
-    "stars": 18319
+    "stars": 18339
   },
   "leopiney/linus-torvalds-skills": {
     "classification": {
@@ -6054,7 +6122,7 @@
     "default_branch": "main",
     "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Linus Torvalds' observations on coding pitfalls.",
     "first_seen": "2026-09-01",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "README.zh.md",
@@ -6073,14 +6141,14 @@
     "default_branch": "master",
     "description": "Lean Flask framework built for coding agents: Vue 3 + Vuetify with no build step, production-ready auth (2FA, passkeys, OAuth), AGENTS.md, an agent skill and a read-only MCP server. No webpack, no node_modules, just Python.",
     "first_seen": "2026-10-13",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       ".agents/skills/enferno-dev/SKILL.md",
       ".agents/skills/enferno-dev/references/patterns.md",
       "RELEASING.md"
     ],
-    "pushed_at": "2026-12-05T12:25:52Z",
+    "pushed_at": "2026-12-07T19:17:59Z",
     "readme_path": "README.md",
     "readme_sha": "1cfcfa7ba87770ca9821c626bcc34daa5a89225c",
     "stars": 571
@@ -6113,7 +6181,7 @@
     "default_branch": "main",
     "description": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cursor / Claude Code / TRAE / Codex / Copilot）、AI 开发框架教程（Spring AI / LangChain）、AI 产品变现指南，帮你快速掌握 AI 技术，走在时代前沿。本项目为开源文档 aiguide，已升级为鱼皮 AI 导航网站",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "OpenClaw 保姆级教程/10 OpenClaw Skills 技能系统.md",
       "OpenClaw 保姆级教程/12 OpenClaw 多 Agent 协作.md",
@@ -6149,20 +6217,23 @@
     "pushed_at": "2026-11-25T05:54:55Z",
     "readme_path": "README.md",
     "readme_sha": "7fa4a30f85660c9922d7ceebbb4d6ef7839619bb",
-    "stars": 22705
+    "stars": 22728
   },
   "liyupi/awesome-vibe-coding-websites": {
     "classification": null,
     "default_branch": "main",
-    "description": "Vibe coding website templates: 420+ original websites and 1010+ live demos built by 15 AI models (MiniMax, GLM, GPT, Gemini, Claude, Kimi, Grok, DeepSeek). Each has the exact prompt and DESIGN.md — paste into Claude Code, Cursor or Codex to build landing pages, SaaS sites, portfolios, stores, dashboards and 3D games. Updated with every new model.",
+    "description": "Vibe coding website templates: 650+ original websites and 1450+ live demos built by 15 AI models (MiniMax, GLM, GPT, Gemini, Claude, Kimi, Grok, DeepSeek). Each has the exact prompt and DESIGN.md — paste into Claude Code, Cursor or Codex to build landing pages, SaaS sites, portfolios, stores, dashboards and 3D games. Updated with every new model.",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "README.zh-CN.md",
       "skills/vibefather/SKILL.md",
       "templates/3d-animal-cell-explainer/DESIGN.md",
       "templates/3d-animal-cell-explainer/prompt.md",
       "templates/3d-animal-cell-explainer/prompt.zh-CN.md",
+      "templates/3d-binaural-spatial-audio-hrtf-stage/DESIGN.md",
+      "templates/3d-binaural-spatial-audio-hrtf-stage/prompt.md",
+      "templates/3d-binaural-spatial-audio-hrtf-stage/prompt.zh-CN.md",
       "templates/3d-cathedral-light-tour/DESIGN.md",
       "templates/3d-cathedral-light-tour/prompt.md",
       "templates/3d-cathedral-light-tour/prompt.zh-CN.md",
@@ -6184,22 +6255,19 @@
       "templates/3d-photo-gallery/DESIGN.md",
       "templates/3d-photo-gallery/prompt.md",
       "templates/3d-photo-gallery/prompt.zh-CN.md",
-      "templates/3d-portal-worlds-journey/DESIGN.md",
-      "templates/3d-portal-worlds-journey/prompt.md",
-      "templates/3d-portal-worlds-journey/prompt.zh-CN.md",
-      "templates/3d-product-configurator-page/DESIGN.md"
+      "templates/3d-portal-worlds-journey/DESIGN.md"
     ],
-    "pushed_at": "2026-12-07T01:02:39Z",
+    "pushed_at": "2026-12-08T01:02:53Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 456
+    "stars": 464
   },
   "ljagiello/ctf-skills": {
     "classification": null,
     "default_branch": "main",
     "description": "Agent skills for solving CTF challenges - web exploitation, binary pwn, crypto, reverse engineering, forensics, OSINT, and more",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "ctf-ai-ml/SKILL.md",
       "ctf-crypto/SKILL.md",
@@ -6235,14 +6303,14 @@
     "pushed_at": "2026-12-05T20:23:35Z",
     "readme_path": "README.md",
     "readme_sha": "6da079ed252f12a5625963e06029231880403976",
-    "stars": 3844
+    "stars": 3851
   },
   "machina-sports/sports-skills": {
     "classification": null,
     "default_branch": "main",
     "description": "Open-source agent skills for live sports data and prediction markets. Football, F1, Kalshi, Polymarket. Zero API keys. SKILL.md format.",
     "first_seen": "2026-09-02",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -6275,10 +6343,10 @@
       "skills/sports-news/SKILL.md",
       "skills/sports-reporter/SKILL.md"
     ],
-    "pushed_at": "2026-12-07T00:38:51Z",
+    "pushed_at": "2026-12-08T03:31:55Z",
     "readme_path": "README.md",
     "readme_sha": "1294d5db213e4ec1fb4ed697383c76371942ee64",
-    "stars": 276
+    "stars": 277
   },
   "madhvantyagi/SOUL.md": {
     "classification": {
@@ -6293,7 +6361,7 @@
     "default_branch": "main",
     "description": "This repo contains different Soul.md files each file is different and allow your agents to behave in unique interesting personality. ",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "trait-8000/DATASET.md",
       "souls/ben-waston/SOUL.md",
@@ -6318,7 +6386,7 @@
     "default_branch": "main",
     "description": "Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "skills/threejs-3d-generator/SKILL.md",
@@ -6354,22 +6422,22 @@
     "pushed_at": "2026-11-27T16:40:14Z",
     "readme_path": "README.md",
     "readme_sha": "e1c52b2fbb50b0df78dd553d9601aed6ac1801af",
-    "stars": 3461
+    "stars": 3485
   },
   "mattpocock/skills": {
     "classification": {
       "artifact_path": "CLAUDE.md",
-      "classified_at": "2026-12-07",
+      "classified_at": "2026-12-08",
       "confidence": 0.99,
       "content_checked": true,
       "kind": "instruction",
       "label": "CLAUDE.md",
-      "reason": "CLAUDE.md gives reusable repository-wide coding-agent instructions, skill organization, and operating conventions."
+      "reason": "CLAUDE.md is reusable repository-level coding-agent instructions for maintaining and shipping the skills collection."
     },
     "default_branch": "main",
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       ".agents/install-block.md",
@@ -6402,17 +6470,17 @@
       "skills/engineering/improve-codebase-architecture/SKILL.md",
       "skills/engineering/pr/CREDITS.md"
     ],
-    "pushed_at": "2026-12-06T19:35:47Z",
+    "pushed_at": "2026-12-08T09:20:06Z",
     "readme_path": "README.md",
     "readme_sha": "f7038f139299985eea6c3e18398dbafb379a0010",
-    "stars": 341431
+    "stars": 342398
   },
   "mergisi/awesome-openclaw-agents": {
     "classification": null,
     "default_branch": "main",
     "description": "197 production-ready AI agent templates for OpenClaw. SOUL.md configs across 24 categories. Submit yours!",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       ".github/ISSUE_TEMPLATE/agent-request.md",
       ".github/ISSUE_TEMPLATE/agent-submission.md",
@@ -6448,7 +6516,7 @@
     "pushed_at": "2026-11-04T11:24:53Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 4101
+    "stars": 4100
   },
   "michaelpersonal/goal-forge": {
     "classification": null,
@@ -6475,7 +6543,7 @@
     "default_branch": "main",
     "description": "Agent skills and an AGENTS.md workflow template — isolate in worktrees, build to a service layer, prove with evidence, ship with before/after proof and Greptile review loops. For Claude Code, Cursor, and Codex.",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "before-and-after/SKILL.md",
@@ -6490,17 +6558,17 @@
       "greploop/references/graphql-queries.md",
       "greploop/references/perforce.md"
     ],
-    "pushed_at": "2026-12-04T19:33:19Z",
+    "pushed_at": "2026-12-08T01:52:22Z",
     "readme_path": "README.md",
     "readme_sha": "bd5f6aa04e83ad26fbe21d0209732e1651da53f1",
-    "stars": 1608
+    "stars": 1613
   },
   "microsoft/FreeHand": {
     "classification": null,
     "default_branch": "main",
-    "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+    "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "README.es.md",
@@ -6512,17 +6580,17 @@
       "THIRD_PARTY_NOTICES.md",
       ".github/PULL_REQUEST_TEMPLATE.md"
     ],
-    "pushed_at": "2026-12-06T20:22:24Z",
+    "pushed_at": "2026-12-07T20:13:06Z",
     "readme_path": "README.es.md",
-    "readme_sha": "46903b1e5e099c15997282c7ebe62fcbf06f5a8e",
-    "stars": 3868
+    "readme_sha": "d0f943994ce10e3cd0e7bfae654d673de61a5e57",
+    "stars": 6840
   },
   "microsoft/SkillOpt": {
     "classification": null,
     "default_branch": "main",
     "description": "SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "ckpt/alfworld/gpt5.5_skill.md",
       "ckpt/docvqa/gpt5.5_skill.md",
@@ -6558,14 +6626,14 @@
     "pushed_at": "2026-12-02T18:58:58Z",
     "readme_path": "README.md",
     "readme_sha": "66ea3f5b9a6e2b3ab6c0104eb67bd6c333d1d259",
-    "stars": 19688
+    "stars": 19754
   },
   "microsoft/skills": {
     "classification": null,
     "default_branch": "main",
     "description": "Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Coding Agents",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "Agents.md",
       ".github/copilot-instructions.md",
@@ -6598,10 +6666,10 @@
       ".github/plugins/deep-wiki/agents/wiki-writer.md",
       ".github/plugins/deep-wiki/commands/agents.md"
     ],
-    "pushed_at": "2026-12-04T15:35:06Z",
+    "pushed_at": "2026-12-07T21:30:09Z",
     "readme_path": "README.md",
     "readme_sha": "c6705f4eec812b27d9075fe6a411cea409509bd8",
-    "stars": 3319
+    "stars": 3320
   },
   "mindmuxai/brain.md": {
     "classification": {
@@ -6616,7 +6684,7 @@
     "default_branch": "main",
     "description": "A persistent, file-based memory layer for coding agents — give Claude Code, Codex & others a project brain (durable decisions, requirements, constraints) via a zero-dependency CLI.",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/brain-bootstrap/SKILL.md",
       "skills/brain-ingest/SKILL.md",
@@ -6628,7 +6696,7 @@
     "pushed_at": "2026-11-13T08:45:22Z",
     "readme_path": "README.md",
     "readme_sha": "cee1017af12850b70c7df92761e17b795ee4e377",
-    "stars": 740
+    "stars": 743
   },
   "morganlinton/BeautifulRust": {
     "classification": {
@@ -6643,7 +6711,7 @@
     "default_branch": "main",
     "description": "Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini CLI.",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/rust-best-practices/SKILL.md",
       "skills/rust-port/SKILL.md",
@@ -6679,14 +6747,14 @@
     "pushed_at": "2026-11-08T17:21:11Z",
     "readme_path": "README.md",
     "readme_sha": "e289a0ca508f00f7fe82bdd7945c88b2fe4475f9",
-    "stars": 2231
+    "stars": 2237
   },
   "mrhlaingbwardev/agentic-hacking-skills": {
     "classification": null,
     "default_branch": "main",
     "description": "AI-Powered Web Security & Automation - Official bonus skills, agents & MCP configs for the 'Agentic Hacking' ebook (28 SKILL.md templates)",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "agents/web-pentest.md",
       "skills/api-key-audit/SKILL.md",
@@ -6753,14 +6821,14 @@
     "default_branch": "main",
     "description": "Operational framework and patterns for high-quality, AI-assisted software development. This repository provides a single canonical guide for AGENTS.md and a lightweight workflow for repeatable, auditable, and architecture-first delivery.",
     "first_seen": "2026-09-01",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md"
     ],
     "pushed_at": "2026-03-05T16:06:47Z",
     "readme_path": "README.md",
     "readme_sha": "bb31030e920c3bd4ec1c2e0385e592e27cd05e42",
-    "stars": 293
+    "stars": 294
   },
   "msitarzewski/agency-agents": {
     "classification": {
@@ -6775,7 +6843,7 @@
     "default_branch": "main",
     "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "design/design-brand-guardian.md",
       "design/design-image-prompt-engineer.md",
@@ -6811,7 +6879,7 @@
     "pushed_at": "2026-12-03T17:06:38Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 173425
+    "stars": 173588
   },
   "multica-ai/andrej-karpathy-skills": {
     "classification": {
@@ -6826,7 +6894,7 @@
     "default_branch": "main",
     "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "README.zh.md",
@@ -6838,7 +6906,7 @@
     "pushed_at": "2026-04-20T10:05:04Z",
     "readme_path": "README.md",
     "readme_sha": "7cf07a786532bebe01c65179c8e2c3a98cc0a09b",
-    "stars": 239035
+    "stars": 239278
   },
   "muratcankoylan/Agent-Skills-for-Context-Engineering": {
     "classification": {
@@ -6853,7 +6921,7 @@
     "default_branch": "main",
     "description": "A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context management.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -6889,7 +6957,7 @@
     "pushed_at": "2026-11-27T00:05:25Z",
     "readme_path": "README.md",
     "readme_sha": "72b930f4c327ce44aba217f0b28f70a8f50ce691",
-    "stars": 18493
+    "stars": 18500
   },
   "muxuuu/serenity-skill": {
     "classification": {
@@ -6904,7 +6972,7 @@
     "default_branch": "main",
     "description": "Serenity-inspired Agent Skill for supply-chain bottleneck stock research",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "README.en.md",
@@ -6923,14 +6991,14 @@
     "pushed_at": "2026-10-11T06:10:53Z",
     "readme_path": "README.en.md",
     "readme_sha": "e4c56573554581357b282f44d5b1b19d64aecd0d",
-    "stars": 4209
+    "stars": 4213
   },
   "mvanhorn/last30days-skill": {
     "classification": null,
     "default_branch": "main",
     "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -6963,17 +7031,17 @@
       "skills/last30days/references/reddit-session.md",
       "skills/last30days/references/research-runbook.md"
     ],
-    "pushed_at": "2026-12-06T18:42:15Z",
+    "pushed_at": "2026-12-08T06:29:35Z",
     "readme_path": "README.ar.md",
     "readme_sha": "0383eeee98ea389e41d3aed14afc50c75e5d0def",
-    "stars": 81564
+    "stars": 82132
   },
   "mxyhi/ok-skills": {
     "classification": null,
     "default_branch": "main",
     "description": "Curated AI coding agent skills and AGENTS.md playbooks for Codex, Claude Code, Cursor, OpenClaw, and other SKILL.md-compatible tools.",
     "first_seen": "2026-08-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "README.de.md",
@@ -6986,15 +7054,13 @@
       "README.zh-CN.md",
       "README.zh-TW.md",
       "agent-browser/SKILL.md",
-      "ai-elements/SKILL.md",
-      "autoresearch/SKILL.md",
+      "agent-desktop-ffi/SKILL.md",
+      "agent-desktop-linux/SKILL.md",
+      "agent-desktop-macos/SKILL.md",
+      "agent-desktop-windows/SKILL.md",
+      "agent-desktop/SKILL.md",
       "ax/SKILL.md",
       "better-icons/SKILL.md",
-      "bopomofo-rescue/SKILL.md",
-      "browser-trace/SKILL.md",
-      "codebase-design/DEEPENING.md",
-      "codebase-design/DESIGN-IT-TWICE.md",
-      "codebase-design/SKILL.md",
       "deep-research/SKILL.md",
       "diagnosing-bugs/SKILL.md",
       "domain-modeling/SKILL.md",
@@ -7003,12 +7069,14 @@
       "find-skills/SKILL.md",
       "get-api-docs/SKILL.md",
       "grilling/SKILL.md",
-      "huashu-design/README.en.md",
-      "huashu-design/SKILL.md"
+      "jev-desktop/SKILL.md",
+      "karpathy-guidelines/SKILL.md",
+      "kimi-webbridge/SKILL.md",
+      "planning-with-files/SKILL.md"
     ],
-    "pushed_at": "2026-11-20T16:50:03Z",
+    "pushed_at": "2026-12-08T07:52:26Z",
     "readme_path": "README.de.md",
-    "readme_sha": "9a5ddc07774b4b82f38a3259721b8e5e052cf872",
+    "readme_sha": "29b51cfceccade31deea505e886648c96eca24dc",
     "stars": 519
   },
   "nadimtuhin/claude-token-optimizer": {
@@ -7016,7 +7084,7 @@
     "default_branch": "main",
     "description": "Cut the tokens Claude Code loads at session start. CLI that sets up a small CLAUDE.md with on-demand docs, measures startup tokens, and keeps them small.",
     "first_seen": "2026-10-15",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "QUICK_START.md",
@@ -7033,17 +7101,17 @@
       ".github/ISSUE_TEMPLATE/feature_request.md",
       ".github/ISSUE_TEMPLATE/framework_example.md"
     ],
-    "pushed_at": "2026-11-24T17:38:55Z",
+    "pushed_at": "2026-12-07T06:24:44Z",
     "readme_path": "README.md",
     "readme_sha": "182e3e2532faa173a0cb8eb27ac3fcc4857d939e",
-    "stars": 680
+    "stars": 681
   },
   "nanaism/yomiyasu": {
     "classification": null,
     "default_branch": "main",
     "description": "AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natural Japanese",
     "first_seen": "2026-10-03",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "README.en.md",
       "skills/yomiyasu/SKILL.md",
@@ -7076,10 +7144,10 @@
       "evals/comparison_benchmark.md",
       "references/audience.md"
     ],
-    "pushed_at": "2026-11-25T08:20:26Z",
+    "pushed_at": "2026-12-08T08:55:22Z",
     "readme_path": "README.en.md",
     "readme_sha": "709842204f2d169e059669e35caa5324eadf665e",
-    "stars": 3677
+    "stars": 3687
   },
   "nateherkai/scroll-craft": {
     "classification": {
@@ -7094,7 +7162,7 @@
     "default_branch": "main",
     "description": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin.",
     "first_seen": "2026-08-29",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "plugins/nateherk-design/skills/scroll-craft/SKILL.md",
       "plugins/nateherk-design/skills/scroll-craft/references/approved-collection.md",
@@ -7113,7 +7181,7 @@
     "pushed_at": "2026-09-30T13:31:42Z",
     "readme_path": "README.md",
     "readme_sha": "19bf0aba561de2448799651157c742e3f4dfa994",
-    "stars": 5782
+    "stars": 5806
   },
   "nekocode/filetree-skill": {
     "classification": {
@@ -7128,7 +7196,7 @@
     "default_branch": "main",
     "description": "A Claude Code plugin that maintains `FILETREE.md`.",
     "first_seen": "2026-09-03",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "README.zh.md",
       "skills/filetree/SKILL.md",
@@ -7141,22 +7209,22 @@
     "pushed_at": "2026-07-20T15:00:56Z",
     "readme_path": "README.md",
     "readme_sha": "7f44e26d1de73731462dfcd363f5cdd02ecf71d8",
-    "stars": 163
+    "stars": 162
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "classification": {
-      "artifact_path": "CLAUDE.md",
-      "classified_at": "2026-12-07",
-      "confidence": 1.0,
+      "artifact_path": "AGENTS.md",
+      "classified_at": "2026-12-08",
+      "confidence": 0.98,
       "content_checked": true,
       "kind": "skill",
-      "label": "CLAUDE.md",
-      "reason": "CLAUDE.md is reusable AI coding skill guidance with searchable UI/UX design workflows."
+      "label": "AGENTS.md",
+      "reason": "AGENTS.md provides reusable AI workspace skill routing and UI/UX guidance for coding assistants."
     },
     "default_branch": "main",
     "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -7189,17 +7257,17 @@
       ".claude/skills/brand/references/brand-guideline-template.md",
       ".claude/skills/brand/references/color-palette-management.md"
     ],
-    "pushed_at": "2026-12-07T04:04:47Z",
+    "pushed_at": "2026-12-08T07:04:37Z",
     "readme_path": "README.ar.md",
     "readme_sha": "c462a95433156065f2c5cea7654aa4d4d2306526",
-    "stars": 160035
+    "stars": 160882
   },
   "nexu-io/openmotion": {
     "classification": null,
     "default_branch": "main",
     "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
     "first_seen": "2026-11-17",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -7232,17 +7300,17 @@
       "library/design/craft/anti-ai-slop.md",
       "library/design/craft/color.md"
     ],
-    "pushed_at": "2026-12-07T05:41:34Z",
+    "pushed_at": "2026-12-08T09:03:41Z",
     "readme_path": "README.md",
     "readme_sha": "8d2d3b7ee1028a6f4bb364ea6247a835fc0f19fc",
-    "stars": 18998
+    "stars": 19142
   },
   "nickrunning/wechat-selkies": {
     "classification": null,
     "default_branch": "master",
     "description": "基于Selkies的Linux网页版微信/QQ，支持AI Agent Skills操作微信，支持本地中文输入法，支持AMD64和ARM64。",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "README_en.md",
@@ -7251,14 +7319,14 @@
     "pushed_at": "2026-12-01T02:17:14Z",
     "readme_path": "README.md",
     "readme_sha": "04bc1290456c9a30b2b4d0001bd5876357340652",
-    "stars": 4956
+    "stars": 5018
   },
   "nicobailon/visual-explainer": {
     "classification": null,
     "default_branch": "main",
     "description": "Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "eval/prompts.md",
       "configs/antigravity/AGENTS.md",
@@ -7294,22 +7362,22 @@
     "pushed_at": "2026-11-25T23:24:41Z",
     "readme_path": "README.md",
     "readme_sha": "6a8c1fea369775f990d5592d92ab696881435168",
-    "stars": 11579
+    "stars": 11632
   },
   "obra/superpowers": {
     "classification": {
       "artifact_path": "skills/brainstorming/SKILL.md",
-      "classified_at": "2026-11-30",
-      "confidence": 1.0,
+      "classified_at": "2026-12-08",
+      "confidence": 0.99,
       "content_checked": true,
       "kind": "skill",
       "label": "SKILL.md",
-      "reason": "Reusable coding-agent skill for brainstorming and planning new work."
+      "reason": "Reusable coding-agent skill defining brainstorming workflow and instructions."
     },
     "default_branch": "main",
     "description": "An agentic skills framework & software development methodology that works.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "skills/brainstorming/builder-check-prompt.md",
@@ -7342,17 +7410,17 @@
       "skills/diagnosing-superpowers/prompts/plan-adherence.md",
       "skills/diagnosing-superpowers/prompts/quality-evidence.md"
     ],
-    "pushed_at": "2026-11-28T05:13:56Z",
+    "pushed_at": "2026-12-08T04:44:40Z",
     "readme_path": "README.md",
     "readme_sha": "c5bb59fdaf17ba154e803c549cd71a73ef36c24b",
-    "stars": 334043
+    "stars": 334671
   },
   "ohad6k/emulo": {
     "classification": null,
     "default_branch": "main",
     "description": "Mine your Claude Code and Codex logs into a local you.md agent profile.",
     "first_seen": "2026-09-01",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "MINING_PROMPT.md",
       "compat/clawhub/SKILL.md",
@@ -7378,7 +7446,7 @@
     "default_branch": "main",
     "description": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "README.en.md",
@@ -7400,7 +7468,7 @@
     "pushed_at": "2026-10-30T12:45:28Z",
     "readme_path": "README.en.md",
     "readme_sha": "8502a309f32bc7b25ac14b9cdb22f8b379c13d59",
-    "stars": 30967
+    "stars": 31057
   },
   "originalankur/GenerateAgents.md": {
     "classification": {
@@ -7415,7 +7483,7 @@
     "default_branch": "main",
     "description": "Automated generation of comprehensive Agents.md for LLMs, driven by the DSPy Recursive language model implementation.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "projects/dspy/AGENTS.md",
@@ -7435,7 +7503,7 @@
     "default_branch": "main",
     "description": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -7471,14 +7539,14 @@
     "pushed_at": "2026-11-08T23:10:04Z",
     "readme_path": "README.md",
     "readme_sha": "f0d0d5156d6f85d28290a9a57951a98686e84f80",
-    "stars": 28570
+    "stars": 28616
   },
   "plannotator/effective-html": {
     "classification": null,
     "default_branch": "main",
     "description": "Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "README.zh.md",
       "site/design.md",
@@ -7507,14 +7575,14 @@
     "pushed_at": "2026-11-24T04:30:08Z",
     "readme_path": "README.md",
     "readme_sha": "a4a66db66edae94c8bcc1a28911a30b3793ff4d5",
-    "stars": 4393
+    "stars": 4406
   },
   "prompt-security/clawsec": {
     "classification": null,
     "default_branch": "main",
     "description": "A complete security skill suite for OpenClaw, Hermes, PicoClaw and NanoClaw agents (and variants). Protect your SOUL.md (etc') with drift detection, live security recommendations, automated audits, and skill integrity verification. All from one installable suite.",
     "first_seen": "2026-08-29",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -7547,7 +7615,7 @@
       "skills/picoclaw-traffic-guardian/SKILL.md",
       "skills/picoclaw-traffic-guardian/SPEC.md"
     ],
-    "pushed_at": "2026-12-07T03:27:08Z",
+    "pushed_at": "2026-12-08T06:05:38Z",
     "readme_path": "README.de.md",
     "readme_sha": "429d0b2db1429488032b9b475fff112d1581a099",
     "stars": 1141
@@ -7565,7 +7633,7 @@
     "default_branch": "main",
     "description": "Claude Code reference: write in Louis Rossmann's voice, never like AI slop. Portable CLAUDE.md plus skills.",
     "first_seen": "2026-08-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -7594,7 +7662,7 @@
     "default_branch": "main",
     "description": "Generate design system documentation for your UI components, directly from your AI agent. Renders into Figma or a portable .md file. Works with Cursor, Claude Code, and Codex.",
     "first_seen": "2026-09-02",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "references/anatomy/agent-anatomy-instruction.md",
       "references/api/agent-api-instruction.md",
@@ -7645,7 +7713,7 @@
     "default_branch": "main",
     "description": "The first open-source agent skills builder. Define skills by vibe workflow, run on Claude Code, Cursor, Codex & more. Build Clawdbot 🦞· APIs for Lovable · Bots for Slack & Lark/Feishu · Skills are infrastructure, not prompts.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "README_CN.md",
       ".cursor/rules/09-design-system.mdc",
@@ -7681,22 +7749,14 @@
     "pushed_at": "2026-11-02T09:51:50Z",
     "readme_path": "README.md",
     "readme_sha": "017939cde2f5f110e7190aa25e08206c416a7416",
-    "stars": 7575
+    "stars": 7577
   },
   "remotion-dev/skills": {
-    "classification": {
-      "artifact_path": "skills/remotion-best-practices/SKILL.md",
-      "classified_at": "2026-12-06",
-      "confidence": 1.0,
-      "content_checked": true,
-      "kind": "skill",
-      "label": "SKILL.md",
-      "reason": "Reusable agent skill defining Remotion best-practice routing and coding guidance."
-    },
+    "classification": null,
     "default_branch": "main",
     "description": "Agent Skills",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/remotion-best-practices/SKILL.md",
       "skills/remotion-captions/display-captions.md",
@@ -7729,10 +7789,10 @@
       "skills/remotion-markup/google-fonts.md",
       "skills/remotion-markup/html-in-canvas.md"
     ],
-    "pushed_at": "2026-12-02T13:16:39Z",
+    "pushed_at": "2026-12-07T10:56:44Z",
     "readme_path": "README.md",
-    "readme_sha": "b3196a294e07e19f4355a1f1ba8e2d192df00a25",
-    "stars": 8907
+    "readme_sha": "e9ebd766f71bc9ba44cff26ba5c389bf2f637321",
+    "stars": 8987
   },
   "reposwarm/reposwarm": {
     "classification": {
@@ -7747,7 +7807,7 @@
     "default_branch": "main",
     "description": "Open-source multi-repo architecture discovery for AI coding agents. Analyze repositories, generate standardized .arch.md files, and keep them in a central results hub for agent context, onboarding and architecture reviews. GitHub, GitLab, CodeCommit, Azure DevOps and Bitbucket. Apache-2.0.",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "prompts/DETECTION.md",
@@ -7783,14 +7843,14 @@
     "pushed_at": "2026-11-22T07:28:28Z",
     "readme_path": "README.md",
     "readme_sha": "c82d1c7d794cc9c1e4725745e8b482a5d9e8998b",
-    "stars": 322
+    "stars": 323
   },
   "rohitg00/awesome-claude-design": {
     "classification": null,
     "default_branch": "main",
     "description": "Claude Design DESIGN.md prompts by aesthetic family, remix recipes, skills, video teardowns, X signal, honest community takes.",
     "first_seen": "2026-08-29",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "prompts/3-designer-debate.md",
       "prompts/audit-live-site.md",
@@ -7826,7 +7886,7 @@
     "pushed_at": "2026-04-23T13:37:55Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 1266
+    "stars": 1270
   },
   "rpamis/comet": {
     "classification": null,
@@ -7884,21 +7944,21 @@
     "default_branch": "main",
     "description": "A compact Agent Skill for highly simplified, rounded, subtly neo-skeuomorphic IP mascot logos.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md"
     ],
     "pushed_at": "2026-11-06T17:50:39Z",
     "readme_path": "README.md",
     "readme_sha": "3548f673452e6e857d23e6c5f1c33ed0b3c9aec3",
-    "stars": 6835
+    "stars": 6843
   },
   "samber/cc-skills-golang": {
     "classification": null,
     "default_branch": "main",
     "description": "🧑‍🎨 A collection of Golang agentic skills that works",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "skills/golang-benchmark/SKILL.md",
@@ -7934,14 +7994,14 @@
     "pushed_at": "2026-12-01T12:56:35Z",
     "readme_path": "README.md",
     "readme_sha": "668b4abfd67fc3f5fa9c89d598c15c6464793d8d",
-    "stars": 4091
+    "stars": 4106
   },
   "sanjeed5/awesome-cursor-rules-mdc": {
     "classification": null,
     "default_branch": "main",
     "description": "Curated list of awesome Cursor Rules .mdc files",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "rules-mdc/ant-design.mdc",
       "rules-mdc/smolagents.mdc",
@@ -7977,14 +8037,14 @@
     "pushed_at": "2026-11-23T09:49:55Z",
     "readme_path": "README.md",
     "readme_sha": "dbd9000b7a74c005cc27c5e71734f37d6a87277c",
-    "stars": 3588
+    "stars": 3589
   },
   "scenario-labs/skills": {
     "classification": null,
     "default_branch": "main",
     "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       ".claude/agents/skill-files-reviewer.md",
@@ -8017,10 +8077,10 @@
       "skills/scenario-gpt-image/SKILL.md",
       "skills/scenario-grok-imagine-image/SKILL.md"
     ],
-    "pushed_at": "2026-12-06T21:56:05Z",
+    "pushed_at": "2026-12-07T15:40:03Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 4860
+    "stars": 4904
   },
   "sdtgrthndndnndnfjfetjst/dfhy": {
     "classification": null,
@@ -8042,7 +8102,7 @@
     "default_branch": "main",
     "description": "103 ready-to-use AI agent skills for Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, and other Agent Skills-compatible tools. Complete SKILL.md workflows—not a link directory.",
     "first_seen": "2026-09-03",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL_TEMPLATE.md",
       "agent-engineering/agent-evaluation/SKILL.md",
@@ -8085,7 +8145,7 @@
     "default_branch": "main",
     "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "design-qa.md",
@@ -8118,36 +8178,17 @@
       "skills/20-andruia-niche-intelligence/SKILL.md",
       "skills/2slides-ppt-generator/SKILL.md"
     ],
-    "pushed_at": "2026-12-06T16:42:13Z",
+    "pushed_at": "2026-12-07T16:56:21Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 50950
-  },
-  "signerlabs/ShipSwift": {
-    "classification": null,
-    "default_branch": "main",
-    "description": "Agent skills and an AI-native SwiftUI component library for iOS apps: animations, Metal shaders, charts, components and full-stack modules your coding agent can build from.",
-    "first_seen": "2026-11-12",
-    "last_seen": "2026-11-30",
-    "markdown_paths": [
-      "AGENTS.md",
-      "skills/catalog.md",
-      "skills/add-component/SKILL.md",
-      "skills/build-feature/SKILL.md",
-      "skills/explore-skills/SKILL.md",
-      "ACKNOWLEDGEMENTS.md"
-    ],
-    "pushed_at": "2026-11-12T03:56:56Z",
-    "readme_path": "README.md",
-    "readme_sha": "0c97ab05a4a9dbfebe59437e059ea87f1782eb00",
-    "stars": 3284
+    "stars": 51072
   },
   "sno-ai/mda": {
     "classification": null,
     "default_branch": "main",
     "description": "MDA Open Spec — a Markdown superset for agent-facing documents. One .mda source compiles to drop-in SKILL.md, AGENTS.md, MCP-SERVER.md, and CLAUDE.md. JSON Schema validated, with typed dependency graph, footnote relationships, and Sigstore-anchored signatures. For agentskills.io and AAIF runtimes.",
     "first_seen": "2026-08-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "conformance/invalid/13-skill-output-mda-extended-toplevel.md",
@@ -8204,7 +8245,7 @@
     "default_branch": "main",
     "description": "A local, file-based notes app where your work stays as plain .md files in a folder you own. It ships with a real coding agent baked right in (no separate Claude Code), and syncs through your own GitHub repo for free.",
     "first_seen": "2026-09-02",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "system-prompt-map.md",
@@ -8247,7 +8288,7 @@
     "default_branch": "main",
     "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "PROMPT.md",
       "skills/inference-optimisation/SKILL.md",
@@ -8260,14 +8301,14 @@
     "pushed_at": "2026-12-04T23:01:33Z",
     "readme_path": "README.md",
     "readme_sha": "6bee1ade28f1cecb98458019fb4c8b790938d77b",
-    "stars": 3265
+    "stars": 3289
   },
   "t3dotgg/tstack": {
     "classification": null,
     "default_branch": "main",
     "description": "The agent skills I use every day. Works with Claude Code and Codex.",
     "first_seen": "2026-10-28",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/babysit-pr/SKILL.md",
       "skills/catch-up/SKILL.md",
@@ -8283,14 +8324,14 @@
     "pushed_at": "2026-12-05T10:16:08Z",
     "readme_path": "README.md",
     "readme_sha": "4333b32b7375a096a3cb2c7116c5b2469f7585b2",
-    "stars": 4569
+    "stars": 4587
   },
   "tech-leads-club/agent-skills": {
     "classification": null,
     "default_branch": "main",
     "description": "The secure, validated skill registry for professional AI coding agents. Extend Antigravity, Claude Code, Cursor, Copilot and more with absolute confidence.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "packages/marketplace/content/skills/domain-analysis.md",
@@ -8326,14 +8367,14 @@
     "pushed_at": "2026-12-05T13:33:05Z",
     "readme_path": "README.md",
     "readme_sha": "f174a76638c6a8d34fe2118081ea3dae60bcf56c",
-    "stars": 7244
+    "stars": 7243
   },
   "teng-lin/notebooklm-py": {
     "classification": null,
     "default_branch": "main",
     "description": "Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capabilities the web UI doesn't expose—via Python, CLI, and AI agents like Claude Code, Codex, and OpenClaw.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -8345,7 +8386,7 @@
     "pushed_at": "2026-12-07T04:33:26Z",
     "readme_path": "README.md",
     "readme_sha": "9517d87a7467a95613b598c187392ea1bf34f827",
-    "stars": 20511
+    "stars": 20521
   },
   "tigerless-labs/design-harness": {
     "classification": {
@@ -8360,7 +8401,7 @@
     "default_branch": "master",
     "description": "Feed your agent papers and half-formed ideas — it links them into a system design you can defend. Markdown keeps the record; a visual canvas makes it readable. An Agent Skill for Claude Code & any SKILL.md-compatible agent.",
     "first_seen": "2026-09-02",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "plugins/design-harness/skills/design-harness/SKILL.md",
@@ -8387,7 +8428,7 @@
     "default_branch": "main",
     "description": "Finds the AI papers 28 tech companies put on arXiv over any date range, and splits lead authorship from bylines. A SKILL.md agent skill — no ML, no state, stdlib only.",
     "first_seen": "2026-09-04",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/paper-radar/SKILL.md"
     ],
@@ -8401,7 +8442,7 @@
     "default_branch": "main",
     "description": "End-to-end humanities writing assistant — an Agent Skill (open SKILL.md format). 11 modes from Socratic research-question sharpening through AI-use disclosure. Bilingual (EN/中文), discipline-aware (literature/history/philosophy/art/religion/linguistics + cross-disciplinary). Four-layer critique, calibratable devils advocate, voice preservation.",
     "first_seen": "2026-08-31",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "README.zh.md",
@@ -8437,14 +8478,14 @@
     "pushed_at": "2026-09-22T02:55:46Z",
     "readme_path": "README.md",
     "readme_sha": "eaaf9eacf7064008ecb246d5a218ee9867f9bd80",
-    "stars": 517
+    "stars": 521
   },
   "tt-a1i/archify": {
     "classification": null,
     "default_branch": "main",
     "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -8477,10 +8518,10 @@
       ".agents/skills/simplify-codebase/references/integrating-findings.md",
       ".agents/skills/simplify-codebase/references/investigation.md"
     ],
-    "pushed_at": "2026-12-07T05:21:32Z",
+    "pushed_at": "2026-12-08T09:14:30Z",
     "readme_path": "README.md",
-    "readme_sha": "662c14118551435a2251e3fed835591764001b37",
-    "stars": 104684
+    "readme_sha": "037ea2be84e57221af814ccf14765ead41dab6f0",
+    "stars": 105984
   },
   "twostraws/SwiftAgents": {
     "classification": {
@@ -8495,21 +8536,21 @@
     "default_branch": "main",
     "description": "An AGENTS.md file for Swift and SwiftUI projects.",
     "first_seen": "2026-08-29",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md"
     ],
     "pushed_at": "2026-03-05T16:13:56Z",
     "readme_path": "README.md",
     "readme_sha": "5e07cd60a4d123828ea444f005439d5d8f67c6e3",
-    "stars": 1490
+    "stars": 1491
   },
   "twostraws/SwiftUI-Agent-Skill": {
     "classification": null,
     "default_branch": "main",
     "description": "SwiftUI agent skill for Claude Code, Codex, and other AI tools.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "swiftui-pro/SKILL.md",
       "swiftui-pro/references/design.md",
@@ -8528,14 +8569,14 @@
     "pushed_at": "2026-10-26T16:53:18Z",
     "readme_path": "README.md",
     "readme_sha": "12e282c9336a10d31c23d53a586d2049e2b77525",
-    "stars": 6708
+    "stars": 6725
   },
   "unicodef1wn/grokbot-field-notes": {
     "classification": null,
     "default_branch": "main",
     "description": "Rules, playbooks, bot roles and a failure log from the xAI Grok Bot team's 72-hour live build. Drop AGENTS.md into your repo and go.",
     "first_seen": "2026-09-20",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "agents/ORCHESTRATION.md",
@@ -8571,14 +8612,14 @@
     "pushed_at": "2026-09-20T12:10:08Z",
     "readme_path": "README.md",
     "readme_sha": "21873e4423a7b2aa2f2bf67159db19c4c889fcf5",
-    "stars": 737
+    "stars": 738
   },
   "uxKero/anydesign": {
     "classification": null,
     "default_branch": "main",
     "description": "Claude skill that analyzes images, websites, and Figma files and generates a structured design.md with token system, component inventory, and reconstruction notes.",
     "first_seen": "2026-09-03",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "references/design-md.md",
@@ -8588,14 +8629,14 @@
     "pushed_at": "2026-09-15T00:38:13Z",
     "readme_path": "README.md",
     "readme_sha": "d674e127c72b56b1fc9bf1a48ac8dfe44451d947",
-    "stars": 261
+    "stars": 263
   },
   "vercel-labs/agent-skills": {
     "classification": null,
     "default_branch": "main",
     "description": "Vercel's official collection of agent skills",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "skills/composition-patterns/AGENTS.md",
@@ -8631,7 +8672,7 @@
     "pushed_at": "2026-11-20T19:20:13Z",
     "readme_path": "README.md",
     "readme_sha": "396ef38284797174c737942a9cc84fc09680b705",
-    "stars": 35564
+    "stars": 35642
   },
   "vercel-labs/lat.md": {
     "classification": {
@@ -8646,7 +8687,7 @@
     "default_branch": "main",
     "description": "Agent Lattice: a knowledge graph for your codebase, written in markdown.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "templates/AGENTS.md",
@@ -8677,14 +8718,14 @@
     "pushed_at": "2026-12-05T04:58:52Z",
     "readme_path": "README.md",
     "readme_sha": "7258b41fbc5120acc71c116194853f958df3812e",
-    "stars": 2108
+    "stars": 2109
   },
   "vercel-labs/skills": {
     "classification": null,
     "default_branch": "main",
     "description": "The open agent skills tool - npx skills",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       ".changeset/claude-code-versioned-ai-agent.md",
@@ -8713,14 +8754,14 @@
     "pushed_at": "2026-12-07T02:36:05Z",
     "readme_path": "README.md",
     "readme_sha": "db9c6c7828f763628230842ca38a08db1ed809d4",
-    "stars": 42609
+    "stars": 42779
   },
   "vibeforge1111/vibeship-spawner-skills": {
     "classification": null,
     "default_branch": "main",
     "description": "a skill directory for world-class specialized agents, in your terminal / IDE. more sophisticated than skills with just md files. and they're free.",
     "first_seen": "2026-08-29",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE_INSTRUCTIONS.md",
       "SKILLS_DIRECTORY.md",
@@ -8761,31 +8802,31 @@
   "video-db/call.md": {
     "classification": {
       "artifact_path": "tasks/todo.md",
-      "classified_at": "2026-12-05",
+      "classified_at": "2026-12-08",
       "confidence": 1.0,
       "content_checked": true,
       "kind": "unrelated",
       "label": "todo.md",
-      "reason": "The artifact is an internal implementation plan for fixing and documenting repository issues, not reusable agent instructions or a Markdown format."
+      "reason": "The artifact is an internal implementation and security-hardening plan for an ordinary meeting application, not a reusable agent instruction or Markdown format."
     },
     "default_branch": "main",
     "description": "Turn meetings into live agent loops. Record, transcribe, and analyze meetings with real-time AI intelligence — before, during, and after calls.",
     "first_seen": "2026-10-26",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "tasks/todo.md"
     ],
-    "pushed_at": "2026-12-04T21:20:26Z",
+    "pushed_at": "2026-12-07T18:33:25Z",
     "readme_path": "README.md",
     "readme_sha": "d8095efdc0f9a6a299923df1cc0fdbacd8463723",
-    "stars": 2708
+    "stars": 2711
   },
   "virgiliojr94/book-to-skill": {
     "classification": null,
     "default_branch": "master",
     "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -8793,13 +8834,19 @@
       "README.ja.md",
       "README.ru.md",
       "README.zh-CN.md",
+      "distribution/skills-sh-listing.md",
       "BACKERS.md",
       "GENERATION.md",
       "SECURITY-NOTICE.md",
       ".github/PULL_REQUEST_TEMPLATE.md",
+      "distribution/hf-dataset-card.md",
       "references/search-and-read.md",
       ".github/ISSUE_TEMPLATE/bug_report.md",
       ".github/ISSUE_TEMPLATE/feature_request.md",
+      "distribution/channels/hacker-news.md",
+      "distribution/channels/reddit.md",
+      "distribution/channels/youtube.md",
+      "distribution/demo/input/backpressure.md",
       "evals/datasets/eval001/corpus/syn-adr-01.md",
       "evals/datasets/eval001/corpus/syn-git-01.md",
       "evals/datasets/eval001/corpus/syn-py-01.md",
@@ -8807,10 +8854,10 @@
       "evals/datasets/eval001/corpus/syn-sre-01.md",
       "evals/datasets/eval001/corpus/syn-sre-02.md"
     ],
-    "pushed_at": "2026-12-06T21:21:54Z",
+    "pushed_at": "2026-12-08T04:34:53Z",
     "readme_path": "README.ja.md",
-    "readme_sha": "a490daa1767a5dc1905d361073ea60ae35b3a93a",
-    "stars": 39844
+    "readme_sha": "887b98f06c6b083148a7cccd95a4dd8106c72336",
+    "stars": 39966
   },
   "vuejs-ai/skills": {
     "classification": null,
@@ -8860,7 +8907,7 @@
     "default_branch": "main",
     "description": "A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "template/app/AGENTS.md",
       "template/app/.agents/skills/add-wasp-skills/SKILL.md",
@@ -8871,14 +8918,14 @@
     "pushed_at": "2026-12-06T12:15:43Z",
     "readme_path": "README.md",
     "readme_sha": "acc2a046717a495b2b616c0f72869a87a1326ae3",
-    "stars": 16553
+    "stars": 16555
   },
   "wataru-maeda/react-native-boilerplate": {
     "classification": null,
     "default_branch": "dev",
     "description": "Production-ready React Native boilerplate for iOS, Android, and Web with Expo SDK 58, React 19.3, Expo Router, Redux Toolkit, TypeScript, Maestro E2E tests, and AGENTS.md rules and skills for AI coding agents (Claude Code, Codex, Cursor).",
     "first_seen": "2026-10-19",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -8897,40 +8944,17 @@
       ".agents/skills/review-code/SKILL.md",
       ".github/pull_request_template.md"
     ],
-    "pushed_at": "2026-12-05T16:35:35Z",
+    "pushed_at": "2026-12-08T05:37:16Z",
     "readme_path": "README.md",
     "readme_sha": "4119b4b7c64f81012b00b1df60e4ce323a8fd51b",
     "stars": 527
-  },
-  "wevm/curl.md": {
-    "classification": null,
-    "default_branch": "main",
-    "description": "URL to markdown for agents",
-    "first_seen": "2026-10-26",
-    "last_seen": "2026-11-30",
-    "markdown_paths": [
-      "AGENTS.md",
-      "plugins/claude/skills/fetch/SKILL.md",
-      "public/.well-known/skills/curl-md/SKILL.md",
-      ".github/TODO.md",
-      "src/md/rules/__fixtures__/mdn-array-map.md",
-      "src/md/rules/__snapshots__/github-docs-actions.md",
-      "src/md/rules/__snapshots__/github-issue-2908.md",
-      "src/md/rules/__snapshots__/github-pr-66.md",
-      "src/md/rules/__snapshots__/mdn-array-map.md",
-      "src/md/rules/__snapshots__/tailwind-padding.md"
-    ],
-    "pushed_at": "2026-11-23T02:57:00Z",
-    "readme_path": null,
-    "readme_sha": null,
-    "stars": 296
   },
   "wheresryan22/anatomy": {
     "classification": null,
     "default_branch": "main",
     "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       ".github/PULL_REQUEST_TEMPLATE.md",
@@ -8948,14 +8972,14 @@
     "pushed_at": "2026-10-18T20:20:24Z",
     "readme_path": "README.md",
     "readme_sha": "fa98bff1a617aa8e5edf1b7b87c866815b6fa1bc",
-    "stars": 30662
+    "stars": 30813
   },
   "wiltodelta/remove-ai-watermarks": {
     "classification": null,
     "default_branch": "main",
     "description": "Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip AI provenance metadata. Python library, CLI, and agent skill for SynthID, C2PA, and other AI marks. By Victor Kuznetsov.",
     "first_seen": "2026-10-18",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "CLAUDE.md",
       "skills/remove-ai-watermarks/SKILL.md",
@@ -8967,17 +8991,17 @@
       ".claude/rules/development.md",
       "data/synthid/research-manifest.md"
     ],
-    "pushed_at": "2026-12-06T22:39:46Z",
+    "pushed_at": "2026-12-08T09:19:58Z",
     "readme_path": "README.md",
-    "readme_sha": "6567d7aa7aa3582810c3bd8ee7adb1a51d05267a",
-    "stars": 6666
+    "readme_sha": "18f710a60ddb164b72d12bebab09781992468fa1",
+    "stars": 6673
   },
   "win4r/openclaw-workspace": {
     "classification": null,
     "default_branch": "main",
     "description": "Claude Code skill for maintaining and optimizing OpenClaw workspace files (AGENTS.md, SOUL.md, TOOLS.md, MEMORY.md, checklists)",
     "first_seen": "2026-09-01",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "SKILL.md",
       "README_CN.md",
@@ -9002,7 +9026,7 @@
     "default_branch": "main",
     "description": "An open protocol that lets agents register for services on behalf of users — discoverable through a Markdown file at your domain.",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AUTH.md"
     ],
@@ -9016,7 +9040,7 @@
     "default_branch": "main",
     "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       ".cursor/rules/020-agent-skill-authoring.mdc",
@@ -9052,14 +9076,14 @@
     "pushed_at": "2026-12-07T01:07:22Z",
     "readme_path": "README.md",
     "readme_sha": "900acc3e1745573e7973738fbb54511073dc594a",
-    "stars": 43296
+    "stars": 43340
   },
   "wuyoscar/GPT-Image2-Skill": {
     "classification": null,
     "default_branch": "main",
     "description": "GPT Image 2/2.5/2.6 prompt gallery, image prompt library, agentic skill, and CLI for OpenAI image generation/editing",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "README.zh.md",
       "skills/get-prompt-from-image/SKILL.md",
@@ -9095,14 +9119,14 @@
     "pushed_at": "2026-11-08T22:34:08Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 6302
+    "stars": 6307
   },
   "xikhar/papercraft": {
     "classification": null,
     "default_branch": "main",
     "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/papercraft/SKILL.md",
       "skills/papercraft/references/engines.md",
@@ -9125,7 +9149,38 @@
     "pushed_at": "2026-11-28T00:04:30Z",
     "readme_path": "README.md",
     "readme_sha": "a95b40692d25afbf6aafe5fb04d345fce72ec83a",
-    "stars": 3551
+    "stars": 3816
+  },
+  "xikhar/pixelcore": {
+    "classification": null,
+    "default_branch": "main",
+    "description": "An Agent Skill for making pixel art games and animations",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "markdown_paths": [
+      "skills/pixelcore/SKILL.md",
+      "skills/pixelcore/references/characters.md",
+      "skills/pixelcore/references/checks.md",
+      "skills/pixelcore/references/formats.md",
+      "skills/pixelcore/references/framework.md",
+      "skills/pixelcore/references/gallery.md",
+      "skills/pixelcore/references/life.md",
+      "skills/pixelcore/references/light.md",
+      "skills/pixelcore/references/motion.md",
+      "skills/pixelcore/references/primitives.md",
+      "skills/pixelcore/references/process.md",
+      "skills/pixelcore/references/references.md",
+      "skills/pixelcore/references/scenes.md",
+      "skills/pixelcore/references/sound.md",
+      "skills/pixelcore/references/style.md",
+      "skills/pixelcore/references/surfaces.md",
+      "skills/pixelcore/references/translate.md",
+      "skills/pixelcore/assets/starter/DECISIONS.md"
+    ],
+    "pushed_at": "2026-12-05T21:00:14Z",
+    "readme_path": "README.md",
+    "readme_sha": "c4b0078dacd68568b54b5c2b8c9c789b976a3db0",
+    "stars": 1674
   },
   "xingkongliang/skills-manager": {
     "classification": {
@@ -9140,7 +9195,7 @@
     "default_branch": "main",
     "description": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "README.zh-CN.md",
       "skills/manage-skills/SKILL.md",
@@ -9152,7 +9207,7 @@
     "pushed_at": "2026-12-03T22:56:59Z",
     "readme_path": "README.md",
     "readme_sha": "9a36880710e495ab2e431f80f4ea3b916d02152d",
-    "stars": 7987
+    "stars": 8021
   },
   "xuanxuan321/xuanxuan-prompts": {
     "classification": {
@@ -9167,7 +9222,7 @@
     "default_branch": "main",
     "description": "AI Agent 复刻精美网页的提示词合集：每个目录一份 prompt.md + 效果图截图，丢给 Claude/Codex/Kimi 即可生成对应网站",
     "first_seen": "2026-09-03",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "basketball/prompt.md",
       "bloom/prompt.md",
@@ -9191,7 +9246,7 @@
     "default_branch": "main",
     "description": "Claude Code Guide - Setup, Commands, workflows, agents, skills & tips-n-tricks from beginner to power user!",
     "first_seen": "2026-08-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "skills/academic-paper-reviewer/SKILL.md",
       "skills/active-directory-attacks/SKILL.md",
@@ -9224,10 +9279,10 @@
       "skills/dev-guide-generator/SKILL.md",
       "skills/ethical-hacking-methodology/SKILL.md"
     ],
-    "pushed_at": "2026-12-05T00:36:27Z",
+    "pushed_at": "2026-12-08T00:36:18Z",
     "readme_path": null,
     "readme_sha": null,
-    "stars": 4738
+    "stars": 4739
   },
   "zeke/agents.md": {
     "classification": {
@@ -9242,7 +9297,7 @@
     "default_branch": "main",
     "description": "My global instructions for AI agents like OpenCode",
     "first_seen": "2026-11-11",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md"
     ],
@@ -9256,7 +9311,7 @@
     "default_branch": "main",
     "description": "AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 ｜ Agent skills for AI short dramas & motion comics",
     "first_seen": "2026-11-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -9292,14 +9347,14 @@
     "pushed_at": "2026-12-01T10:17:22Z",
     "readme_path": "README.md",
     "readme_sha": "70590cb5fd27cb32276d8f5df1770f6a9f102023",
-    "stars": 5455
+    "stars": 5507
   },
   "zenstory-ai/oh-story-claudecode": {
     "classification": null,
     "default_branch": "main",
     "description": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
     "first_seen": "2026-09-14",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "markdown_paths": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -9335,6 +9390,6 @@
     "pushed_at": "2026-12-06T05:53:29Z",
     "readme_path": "README.md",
     "readme_sha": "fecd6f2eafc2d8458f75793c4ad6f81d8ed8242a",
-    "stars": 9206
+    "stars": 9236
   }
 }
