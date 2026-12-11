@@ -327,18 +327,21 @@ def validate_history_data(history, context):
                 raise RuntimeError(f"Invalid {context} stars for {full_name}")
 
 
-def load_history(path):
+def load_json_object(path, context):
     if not path.exists():
         return {}
 
     try:
-        history = json.loads(path.read_text(encoding="utf-8"))
+        value = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as error:
-        raise RuntimeError(f"Failed to read history: {error}") from error
+        raise RuntimeError(f"Failed to read {context}: {error}") from error
+    if not isinstance(value, dict):
+        raise RuntimeError(f"{context[0].upper()}{context[1:]} must be a JSON object")
+    return value
 
-    if not isinstance(history, dict):
-        raise RuntimeError("History must be a JSON object")
 
+def load_history(path):
+    history = load_json_object(path, "history")
     validate_history_data(history, "history")
     return history
 
@@ -620,14 +623,7 @@ def collect_ai_markdown_snapshot(token, repositories, candidates):
 
 
 def load_ai_history(path):
-    if not path.exists():
-        return {}
-    try:
-        history = json.loads(path.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError) as error:
-        raise RuntimeError(f"Failed to read AI Markdown history: {error}") from error
-    if not isinstance(history, dict):
-        raise RuntimeError("AI Markdown history must be a JSON object")
+    history = load_json_object(path, "AI Markdown history")
 
     values = [
         value
@@ -753,14 +749,7 @@ def is_visible_ai_classification(classification):
 
 
 def load_ai_candidates(path):
-    if not path.exists():
-        return {}
-    try:
-        candidates = json.loads(path.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError) as error:
-        raise RuntimeError(f"Failed to read AI Markdown candidates: {error}") from error
-    if not isinstance(candidates, dict):
-        raise RuntimeError("AI Markdown candidates must be a JSON object")
+    candidates = load_json_object(path, "AI Markdown candidates")
     if candidates and all(
         isinstance(candidate, dict) and "repositories" in candidate
         for candidate in candidates.values()
