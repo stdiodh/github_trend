@@ -1069,7 +1069,7 @@ INPUT JSON:
     return classifications
 
 
-def classify_new_ai_candidates(token, candidates, today):
+def select_ai_candidates_for_classification(candidates, today):
     today_iso = today.isoformat()
     pending = [
         (full_name, candidate)
@@ -1083,26 +1083,24 @@ def classify_new_ai_candidates(token, candidates, today):
         for item in pending
         if repository_ai_label(item[0]) is not None
     ]
-    rotation_start = (
-        today.toordinal() * AI_MAX_CLASSIFICATIONS % len(pending)
-        if pending
-        else 0
-    )
+    if not pending:
+        return []
+    rotation_start = today.toordinal() * AI_MAX_CLASSIFICATIONS % len(pending)
     rotated_pending = pending[rotation_start:] + pending[:rotation_start]
-    selected_dict = {}
+    selected = {}
     for item in (
         format_pending[: AI_MAX_CLASSIFICATIONS // 2]
         + pending[: AI_MAX_CLASSIFICATIONS // 2]
         + rotated_pending
-        + pending
     ):
-        selected_dict.setdefault(item[0], item)
-        if len(selected_dict) == AI_MAX_CLASSIFICATION_ATTEMPTS:
+        selected.setdefault(item[0], item)
+        if len(selected) == AI_MAX_CLASSIFICATION_ATTEMPTS:
             break
-    pending = list(selected_dict.values())
-    if not pending:
-        return candidates, 0
+    return list(selected.values())
 
+
+def classify_new_ai_candidates(token, candidates, today):
+    pending = select_ai_candidates_for_classification(candidates, today)
     classified = 0
     for index, (full_name, candidate) in enumerate(pending, start=1):
         try:
