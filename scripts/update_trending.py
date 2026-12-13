@@ -1175,28 +1175,22 @@ def calculate_star_change(full_name, stars, snapshot):
 def calculate_ai_rankings(history, candidates, today):
     today_iso = today.isoformat()
     current = history.get(today_iso, {})
-    previous = history.get((today - ONE_DAY).isoformat(), {})
-    week_ago = history.get((today - ONE_WEEK).isoformat(), {})
 
-    return sorted(
-        (
-            {
-                "artifact_path": candidate["classification"]["artifact_path"],
-                "default_branch": candidate["default_branch"],
-                "daily_change": calculate_star_change(full_name, stars, previous),
-                "full_name": full_name,
-                "kind": candidate["classification"]["kind"],
-                "label": candidate["classification"]["label"],
-                "stars": stars,
-                "weekly_change": calculate_star_change(full_name, stars, week_ago),
-            }
-            for full_name, stars in current.items()
-            if is_current_visible_ai_candidate(
-                candidate := candidates.get(full_name), today_iso
-            )
-        ),
-        key=ranking_sort_key,
-    )
+    repositories = {}
+    for full_name, stars in current.items():
+        candidate = candidates.get(full_name)
+        if not is_current_visible_ai_candidate(candidate, today_iso):
+            continue
+        classification = candidate["classification"]
+        repositories[full_name] = {
+            "artifact_path": classification["artifact_path"],
+            "default_branch": candidate["default_branch"],
+            "full_name": full_name,
+            "kind": classification["kind"],
+            "label": classification["label"],
+            "stars": stars,
+        }
+    return calculate_rankings(repositories, history, today)
 
 
 def calculate_rankings(repositories, history, today):
