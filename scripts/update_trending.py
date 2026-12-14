@@ -1281,32 +1281,25 @@ def render_section(
         "",
         f"{timestamp} · 자체 수집한 스타 변화량입니다.",
         "",
+        *render_table(rankings),
+        "",
+        "## 🌱 Spring Boot 최근 스타 상승 저장소",
+        "",
+        f"{timestamp} · `topic:spring-boot` "
+        "저장소의 자체 수집한 스타 변화량입니다.",
+        "",
+        *render_table(spring_boot_rankings),
+        "",
+        "## 🧠 최근 인기 AI 활용 Markdown",
+        "",
+        f"{timestamp} · 파일 자체에는 스타 지표가 "
+        "없어 해당 Markdown을 배포하는 저장소의 자체 수집 스타 변화량을 "
+        "기준으로 하며, 공개 본문을 AI로 분류한 참고용 목록입니다.",
+        "",
+        render_ai_markdown_region(ai_rankings),
+        "",
+        END_MARKER,
     ]
-    lines.extend(render_table(rankings))
-    lines.extend(
-        (
-            "",
-            "## 🌱 Spring Boot 최근 스타 상승 저장소",
-            "",
-            f"{timestamp} · `topic:spring-boot` "
-            "저장소의 자체 수집한 스타 변화량입니다.",
-            "",
-        )
-    )
-    lines.extend(render_table(spring_boot_rankings))
-    lines.extend(
-        (
-            "",
-            "## 🧠 최근 인기 AI 활용 Markdown",
-            "",
-            f"{timestamp} · 파일 자체에는 스타 지표가 "
-            "없어 해당 Markdown을 배포하는 저장소의 자체 수집 스타 변화량을 "
-            "기준으로 하며, 공개 본문을 AI로 분류한 참고용 목록입니다.",
-            "",
-        )
-    )
-    lines.append(render_ai_markdown_region(ai_rankings))
-    lines.extend(("", END_MARKER))
     return "\n".join(lines)
 
 
