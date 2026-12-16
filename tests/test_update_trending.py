@@ -2,6 +2,7 @@ import io
 import json
 import unittest
 from contextlib import redirect_stderr
+from datetime import date
 from unittest.mock import patch
 from urllib.error import HTTPError
 
@@ -150,6 +151,86 @@ class RepositoryTreeTests(unittest.TestCase):
                         self.assertIsNone(trending.get_repository_tree(
                             "token", {"full_name": "owner/repo", "default_branch": "main"}
                         ))
+
+
+class SkillChartTests(unittest.TestCase):
+    today = date(2026, 12, 17)
+    records = {
+        "Owner/repo": {
+            "default_branch": "release/v2",
+            "markdown_paths": [
+                "skills/code-review/SKILL.md",
+                "skills/QA tools/test/SKILL.md",
+                "another/test/SKILL.md",
+                "other/guide/README.md",
+            ],
+        }
+    }
+
+    def test_matches_repository_and_skill_folder_and_orders_by_installs(self):
+        skill = {"source": "owner/repo", "skillId": "test", "installs": 2000}
+        leaderboard = [
+            {**skill, "skillId": "code-review", "installs": 100},
+            {**skill, "source": "other/repo"},
+            {**skill, "skillId": "guide"},
+            {**skill, "skillId": "review"},
+            {**skill, "installs": True},
+            {**skill, "installs": -1},
+            skill,
+            skill,
+        ]
+        rankings = trending.rank_skills(self.records, leaderboard)
+        self.assertEqual(
+            [(item["slug"], item["installs"]) for item in rankings],
+            [("test", 2000), ("code-review", 100)],
+        )
+        self.assertEqual(rankings[0]["artifact_path"], "skills/QA tools/test/SKILL.md")
+
+    def test_public_leaderboard_updates_only_the_skills_region(self):
+        skills = [{
+            "source": "owner/repo",
+            "skillId": "test",
+            "installs": 2000,
+            "weeklyInstalls": list(range(8)),
+        }]
+        data = json.dumps({"initialSkills": skills})
+        page = "".join(
+            f"<script>self.__next_f.push({json.dumps([1, part])})</script>"
+            for part in (data[:25], data[25:])
+        )
+        old = trending.render_section([], [], [], self.today)
+        with patch.object(trending, "urlopen", return_value=io.BytesIO(page.encode())) as fetch:
+            updated = trending.update_skills_readme(old, self.records, self.today)
+        self.assertFalse(fetch.call_args.args[0].has_header("Authorization"))
+        self.assertTrue(updated.startswith(old))
+        self.assertIn("Owner/repo/blob/release%2Fv2/skills/QA%20tools/test/SKILL.md", updated)
+        self.assertIn("[2,000](https://www.skills.sh/owner/repo/test) | 28 | `▁▂▃▄▅▆▇█`", updated)
+        with patch.object(trending, "fetch_skill_leaderboard", return_value=skills):
+            self.assertEqual(trending.update_skills_readme(updated, self.records, self.today), updated)
+        refreshed = trending.update_readme(updated, old)
+        refreshed = trending.update_ai_markdown_readme(refreshed, trending.render_ai_markdown_region([]))
+        self.assertEqual(refreshed, updated)
+
+    def test_missing_or_invalid_weekly_data_keeps_total(self):
+        for weekly in (None, [], [1] * 7, [-1] * 8, [True] * 8):
+            self.assertEqual(trending.format_weekly_installs(weekly), ("-", "-"))
+        self.assertEqual(trending.format_weekly_installs([5] * 8), ("40", "`▁▁▁▁▁▁▁▁`"))
+
+    def test_failed_or_empty_fetch_preserves_last_chart_and_date(self):
+        previous = trending.render_skills_section([], date(2026, 12, 16))
+        responses = [
+            TimeoutError(),
+            io.BytesIO(b"<html>missing leaderboard</html>"),
+            io.BytesIO(b"<script>self.__next_f.push([1,null])</script>"),
+            io.BytesIO(b'<script>self.__next_f.push([1,"{\\"initialSkills\\":[]}"])</script>'),
+        ]
+        with patch.object(trending, "urlopen", side_effect=responses):
+            for response in responses:
+                with self.subTest(response=response), redirect_stderr(io.StringIO()):
+                    self.assertEqual(
+                        trending.update_skills_readme(previous, self.records, self.today),
+                        previous,
+                    )
 
 
 if __name__ == "__main__":

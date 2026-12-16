@@ -56,3 +56,25 @@
 <!-- AI-MARKDOWN:END -->
 
 <!-- GITHUB-TRENDING:END -->
+
+<!-- AGENT-SKILLS:START -->
+
+## 🧩 개발자용 AI 에이전트 스킬
+
+> 2026-12-17 KST · GitHub에서 수집한 `SKILL.md`와 [skills.sh](https://www.skills.sh/) 순위표의 저장소·폴더명이 일치하는 스킬 98개를 누적 설치 수로 정렬했습니다.
+> 주별 추이는 스킬별로 최근 8주의 최저(▁)와 최고(█) 설치 수를 기준으로 표시합니다.
+
+| 순위 | 스킬 원문 | GitHub 저장소 | 누적 설치 | 최근 8주 설치 | 주별 추이 |
+|---:|---|---|---:|---:|:---:|
+| 1 | [find-skills](https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md) | [vercel-labs/skills](https://github.com/vercel-labs/skills) | [4,848,585](https://www.skills.sh/vercel-labs/skills/find-skills) | 879,910 | `█▆▄▄▅▄▃▁` |
+| 2 | [grill-with-docs](https://github.com/mattpocock/skills/blob/main/skills/engineering/grill-with-docs/SKILL.md) | [mattpocock/skills](https://github.com/mattpocock/skills) | [1,467,287](https://www.skills.sh/mattpocock/skills/grill-with-docs) | 265,773 | `█▅▄▁▁▂▁▁` |
+| 3 | [improve-codebase-architecture](https://github.com/mattpocock/skills/blob/main/skills/engineering/improve-codebase-architecture/SKILL.md) | [mattpocock/skills](https://github.com/mattpocock/skills) | [1,392,318](https://www.skills.sh/mattpocock/skills/improve-codebase-architecture) | 247,210 | `█▇▅▁▁▁▁▁` |
+| 4 | [frontend-design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) | [anthropics/skills](https://github.com/anthropics/skills) | [1,265,843](https://www.skills.sh/anthropics/skills/frontend-design) | 246,826 | `▁▃▄▃▅▇▅█` |
+| 5 | [domain-modeling](https://github.com/mattpocock/skills/blob/main/skills/engineering/domain-modeling/SKILL.md) | [mattpocock/skills](https://github.com/mattpocock/skills) | [1,124,261](https://www.skills.sh/mattpocock/skills/domain-modeling) | 264,643 | `█▅▃▁▁▃▂▁` |
+| 6 | [remotion-best-practices](https://github.com/remotion-dev/skills/blob/main/skills/remotion-best-practices/SKILL.md) | [remotion-dev/skills](https://github.com/remotion-dev/skills) | [1,106,968](https://www.skills.sh/remotion-dev/skills/remotion-best-practices) | 438,049 | `▁▁▂▅▆▇█▆` |
+| 7 | [codebase-design](https://github.com/mattpocock/skills/blob/main/skills/engineering/codebase-design/SKILL.md) | [mattpocock/skills](https://github.com/mattpocock/skills) | [1,083,437](https://www.skills.sh/mattpocock/skills/codebase-design) | 250,114 | `▇█▅▁▁▂▁▁` |
+| 8 | [diagnosing-bugs](https://github.com/mattpocock/skills/blob/main/skills/engineering/diagnosing-bugs/SKILL.md) | [mattpocock/skills](https://github.com/mattpocock/skills) | [1,054,811](https://www.skills.sh/mattpocock/skills/diagnosing-bugs) | 237,336 | `█▆▄▁▁▂▁▁` |
+| 9 | [code-review](https://github.com/mattpocock/skills/blob/main/skills/engineering/code-review/SKILL.md) | [mattpocock/skills](https://github.com/mattpocock/skills) | [1,021,896](https://www.skills.sh/mattpocock/skills/code-review) | 250,331 | `█▇▄▁▁▂▁▁` |
+| 10 | [web-design-guidelines](https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md) | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | [993,622](https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines) | 225,189 | `█▅▁▁▂▄▅▃` |
+
+<!-- AGENT-SKILLS:END -->

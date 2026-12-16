@@ -10,6 +10,7 @@ import subprocess
 import sys
 import tempfile
 from datetime import date, datetime, timedelta
+from http.client import HTTPException
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote, urlencode
@@ -19,6 +20,7 @@ from zoneinfo import ZoneInfo
 
 API_ROOT = "https://api.github.com"
 API_VERSION = "2022-11-28"
+SKILLS_URL = "https://www.skills.sh"
 RANKING_DISPLAY_LIMIT = 10
 ONE_DAY = timedelta(days=1)
 ONE_WEEK = timedelta(days=7)
@@ -30,6 +32,8 @@ START_MARKER = "<!-- GITHUB-TRENDING:START -->"
 END_MARKER = "<!-- GITHUB-TRENDING:END -->"
 AI_MARKDOWN_START_MARKER = "<!-- AI-MARKDOWN:START -->"
 AI_MARKDOWN_END_MARKER = "<!-- AI-MARKDOWN:END -->"
+SKILLS_START_MARKER = "<!-- AGENT-SKILLS:START -->"
+SKILLS_END_MARKER = "<!-- AGENT-SKILLS:END -->"
 REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
 HISTORY_PATH = REPOSITORY_ROOT / "data" / "trending-history.json"
 SPRING_HISTORY_PATH = REPOSITORY_ROOT / "data" / "spring-boot-history.json"
@@ -1214,6 +1218,70 @@ def calculate_rankings(repositories, history, today):
     )
 
 
+def fetch_skill_leaderboard():
+    request = Request(SKILLS_URL, headers={"User-Agent": "github-trend-readme-updater"})
+    with urlopen(request, timeout=15) as response:
+        page = response.read().decode("utf-8")
+
+    # The public leaderboard embeds exact counts in its initial page data.
+    chunks = re.findall(
+        r'<script[^>]*>self\.__next_f\.push\((\[1,.*?\])\)</script>', page
+    )
+    parts = [json.loads(chunk)[1] for chunk in chunks]
+    if not all(isinstance(part, str) for part in parts):
+        raise ValueError("Invalid skills.sh page data")
+    payload = "".join(parts)
+    start = re.search(r'"initialSkills"\s*:\s*', payload)
+    if not start:
+        raise ValueError("Missing skills.sh leaderboard")
+    skills, _ = json.JSONDecoder().raw_decode(payload, start.end())
+    if not isinstance(skills, list):
+        raise ValueError("Invalid skills.sh leaderboard")
+    return skills
+
+
+def rank_skills(records, leaderboard):
+    by_skill = {}
+    for skill in leaderboard:
+        if not isinstance(skill, dict):
+            continue
+        source = skill.get("source")
+        slug = skill.get("skillId")
+        installs = skill.get("installs")
+        if (
+            not isinstance(source, str)
+            or not isinstance(slug, str)
+            or not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9._-]*", slug)
+            or type(installs) is not int
+            or installs < 0
+        ):
+            continue
+        by_skill.setdefault((source.casefold(), slug.casefold()), skill)
+
+    rankings = []
+    for full_name, record in records.items():
+        for path in record["markdown_paths"]:
+            if not path.endswith("/SKILL.md"):
+                continue
+            key = (full_name.casefold(), Path(path).parent.name.casefold())
+            skill = by_skill.pop(key, None)
+            if skill is None:
+                continue
+            rankings.append(
+                {
+                    "full_name": full_name,
+                    "default_branch": record["default_branch"],
+                    "artifact_path": path,
+                    "slug": skill["skillId"],
+                    "installs": skill["installs"],
+                    "weekly": skill.get("weeklyInstalls"),
+                }
+            )
+    return sorted(
+        rankings, key=lambda item: (-item["installs"], item["full_name"], item["slug"])
+    )
+
+
 def format_change(change):
     return "-" if change is None else f"{change:+,}"
 
@@ -1236,6 +1304,14 @@ def render_table(rankings):
     return lines
 
 
+def github_artifact_url(repository_url, item):
+    if item["artifact_path"] is None:
+        return repository_url
+    branch = quote(item["default_branch"], safe="")
+    path = quote(item["artifact_path"], safe="/")
+    return f"{repository_url}/blob/{branch}/{path}"
+
+
 def render_ai_table(rankings):
     if not rankings:
         return ["아직 분류가 완료된 AI 활용 Markdown 프로젝트가 없습니다."]
@@ -1247,11 +1323,7 @@ def render_ai_table(rankings):
     for rank, item in enumerate(rankings[:RANKING_DISPLAY_LIMIT], start=1):
         full_name = item["full_name"]
         repository_url = f"https://github.com/{full_name}"
-        artifact_url = repository_url
-        if item["artifact_path"] is not None:
-            branch = quote(item["default_branch"], safe="")
-            path = quote(item["artifact_path"], safe="/")
-            artifact_url = f"{repository_url}/blob/{branch}/{path}"
+        artifact_url = github_artifact_url(repository_url, item)
         lines.append(
             f"| {rank} | [{item['label']}]({artifact_url}) "
             f"| [{full_name}]({repository_url}) | {AI_KIND_LABELS[item['kind']]} "
@@ -1259,6 +1331,46 @@ def render_ai_table(rankings):
             f"| {format_change(item['weekly_change'])} |"
         )
     return lines
+
+
+def format_weekly_installs(weekly):
+    if (
+        not isinstance(weekly, list)
+        or len(weekly) != 8
+        or any(type(value) is not int or value < 0 for value in weekly)
+    ):
+        return "-", "-"
+    low = min(weekly)
+    span = max(weekly) - low or 1
+    bars = "".join("▁▂▃▄▅▆▇█"[(value - low) * 7 // span] for value in weekly)
+    return f"{sum(weekly):,}", f"`{bars}`"
+
+
+def render_skills_section(rankings, today):
+    lines = [
+        SKILLS_START_MARKER,
+        "",
+        "## 🧩 개발자용 AI 에이전트 스킬",
+        "",
+        f"> {today.isoformat()} KST · GitHub에서 수집한 `SKILL.md`와 [skills.sh]({SKILLS_URL}/) "
+        f"순위표의 저장소·폴더명이 일치하는 스킬 {len(rankings):,}개를 누적 설치 수로 정렬했습니다.",
+        "> 주별 추이는 스킬별로 최근 8주의 최저(▁)와 최고(█) 설치 수를 기준으로 표시합니다.",
+        "",
+        "| 순위 | 스킬 원문 | GitHub 저장소 | 누적 설치 | 최근 8주 설치 | 주별 추이 |",
+        "|---:|---|---|---:|---:|:---:|",
+    ]
+    for rank, item in enumerate(rankings[:RANKING_DISPLAY_LIMIT], start=1):
+        full_name = item["full_name"]
+        slug = item["slug"]
+        repository_url = f"https://github.com/{full_name}"
+        artifact_url = github_artifact_url(repository_url, item)
+        details_url = f"{SKILLS_URL}/{full_name.lower()}/{slug}"
+        recent_installs, trend = format_weekly_installs(item["weekly"])
+        lines.append(
+            f"| {rank} | [{slug}]({artifact_url}) | [{full_name}]({repository_url}) "
+            f"| [{item['installs']:,}]({details_url}) | {recent_installs} | {trend} |"
+        )
+    return "\n".join([*lines, "", SKILLS_END_MARKER])
 
 
 def render_ai_markdown_region(rankings):
@@ -1342,6 +1454,26 @@ def update_ai_markdown_readme(content, section):
         AI_MARKDOWN_START_MARKER,
         AI_MARKDOWN_END_MARKER,
         "AI Markdown",
+    )
+
+
+def update_skills_readme(content, records, today):
+    try:
+        leaderboard = fetch_skill_leaderboard()
+    except (OSError, HTTPException, ValueError, RecursionError) as error:
+        print(f"warning: skipped skills.sh update: {error}", file=sys.stderr)
+        return content
+    rankings = rank_skills(records, leaderboard)
+    if not rankings:
+        print("warning: no matching skills.sh entries", file=sys.stderr)
+        return content
+    return replace_readme_region(
+        content,
+        render_skills_section(rankings, today),
+        SKILLS_START_MARKER,
+        SKILLS_END_MARKER,
+        "agent skills",
+        allow_append=True,
     )
 
 
@@ -1431,6 +1563,7 @@ def run(
             today,
         ),
     )
+    updated_readme = update_skills_readme(updated_readme, candidate_records, today)
     updated_history = serialize_json(history)
     updated_spring_history = serialize_json(spring_history)
     updated_ai_history = serialize_json(ai_history)
